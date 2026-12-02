@@ -1,0 +1,35 @@
+backend:
+  name: git-gateway
+  branch: main
+
+# Carpeta de almacenamiento para fotos y PDFs subidos desde el panel
+media_folder: "assets/uploads"
+public_folder: "/assets/uploads"
+
+locale: 'es'
+
+# Colecciones de contenido administrables desde el panel CMS
+collections:
+  - name: "recursos_gratis"
+    label: "📄 Recursos Gratis (Imprimibles y PDFs)"
+    folder: "content/recursos"
+    create: true
+    slug: "{{slug}}"
+    fields:
+      - { label: "Título del Recurso", name: "title", widget: "string" }
+      - { label: "Categoría", name: "category", widget: "select", options: ["Planificador", "Guía", "Devocional", "Plantilla", "Imprimible"] }
+      - { label: "Descripción", name: "description", widget: "text" }
+      - { label: "Imagen de Portada", name: "cover", widget: "image" }
+      - { label: "Archivo PDF Descargable", name: "pdf_file", widget: "file" }
+      - { label: "Fecha de Publicación", name: "date", widget: "datetime" }
+
+  - name: "portafolio"
+    label: "📷 Portafolio Fotográfico"
+    folder: "content/portafolio"
+    create: true
+    slug: "{{slug}}"
+    fields:
+      - { label: "Título de la Sesión / Foto", name: "title", widget: "string" }
+      - { label: "Categoría", name: "category", widget: "select", options: ["Bodas", "Parejas", "Propuestas", "Familias", "Retratos"] }
+      - { label: "Imagen Principal", name: "photo", widget: "image" }
+      - { label: "Ubicación / Notas", name: "location", widget: "string", required: false }
