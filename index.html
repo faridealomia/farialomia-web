@@ -2337,52 +2337,46 @@
             }, 100);
         }
 
-        // CARGADOR DINÁMICO DE RECURSOS DESDE EL CMS DECAP
+        // CARGADOR DINÁMICO DE RECURSOS DESDE EL CMS DECAP (Vía JSON)
         async function loadCMSResources() {
             const container = document.getElementById('recursos-grid-container');
             if (!container) return;
             try {
-                const res = await fetch('https://api.github.com/repos/faridealomia/farialomia-web/contents/content/recursos');
+                const res = await fetch('/content/recursos/index.json');
                 if (!res.ok) return;
-                const files = await res.json();
-                if (!Array.isArray(files)) return;
+                const items = await res.json();
+                if (!Array.isArray(items)) return;
 
-                for (const file of files) {
-                    if (file.name.endsWith('.md')) {
-                        const mdRes = await fetch(`/content/recursos/${file.name}`);
-                        if (!mdRes.ok) continue;
-                        const text = await mdRes.text();
-                        const data = parseFrontmatter(text);
-                        if (!data.title) continue;
+                for (const data of items) {
+                    if (!data.title) continue;
 
-                        const existingTitles = Array.from(container.querySelectorAll('h3')).map(el => el.textContent.trim().toLowerCase());
-                        if (existingTitles.includes(data.title.trim().toLowerCase())) continue;
+                    const existingTitles = Array.from(container.querySelectorAll('h3')).map(el => el.textContent.trim().toLowerCase());
+                    if (existingTitles.includes(data.title.trim().toLowerCase())) continue;
 
-                        const card = document.createElement('div');
-                        card.className = "bg-white p-6 rounded-3xl border-2 border-[#FFB800] flex flex-col justify-between hover:border-[#2B0A45] transition shadow-md hover:shadow-xl";
-                        
-                        let imgHtml = data.cover ? `<img src="${data.cover}" alt="${data.title}" class="w-full h-48 object-cover rounded-2xl border border-[#D8D0E0] shadow-sm mb-3">` : '';
-                        
-                        card.innerHTML = `
-                            <div class="space-y-3 mb-4">
-                                ${imgHtml}
-                                <div class="flex items-start gap-3 pt-1">
-                                    <div class="w-12 h-12 bg-[#2B0A45] text-[#FFB800] rounded-2xl flex items-center justify-center text-xl shrink-0 shadow-md">
-                                        <i class="fa-solid fa-file-pdf"></i>
-                                    </div>
-                                    <div class="space-y-1">
-                                        <span class="text-[10px] text-[#3A1A55] font-extrabold uppercase tracking-wider bg-[#FFB800]/20 px-2 py-0.5 rounded-md">${data.category || 'Recurso Gratis'}</span>
-                                        <h3 class="text-lg font-bold text-[#17121C]">${data.title}</h3>
-                                        <p class="text-[#17121C]/85 text-xs font-medium leading-relaxed">${data.description || ''}</p>
-                                    </div>
+                    const card = document.createElement('div');
+                    card.className = "bg-white p-6 rounded-3xl border-2 border-[#FFB800] flex flex-col justify-between hover:border-[#2B0A45] transition shadow-md hover:shadow-xl";
+                    
+                    let imgHtml = data.cover ? `<img src="${data.cover}" alt="${data.title}" class="w-full h-48 object-cover rounded-2xl border border-[#D8D0E0] shadow-sm mb-3">` : '';
+                    
+                    card.innerHTML = `
+                        <div class="space-y-3 mb-4">
+                            ${imgHtml}
+                            <div class="flex items-start gap-3 pt-1">
+                                <div class="w-12 h-12 bg-[#2B0A45] text-[#FFB800] rounded-2xl flex items-center justify-center text-xl shrink-0 shadow-md">
+                                    <i class="fa-solid fa-file-pdf"></i>
+                                </div>
+                                <div class="space-y-1">
+                                    <span class="text-[10px] text-[#3A1A55] font-extrabold uppercase tracking-wider bg-[#FFB800]/20 px-2 py-0.5 rounded-md">${data.category || 'Recurso Gratis'}</span>
+                                    <h3 class="text-lg font-bold text-[#17121C]">${data.title}</h3>
+                                    <p class="text-[#17121C]/85 text-xs font-medium leading-relaxed">${data.description || ''}</p>
                                 </div>
                             </div>
-                            <a href="${data.pdf_file || '#'}" target="_blank" download class="w-full text-center bg-[#2B0A45] hover:bg-[#3A1A55] text-white font-extrabold py-3.5 rounded-xl transition text-xs flex items-center justify-center gap-2 shadow-md">
-                                <i class="fa-solid fa-file-pdf text-[#FFB800]"></i> <span>Descargar ${data.category || 'Recurso'} Gratis (PDF)</span>
-                            </a>
-                        `;
-                        container.prepend(card);
-                    }
+                        </div>
+                        <a href="${data.pdf_file || '#'}" target="_blank" download class="w-full text-center bg-[#2B0A45] hover:bg-[#3A1A55] text-white font-extrabold py-3.5 rounded-xl transition text-xs flex items-center justify-center gap-2 shadow-md">
+                            <i class="fa-solid fa-file-pdf text-[#FFB800]"></i> <span>Descargar ${data.category || 'Recurso'} Gratis (PDF)</span>
+                        </a>
+                    `;
+                    container.prepend(card);
                 }
             } catch (e) {
                 console.log('Info CMS:', e);
