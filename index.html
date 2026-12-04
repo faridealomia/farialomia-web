@@ -1707,15 +1707,37 @@
         <section id="sec-recursos" class="page-section">
             <div class="py-6 md:py-8 px-4 max-w-7xl mx-auto space-y-6">
                 
-                <div class="border-b border-[#2B0A45]/15 pb-3">
+                <div class="border-b border-[#2B0A45]/15 pb-3 flex items-center justify-between">
                     <h2 class="text-base sm:text-lg font-black text-[#2B0A45] flex items-center gap-2 py-1">
                         <i class="fa-solid fa-file-pdf text-xs text-[#2B0A45]"></i>
                         <span data-es="Recursos Gratis" data-en="Free Resources" data-nl="Gratis Bronnen">Recursos Gratis</span>
                     </h2>
                 </div>
 
-                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div id="recursos-grid-container" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
                     
+                    <!-- RECURSO 1: PLANIFICADOR DIARIO Y SEMANAL (NUEVO CMS) -->
+                    <div class="bg-white p-6 rounded-3xl border-2 border-[#FFB800] flex flex-col justify-between hover:border-[#2B0A45] transition shadow-md hover:shadow-xl">
+                        <div class="space-y-3 mb-4">
+                            <img src="/assets/uploads/gemini_generated_image_wesz8ewesz8ewesz-1-.jpeg" alt="Planificador diario y semanal - Aplica Bien" class="w-full h-48 object-cover rounded-2xl border border-[#D8D0E0] shadow-sm">
+                            <div class="flex items-start gap-3 pt-1">
+                                <div class="w-12 h-12 bg-[#2B0A45] text-[#FFB800] rounded-2xl flex items-center justify-center text-xl shrink-0 shadow-md">
+                                    <i class="fa-solid fa-calendar-days"></i>
+                                </div>
+                                <div class="space-y-1">
+                                    <span class="text-[10px] text-[#3A1A55] font-extrabold uppercase tracking-wider bg-[#FFB800]/20 px-2 py-0.5 rounded-md" data-es="Planificador Imprimible" data-en="Printable Planner" data-nl="Afdrukbare Planner">Planificador Imprimible</span>
+                                    <h3 class="text-lg font-bold text-[#17121C]" data-es="Planificador diario y semanal - Aplica Bien" data-en="Daily and Weekly Planner - Aplica Bien">Planificador diario y semanal - Aplica Bien</h3>
+                                    <p class="text-[#17121C]/85 text-xs font-medium leading-relaxed" data-es="Organiza tu semana, define tus prioridades y mantén el enfoque en tus metas sin complicaciones. Incluye una hoja diaria (con tareas, prioridades, metas y notas) y una vista semanal completa de domingo a sábado para planificar a tu ritmo. ¡Descárgalo gratis y empieza hoy!" data-en="Organize your week, define your priorities, and keep focus on your goals effortlessly. Includes daily and weekly layouts. Download free!">
+                                        Organiza tu semana, define tus prioridades y mantén el enfoque en tus metas sin complicaciones. Incluye una hoja diaria (con tareas, prioridades, metas y notas) y una vista semanal completa de domingo a sábado para planificar a tu ritmo. ¡Descárgalo gratis y empieza hoy!
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                        <a href="/assets/uploads/planificador-diario-y-semanal-aplica-bien.pdf" target="_blank" download class="w-full text-center bg-[#2B0A45] hover:bg-[#3A1A55] text-white font-extrabold py-3.5 rounded-xl transition text-xs flex items-center justify-center gap-2 shadow-md">
+                            <i class="fa-solid fa-file-pdf text-[#FFB800]"></i> <span data-es="Descargar Planificador Gratis (PDF)" data-en="Download Free Planner (PDF)" data-nl="Gratis Planner Downloaden (PDF)">Descargar Planificador Gratis (PDF)</span>
+                        </a>
+                    </div>
+
                     <!-- RECURSO BÍBLICO 1: PLAN LECTURA 2027 -->
                     <div class="bg-white p-6 rounded-3xl border-2 border-[#D8D0E0] flex flex-col justify-between hover:border-[#2B0A45] transition shadow-sm hover:shadow-lg">
                         <div class="flex items-start gap-4 mb-4">
@@ -1730,7 +1752,7 @@
                                 </p>
                             </div>
                         </div>
-                        <a href="Pagina Web Fari/recursos gratis/plan_de_lectura_biblica_2027.pdf" target="_blank" download class="w-full text-center bg-[#2B0A45] hover:bg-[#3A1A55] text-white font-extrabold py-3 rounded-xl transition text-xs flex items-center justify-center gap-2 shadow-md">
+                        <a href="Pagina Web Fari/recursos gratis/plan_de_lectura_biblica_2027.pdf" target="_blank" download class="w-full text-center bg-[#2B0A45] hover:bg-[#3A1A55] text-white font-extrabold py-3.5 rounded-xl transition text-xs flex items-center justify-center gap-2 shadow-md">
                             <i class="fa-solid fa-file-pdf text-[#FFB800]"></i> <span data-es="Descargar Plan de Lectura 2027 (PDF)" data-en="Download Reading Plan 2027 (PDF)" data-nl="Download Leesplan 2027 (PDF)">Descargar Plan de Lectura 2027 (PDF)</span>
                         </a>
                     </div>
@@ -1749,7 +1771,7 @@
                                 </p>
                             </div>
                         </div>
-                        <a href="Pagina Web Fari/recursos gratis/acercate_a_dios.pdf" target="_blank" download class="w-full text-center bg-[#3A1A55] hover:bg-[#2B0A45] text-white font-extrabold py-3 rounded-xl transition text-xs flex items-center justify-center gap-2 shadow-md">
+                        <a href="Pagina Web Fari/recursos gratis/acercate_a_dios.pdf" target="_blank" download class="w-full text-center bg-[#3A1A55] hover:bg-[#2B0A45] text-white font-extrabold py-3.5 rounded-xl transition text-xs flex items-center justify-center gap-2 shadow-md">
                             <i class="fa-solid fa-download text-[#FFB800]"></i> <span data-es="Descargar PDF Bíblico Gratis" data-en="Download Free Biblical PDF" data-nl="Download Gratis Bijbels PDF">Descargar PDF Bíblico Gratis</span>
                         </a>
                     </div>
@@ -2275,6 +2297,7 @@
             const savedChannelId = localStorage.getItem('fari_yt_channel_id') || 'UCXw8uPhcujcuC49ggdExnIA';
             loadLatestYouTubeVideos(savedChannelId);
             loadAplicaBienVideos('UCCohSQDvrctyKhkzFdT6Jwg');
+            loadCMSResources();
 
             const hash = window.location.hash.replace('#', '');
             if (hash) {
@@ -2312,6 +2335,86 @@
                     el.scrollIntoView({ behavior: 'smooth', block: 'center' });
                 }
             }, 100);
+        }
+
+        // CARGADOR DINÁMICO DE RECURSOS DESDE EL CMS DECAP
+        async function loadCMSResources() {
+            const container = document.getElementById('recursos-grid-container');
+            if (!container) return;
+            try {
+                const res = await fetch('https://api.github.com/repos/faridealomia/farialomia-web/contents/content/recursos');
+                if (!res.ok) return;
+                const files = await res.json();
+                if (!Array.isArray(files)) return;
+
+                for (const file of files) {
+                    if (file.name.endsWith('.md')) {
+                        const mdRes = await fetch(`/content/recursos/${file.name}`);
+                        if (!mdRes.ok) continue;
+                        const text = await mdRes.text();
+                        const data = parseFrontmatter(text);
+                        if (!data.title) continue;
+
+                        const existingTitles = Array.from(container.querySelectorAll('h3')).map(el => el.textContent.trim().toLowerCase());
+                        if (existingTitles.includes(data.title.trim().toLowerCase())) continue;
+
+                        const card = document.createElement('div');
+                        card.className = "bg-white p-6 rounded-3xl border-2 border-[#FFB800] flex flex-col justify-between hover:border-[#2B0A45] transition shadow-md hover:shadow-xl";
+                        
+                        let imgHtml = data.cover ? `<img src="${data.cover}" alt="${data.title}" class="w-full h-48 object-cover rounded-2xl border border-[#D8D0E0] shadow-sm mb-3">` : '';
+                        
+                        card.innerHTML = `
+                            <div class="space-y-3 mb-4">
+                                ${imgHtml}
+                                <div class="flex items-start gap-3 pt-1">
+                                    <div class="w-12 h-12 bg-[#2B0A45] text-[#FFB800] rounded-2xl flex items-center justify-center text-xl shrink-0 shadow-md">
+                                        <i class="fa-solid fa-file-pdf"></i>
+                                    </div>
+                                    <div class="space-y-1">
+                                        <span class="text-[10px] text-[#3A1A55] font-extrabold uppercase tracking-wider bg-[#FFB800]/20 px-2 py-0.5 rounded-md">${data.category || 'Recurso Gratis'}</span>
+                                        <h3 class="text-lg font-bold text-[#17121C]">${data.title}</h3>
+                                        <p class="text-[#17121C]/85 text-xs font-medium leading-relaxed">${data.description || ''}</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <a href="${data.pdf_file || '#'}" target="_blank" download class="w-full text-center bg-[#2B0A45] hover:bg-[#3A1A55] text-white font-extrabold py-3.5 rounded-xl transition text-xs flex items-center justify-center gap-2 shadow-md">
+                                <i class="fa-solid fa-file-pdf text-[#FFB800]"></i> <span>Descargar ${data.category || 'Recurso'} Gratis (PDF)</span>
+                            </a>
+                        `;
+                        container.prepend(card);
+                    }
+                }
+            } catch (e) {
+                console.log('Info CMS:', e);
+            }
+        }
+
+        function parseFrontmatter(text) {
+            const match = text.match(/^---\r?\n([\s\S]*?)\r?\n---/);
+            if (!match) return {};
+            const lines = match[1].split(/\r?\n/);
+            const result = {};
+            let currentKey = null;
+
+            lines.forEach(line => {
+                if (!line.trim()) return;
+                if (line.match(/^\s+/)) {
+                    if (currentKey) {
+                        result[currentKey] = (result[currentKey] || '') + ' ' + line.trim();
+                    }
+                } else {
+                    const colonIdx = line.indexOf(':');
+                    if (colonIdx > -1) {
+                        currentKey = line.slice(0, colonIdx).trim();
+                        let val = line.slice(colonIdx + 1).trim();
+                        if ((val.startsWith('"') && val.endsWith('"')) || (val.startsWith("'") && val.endsWith("'"))) {
+                            val = val.slice(1, -1);
+                        }
+                        result[currentKey] = val;
+                    }
+                }
+            });
+            return result;
         }
 
     </script>
