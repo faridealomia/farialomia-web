@@ -4,7 +4,7 @@ backend:
 
 # Carpeta de almacenamiento para fotos y PDFs subidos desde el panel
 media_folder: "assets/uploads"
-public_folder: "/assets/uploads"
+public_folder: "https://raw.githubusercontent.com/faridealomia/farialomia-web/main/assets/uploads"
 
 locale: 'es'
 
