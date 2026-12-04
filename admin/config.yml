@@ -33,3 +33,16 @@ collections:
       - { label: "Categoría", name: "category", widget: "select", options: ["Bodas", "Parejas", "Propuestas", "Familias", "Retratos"] }
       - { label: "Imagen Principal", name: "photo", widget: "image" }
       - { label: "Ubicación / Notas", name: "location", widget: "string", required: false }
+
+  - name: "testimonios"
+    label: "💬 Testimonios y Opiniones"
+    folder: "content/testimonios"
+    create: true
+    slug: "{{slug}}"
+    fields:
+      - { label: "Nombre del Cliente / Marca", name: "title", widget: "string" }
+      - { label: "Servicio Recibido", name: "category", widget: "select", options: ["Fotografía (Bodas/Familia/Eventos)", "Mentoría Aplica Bien", "Producción Audiovisual & Marcas"] }
+      - { label: "Comentario / Testimonio", name: "quote", widget: "text" }
+      - { label: "Frase Destacada (Resumen Corto)", name: "short_highlight", widget: "string", required: false }
+      - { label: "Foto del Cliente o de la Sesión", name: "photo", widget: "image", required: false }
+      - { label: "Fecha", name: "date", widget: "datetime" }
