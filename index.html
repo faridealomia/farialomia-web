@@ -2337,17 +2337,40 @@
             }, 100);
         }
 
-        // CARGADOR DINÁMICO DE RECURSOS DESDE EL CMS DECAP (Vía JSON)
+        // CARGADOR DINÁMICO DE RECURSOS DESDE EL CMS DECAP (API de GitHub + CDN directo)
         async function loadCMSResources() {
             const container = document.getElementById('recursos-grid-container');
             if (!container) return;
             try {
-                const res = await fetch('/content/recursos/index.json');
-                if (!res.ok) return;
-                const items = await res.json();
-                if (!Array.isArray(items)) return;
+                let itemsData = [];
+                const ghRes = await fetch('https://api.github.com/repos/faridealomia/farialomia-web/contents/content/recursos');
+                if (ghRes.ok) {
+                    const files = await ghRes.json();
+                    if (Array.isArray(files)) {
+                        for (const file of files) {
+                            if (file.name.endsWith('.md')) {
+                                const rawUrl = `https://raw.githubusercontent.com/faridealomia/farialomia-web/main/content/recursos/${file.name}`;
+                                const mdRes = await fetch(rawUrl);
+                                if (mdRes.ok) {
+                                    const text = await mdRes.text();
+                                    const parsed = parseFrontmatter(text);
+                                    if (parsed.title) itemsData.push(parsed);
+                                }
+                            }
+                        }
+                    }
+                }
 
-                for (const data of items) {
+                if (itemsData.length === 0) {
+                    const localRes = await fetch('/content/recursos/index.json');
+                    if (localRes.ok) {
+                        itemsData = await localRes.json();
+                    }
+                }
+
+                if (!Array.isArray(itemsData)) return;
+
+                for (const data of itemsData) {
                     if (!data.title) continue;
 
                     const existingTitles = Array.from(container.querySelectorAll('h3')).map(el => el.textContent.trim().toLowerCase());
@@ -2356,7 +2379,17 @@
                     const card = document.createElement('div');
                     card.className = "bg-white p-6 rounded-3xl border-2 border-[#FFB800] flex flex-col justify-between hover:border-[#2B0A45] transition shadow-md hover:shadow-xl";
                     
-                    let imgHtml = data.cover ? `<img src="${data.cover}" alt="${data.title}" class="w-full h-48 object-cover rounded-2xl border border-[#D8D0E0] shadow-sm mb-3">` : '';
+                    let pdfPath = data.pdf_file || '#';
+                    if (pdfPath.startsWith('/assets/uploads/')) {
+                        pdfPath = `https://raw.githubusercontent.com/faridealomia/farialomia-web/main${pdfPath}`;
+                    }
+
+                    let coverPath = data.cover || '';
+                    if (coverPath.startsWith('/assets/uploads/')) {
+                        coverPath = `https://raw.githubusercontent.com/faridealomia/farialomia-web/main${coverPath}`;
+                    }
+                    
+                    let imgHtml = coverPath ? `<img src="${coverPath}" alt="${data.title}" class="w-full h-48 object-cover rounded-2xl border border-[#D8D0E0] shadow-sm mb-3" onerror="this.style.display='none'">` : '';
                     
                     card.innerHTML = `
                         <div class="space-y-3 mb-4">
@@ -2372,7 +2405,7 @@
                                 </div>
                             </div>
                         </div>
-                        <a href="${data.pdf_file || '#'}" target="_blank" download class="w-full text-center bg-[#2B0A45] hover:bg-[#3A1A55] text-white font-extrabold py-3.5 rounded-xl transition text-xs flex items-center justify-center gap-2 shadow-md">
+                        <a href="${pdfPath}" target="_blank" download class="w-full text-center bg-[#2B0A45] hover:bg-[#3A1A55] text-white font-extrabold py-3.5 rounded-xl transition text-xs flex items-center justify-center gap-2 shadow-md">
                             <i class="fa-solid fa-file-pdf text-[#FFB800]"></i> <span>Descargar ${data.category || 'Recurso'} Gratis (PDF)</span>
                         </a>
                     `;
