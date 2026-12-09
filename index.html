@@ -1998,7 +1998,7 @@
     </div>
 
     <script>
-        // CAMBIO DE IDIOMA (ES/EN)
+                // CAMBIO DE IDIOMA (ES/EN/NL)
         function switchLanguage(lang) {
             if (lang !== 'en' && lang !== 'es' && lang !== 'nl') lang = 'es';
             try {
@@ -2029,20 +2029,6 @@
                     }
                 }
             });
-        }
-            });
-
-            const btnEs = document.getElementById('btn-es');
-            const btnEn = document.getElementById('btn-en');
-            if (btnEs && btnEn) {
-                if (lang === 'es') {
-                    btnEs.className = "px-2.5 py-0.5 rounded-full font-extrabold bg-[#2B0A45] text-white flex items-center gap-1 transition shadow-sm";
-                    btnEn.className = "px-2.5 py-0.5 rounded-full font-extrabold text-[#17121C] hover:text-[#2B0A45] flex items-center gap-1 transition";
-                } else {
-                    btnEn.className = "px-2.5 py-0.5 rounded-full font-extrabold bg-[#2B0A45] text-white flex items-center gap-1 transition shadow-sm";
-                    btnEs.className = "px-2.5 py-0.5 rounded-full font-extrabold text-[#17121C] hover:text-[#2B0A45] flex items-center gap-1 transition";
-                }
-            }
         }
 
         // NAVEGACIÓN ENTRE SECCIONES
