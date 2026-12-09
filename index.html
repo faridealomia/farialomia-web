@@ -1907,24 +1907,7 @@
                         </a>
                     </div>
 
-                    <!-- RECURSO BÍBLICO 2: ACÉRCATE A DIOS -->
-                    <div class="bg-white p-6 rounded-3xl border-2 border-[#D8D0E0] flex flex-col justify-between hover:border-[#3A1A55] transition shadow-sm hover:shadow-lg">
-                        <div class="flex items-start gap-4 mb-4">
-                            <div class="w-14 h-14 bg-[#3A1A55] text-[#FFB800] rounded-2xl flex items-center justify-center text-2xl shrink-0 shadow-md">
-                                <i class="fa-solid fa-book-bible"></i>
-                            </div>
-                            <div class="space-y-1">
-                                <span class="text-[10px] text-[#3A1A55] font-extrabold uppercase tracking-wider" data-es="Recurso Espiritual" data-en="Spiritual Resource" data-nl="Geestelijke Bron">Recurso Espiritual</span>
-                                <h3 class="text-lg font-bold text-[#17121C]" data-es="Recurso Bíblico: Acércate a Dios" data-en="Biblical Resource: Draw Near to God" data-nl="Bijbelse Bron: Kom Dichter bij God">Recurso Bíblico: Acércate a Dios</h3>
-                                <p class="text-[#17121C]/85 text-xs font-medium leading-relaxed" data-es="Guía devocional práctica con lecturas y principios bíblicos para fortalecer tu fe diaria." data-en="Practical devotional guide with readings and biblical principles to strengthen your daily faith." data-nl="Praktische gids met leesgedeelten en bijbelse principes.">
-                                    Guía devocional práctica con lecturas y principios bíblicos para fortalecer tu fe diaria.
-                                </p>
-                            </div>
-                        </div>
-                        <a href="Pagina Web Fari/recursos gratis/acercate_a_dios.pdf" target="_blank" download class="w-full text-center bg-[#3A1A55] hover:bg-[#2B0A45] text-white font-extrabold py-3.5 rounded-xl transition text-xs flex items-center justify-center gap-2 shadow-md">
-                            <i class="fa-solid fa-download text-[#FFB800]"></i> <span data-es="Descargar PDF Bíblico Gratis" data-en="Download Free Biblical PDF" data-nl="Download Gratis Bijbels PDF">Descargar PDF Bíblico Gratis</span>
-                        </a>
-                    </div>
+
 
                 </div>
 
@@ -2517,8 +2500,10 @@
                 for (const data of itemsData) {
                     if (!data.title) continue;
 
-                    const existingTitles = Array.from(container.querySelectorAll('h3')).map(el => el.textContent.trim().toLowerCase());
-                    if (existingTitles.includes(data.title.trim().toLowerCase())) continue;
+                    const existingTitles = Array.from(container.querySelectorAll('h3')).map(el => (el.getAttribute('data-es') || el.textContent).trim().toLowerCase());
+                    const existingLinks = Array.from(container.querySelectorAll('a')).map(el => (el.getAttribute('href') || '').trim().toLowerCase());
+                    let tempPdfPath = (data.pdf_file || '#').split('/').pop().toLowerCase();
+                    if (existingTitles.includes(data.title.trim().toLowerCase()) || (tempPdfPath && tempPdfPath !== '#' && existingLinks.some(l => l.includes(tempPdfPath)))) continue;
 
                     const card = document.createElement('div');
                     card.className = "bg-white p-6 rounded-3xl border-2 border-[#FFB800] flex flex-col justify-between hover:border-[#2B0A45] transition shadow-md hover:shadow-xl";
