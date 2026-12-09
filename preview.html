@@ -140,56 +140,56 @@
 </head>
 <body class="font-sans antialiased text-[#17121C] selection:bg-[#FFB800] selection:text-[#17121C] min-h-screen flex flex-col">
 
-    <!-- HEADER / NAVIGATION -->
-    <header class="fixed top-0 left-0 right-0 z-50 bg-[#F7F3ED]/95 backdrop-blur-md border-b border-[#2B0A45]/15 shadow-sm">
+        <!-- HEADER / NAVIGATION (DARK PREMIUM MORADO PROFUNDO) -->
+    <header class="fixed top-0 left-0 right-0 z-50 bg-[#2B0A45]/95 backdrop-blur-md border-b border-[#FFB800]/30 shadow-xl text-white">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
             
             <!-- LOGO CON TIPOGRAFÍA ELEGANTE -->
-            <a href="#" onclick="showSection('inicio')" class="flex items-center gap-2 text-2xl sm:text-3xl font-script text-[#2B0A45] hover:text-[#3A1A55] transition">
+            <a href="#" onclick="showSection('inicio')" class="flex items-center gap-2 text-2xl sm:text-3xl font-script text-white hover:text-[#FFB800] transition flex-shrink-0">
                 Farialomia <span class="text-sm font-sans text-[#FFB800]">♡</span>
             </a>
             
-            <!-- DESKTOP NAV -->
-            <nav class="hidden md:flex items-center space-x-6 text-sm font-bold text-[#17121C]">
-                <button onclick="showSection('inicio')" id="nav-inicio" class="nav-link py-1.5 hover:text-[#2B0A45] transition active" data-es="Inicio" data-en="Home" data-nl="Home">Inicio</button>
-                <button onclick="showSection('acerca')" id="nav-acerca" class="nav-link py-1.5 hover:text-[#2B0A45] transition" data-es="Acerca de Mí" data-en="About Me" data-nl="Over Mij">Acerca de Mí</button>
-                <button onclick="showSection('musica')" id="nav-musica" class="nav-link py-1.5 hover:text-[#2B0A45] transition" data-es="Música" data-en="Music" data-nl="Muziek">Música</button>
-                <button onclick="showSection('mentoring')" id="nav-mentoring" class="nav-link py-1.5 hover:text-[#2B0A45] transition" data-es="Mentoría (Aplica Bien)" data-en="Mentoring (Aplica Bien)" data-nl="Mentoring (Aplica Bien)">Mentoría (Aplica Bien)</button>
-                <button onclick="showSection('portafolio')" id="nav-portafolio" class="nav-link py-1.5 hover:text-[#2B0A45] transition" data-es="Portafolio Fotográfico" data-en="Photography" data-nl="Fotografie Portfolio">Portafolio Fotográfico</button>
-                <button onclick="showSection('recursos')" id="nav-recursos" class="nav-link py-1.5 hover:text-[#2B0A45] transition" data-es="Recursos Gratis" data-en="Free Resources" data-nl="Gratis Bronnen">Recursos Gratis</button>
+            <!-- DESKTOP NAV (COMPACTO EN UNA SOLA LÍNEA) -->
+            <nav class="hidden lg:flex items-center space-x-5 text-xs xl:text-sm font-extrabold text-white/90">
+                <button onclick="showSection('inicio')" id="nav-inicio" class="nav-link py-1 hover:text-[#FFB800] transition active" data-es="Inicio" data-en="Home" data-nl="Home">Inicio</button>
+                <button onclick="showSection('acerca')" id="nav-acerca" class="nav-link py-1 hover:text-[#FFB800] transition" data-es="Acerca de Mí" data-en="About Me" data-nl="Over Mij">Acerca de Mí</button>
+                <button onclick="showSection('musica')" id="nav-musica" class="nav-link py-1 hover:text-[#FFB800] transition" data-es="Música" data-en="Music" data-nl="Muziek">Música</button>
+                <button onclick="showSection('mentoring')" id="nav-mentoring" class="nav-link py-1 hover:text-[#FFB800] transition" data-es="Mentoría" data-en="Mentoring" data-nl="Mentoring">Mentoría</button>
+                <button onclick="showSection('portafolio')" id="nav-portafolio" class="nav-link py-1 hover:text-[#FFB800] transition" data-es="Fotografía" data-en="Photography" data-nl="Fotografie">Fotografía</button>
+                <button onclick="showSection('recursos')" id="nav-recursos" class="nav-link py-1 hover:text-[#FFB800] transition" data-es="Recursos" data-en="Resources" data-nl="Bronnen">Recursos</button>
             </nav>
 
-            <!-- TRADUCTOR Y WHATSAPP -->
+            <!-- TRADUCTOR Y BOTÓN CONTACTO -->
             <div class="flex items-center gap-3">
-                <div class="flex items-center bg-[#D8D0E0]/40 border border-[#2B0A45]/20 rounded-full p-1 text-xs">
-                    <button id="btn-es" onclick="switchLanguage('es')" class="px-2.5 py-0.5 rounded-full font-extrabold bg-[#2B0A45] text-white flex items-center gap-1 transition shadow-sm">
+                <div class="flex items-center bg-[#3A1A55] border border-[#FFB800]/30 rounded-full p-1 text-xs">
+                    <button id="btn-es" onclick="switchLanguage('es')" class="px-2.5 py-0.5 rounded-full font-extrabold bg-[#FFB800] text-[#17121C] flex items-center gap-1 transition shadow-sm">
                         <span>🇪🇸</span> <span class="hidden sm:inline">ES</span>
                     </button>
-                    <button id="btn-en" onclick="switchLanguage('en')" class="px-2.5 py-0.5 rounded-full font-extrabold text-[#17121C] hover:text-[#2B0A45] flex items-center gap-1 transition">
+                    <button id="btn-en" onclick="switchLanguage('en')" class="px-2.5 py-0.5 rounded-full font-extrabold text-white hover:text-[#FFB800] flex items-center gap-1 transition">
                         <span>🇬🇧</span> <span class="hidden sm:inline">EN</span>
                     </button>
                 </div>
 
-                <!-- APÓYAME PAYPAL Y CONTACTO -->
-                <a href="https://www.paypal.biz/FarideAlomia" target="_blank" rel="noopener" class="hidden xl:inline-flex items-center gap-1.5 bg-[#0070BA] hover:bg-[#005ea6] text-white font-extrabold px-3.5 py-2 rounded-full text-xs shadow-md transition transform hover:-translate-y-0.5"><i class="fa-brands fa-paypal text-[#FFB800] text-sm"></i> <span data-es="Apóyame (PayPal)" data-en="Support (PayPal)" data-nl="Steun (PayPal)">Apóyame (PayPal)</span></a>
-                <button onclick="showSection('contacto')" class="hidden sm:inline-flex items-center gap-2 bg-[#2B0A45] hover:bg-[#3A1A55] text-white font-bold px-4 py-2 rounded-full text-xs shadow-md shadow-[#2B0A45]/30 transition transform hover:-translate-y-0.5"><i class="fa-solid fa-envelope text-[#FFB800]"></i> <span data-es="Contacto" data-en="Contact" data-nl="Contact">Contacto</span></button>
+                <button onclick="showSection('contacto')" class="hidden sm:inline-flex items-center gap-2 bg-[#FFB800] hover:bg-white text-[#17121C] font-extrabold px-4 py-2 rounded-full text-xs shadow-md transition transform hover:-translate-y-0.5">
+                    <i class="fa-solid fa-envelope text-[#2B0A45]"></i> <span data-es="Contacto" data-en="Contact" data-nl="Contact">Contacto</span>
+                </button>
 
                 <!-- BOTÓN MENÚ MÓVIL -->
-                <button id="menu-btn" class="md:hidden text-[#17121C] text-2xl focus:outline-none ml-2">
+                <button id="menu-btn" class="lg:hidden text-white text-2xl focus:outline-none ml-2">
                     <i class="fa-solid fa-bars"></i>
                 </button>
             </div>
         </div>
 
         <!-- MOBILE MENU -->
-        <div id="mobile-menu" class="hidden md:hidden bg-[#F7F3ED] border-b border-[#D8D0E0] px-6 py-4 space-y-3">
-            <button onclick="showSection('inicio'); toggleMobileMenu();" class="block w-full text-left text-[#17121C] font-bold py-1.5 border-b border-[#D8D0E0]" data-es="Inicio" data-en="Home" data-nl="Home">Inicio</button>
-            <button onclick="showSection('acerca'); toggleMobileMenu();" class="block w-full text-left text-[#17121C] font-bold py-1.5 border-b border-[#D8D0E0]" data-es="Acerca de Mí" data-en="About Me" data-nl="Over Mij">Acerca de Mí</button>
-            <button onclick="showSection('musica'); toggleMobileMenu();" class="block w-full text-left text-[#17121C] font-bold py-1.5 border-b border-[#D8D0E0]" data-es="Música" data-en="Music" data-nl="Muziek">Música</button>
-            <button onclick="showSection('mentoring'); toggleMobileMenu();" class="block w-full text-left text-[#17121C] font-bold py-1.5 border-b border-[#D8D0E0]" data-es="Mentoría (Aplica Bien)" data-en="Mentoring (Aplica Bien)" data-nl="Mentoring (Aplica Bien)">Mentoría (Aplica Bien)</button>
-            <button onclick="showSection('portafolio'); toggleMobileMenu();" class="block w-full text-left text-[#17121C] font-bold py-1.5 border-b border-[#D8D0E0]" data-es="Portafolio Fotográfico" data-en="Photography" data-nl="Fotografie Portfolio">Portafolio Fotográfico</button>
-            <button onclick="showSection('recursos'); toggleMobileMenu();" class="block w-full text-left text-[#17121C] font-bold py-1.5 border-b border-[#D8D0E0]" data-es="Recursos Gratis" data-en="Free Resources" data-nl="Gratis Bronnen">Recursos Gratis</button>
-            <a href="https://www.paypal.biz/FarideAlomia" target="_blank" rel="noopener" class="flex items-center gap-2 w-full text-left text-white bg-[#0070BA] font-extrabold px-4 py-2 rounded-xl text-xs shadow-sm mt-2"><i class="fa-brands fa-paypal text-[#FFB800] text-sm"></i> <span data-es="Apóyame en PayPal" data-en="Support on PayPal" data-nl="Steun via PayPal">Apóyame en PayPal</span></a>
+        <div id="mobile-menu" class="hidden lg:hidden bg-[#2B0A45] border-b border-[#FFB800]/30 px-6 py-4 space-y-3 text-white">
+            <button onclick="showSection('inicio'); toggleMobileMenu();" class="block w-full text-left font-bold py-1.5 border-b border-white/10" data-es="Inicio" data-en="Home" data-nl="Home">Inicio</button>
+            <button onclick="showSection('acerca'); toggleMobileMenu();" class="block w-full text-left font-bold py-1.5 border-b border-white/10" data-es="Acerca de Mí" data-en="About Me" data-nl="Over Mij">Acerca de Mí</button>
+            <button onclick="showSection('musica'); toggleMobileMenu();" class="block w-full text-left font-bold py-1.5 border-b border-white/10" data-es="Música" data-en="Music" data-nl="Muziek">Música</button>
+            <button onclick="showSection('mentoring'); toggleMobileMenu();" class="block w-full text-left font-bold py-1.5 border-b border-white/10" data-es="Mentoría" data-en="Mentoring" data-nl="Mentoring">Mentoría</button>
+            <button onclick="showSection('portafolio'); toggleMobileMenu();" class="block w-full text-left font-bold py-1.5 border-b border-white/10" data-es="Fotografía" data-en="Photography" data-nl="Fotografie">Fotografía</button>
+            <button onclick="showSection('recursos'); toggleMobileMenu();" class="block w-full text-left font-bold py-1.5 border-b border-white/10" data-es="Recursos" data-en="Resources" data-nl="Bronnen">Recursos</button>
+            <button onclick="showSection('contacto'); toggleMobileMenu();" class="block w-full text-left text-[#FFB800] font-bold py-1.5" data-es="Contacto" data-en="Contact" data-nl="Contact">Contacto</button>
         </div>
     </header>
 
