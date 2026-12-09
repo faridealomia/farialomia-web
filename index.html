@@ -197,7 +197,7 @@
     <main class="grow pt-20">
 
         <!-- ================= SECCIÓN 1: INICIO (Artística & Resumen) ================= -->
-                <section id="sec-inicio" class="page-section active">
+                <section id="sec-inicio" class="page-section active bg-[#2B0A45] text-white">
             <!-- HERO BANNER IMPACTANTE ESTILO ARTISTA CON COLORES DE MARCA -->
             <div class="relative w-full bg-gradient-to-b from-[#2B0A45] via-[#3A1A55] to-[#2B0A45] text-white py-12 md:py-20 px-4 overflow-hidden border-b-4 border-[#FFB800]">
                 <!-- DECORACIÓN DE LUZ DE FONDO -->
@@ -243,8 +243,8 @@
             <div class="pt-1 pb-4 md:pt-2 md:pb-5 px-4 max-w-7xl mx-auto space-y-3">
                 <div class="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 border-b border-[#2B0A45]/15 pb-2">
                     <div>
-                        <span class="inline-flex items-center gap-2 bg-[#E8E2EE] text-[#2B0A45] font-black text-xs sm:text-sm px-4 py-1.5 rounded-2xl shadow-sm border border-[#2B0A45]/10">
-                            <i class="fa-solid fa-music text-xs text-[#FFB800]"></i>
+                        <span class="inline-flex items-center gap-2 bg-[#FFB800] text-[#17121C] font-black text-xs sm:text-sm px-4 py-1.5 rounded-2xl shadow-md">
+                            <i class="fa-solid fa-music text-xs text-[#2B0A45]"></i>
                             <span data-es="Música" data-en="Music" data-nl="Muziek">Música</span>
                         </span>
                     </div>
@@ -252,74 +252,74 @@
                         <a href="https://www.youtube.com/@farialomia?sub_confirmation=1" target="_blank" class="bg-[#2B0A45] hover:bg-[#3A1A55] text-white font-extrabold px-4 py-1.5 rounded-full text-xs shadow-sm transition flex items-center gap-1.5">
                             <i class="fa-brands fa-youtube text-[#FFB800]"></i> <span data-es="¡Suscríbete!" data-en="¡Subscribe!" data-nl="Abonneer!">¡Suscríbete!</span>
                         </a>
-                        <button onclick="showSection('musica')" class="text-xs font-bold text-[#2B0A45] hover:underline hidden md:inline-block" data-es="Ver Música →" data-en="Go to Music →" data-nl="Naar Muziek →">Ver Música →</button>
+                        <button onclick="showSection('musica')" class="text-xs font-bold text-[#FFB800] hover:underline hidden md:inline-block" data-es="Ver Música →" data-en="Go to Music →" data-nl="Naar Muziek →">Ver Música →</button>
                     </div>
                 </div>
 
                 <!-- CARRUSEL SLIDER -->
                 <div id="inicio-musica-carousel" class="flex flex-nowrap gap-5 overflow-x-auto scroll-smooth py-2 px-1 no-scrollbar">
                     <!-- CANCIÓN 1 -->
-                    <div class="bg-white rounded-2xl border border-[#D8D0E0] overflow-hidden shadow-sm hover:shadow-md transition group flex-shrink-0 w-[280px] sm:w-[330px] flex flex-col justify-between">
+                    <div class="bg-[#1F0733] rounded-2xl border border-[#FFB800]/30 overflow-hidden shadow-lg hover:shadow-2xl hover:border-[#FFB800] transition group flex-shrink-0 w-[280px] sm:w-[330px] flex flex-col justify-between">
                         <div>
                             <div class="aspect-video w-full bg-[#D8D0E0]/30 relative overflow-hidden flex items-center justify-center cursor-pointer" onclick="playInlineVideo(this, '4MRwwUbAGSU')">
                                 <img src="https://img.youtube.com/vi/4MRwwUbAGSU/hqdefault.jpg" alt="TAN TRISTE Y TAN LEJOS - Fari Alomia" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
                                 <div class="absolute inset-0 bg-[#17121C]/35 flex items-center justify-center">
-                                    <div class="w-12 h-12 bg-[#2B0A45] text-[#FFB800] rounded-full flex items-center justify-center text-lg shadow-xl group-hover:scale-110 transition">
+                                    <div class="w-12 h-12 bg-[#2B0A45] text-[#2B0A45] rounded-full flex items-center justify-center text-lg shadow-xl group-hover:scale-110 transition">
                                         <i class="fa-solid fa-play ml-0.5"></i>
                                     </div>
                                 </div>
                             </div>
                             <div class="p-4">
-                                <h4 class="text-sm font-bold text-[#17121C] line-clamp-2">TAN TRISTE Y TAN LEJOS - Fari Alomia (Himno)</h4>
+                                <h4 class="text-sm font-bold text-white line-clamp-2">TAN TRISTE Y TAN LEJOS - Fari Alomia (Himno)</h4>
                             </div>
                         </div>
                         <div class="px-4 pb-4">
-                            <button onclick="playInlineVideo(this.parentElement.parentElement.querySelector('.aspect-video'), '4MRwwUbAGSU')" class="text-xs font-bold text-[#2B0A45] hover:text-[#3A1A55] flex items-center gap-1">
-                                <i class="fa-solid fa-circle-play text-[#FFB800]"></i> <span data-es="Reproducir directamente aquí ▶" data-en="Play directly here ▶" data-nl="Speel hier af ▶">Reproducir directamente aquí ▶</span>
+                            <button onclick="playInlineVideo(this.parentElement.parentElement.querySelector('.aspect-video'), '4MRwwUbAGSU')" class="text-xs font-bold text-[#FFB800] hover:text-white flex items-center gap-1">
+                                <i class="fa-solid fa-circle-play text-[#2B0A45]"></i> <span data-es="Reproducir directamente aquí ▶" data-en="Play directly here ▶" data-nl="Speel hier af ▶">Reproducir directamente aquí ▶</span>
                             </button>
                         </div>
                     </div>
 
                     <!-- CANCIÓN 2 -->
-                    <div class="bg-white rounded-2xl border border-[#D8D0E0] overflow-hidden shadow-sm hover:shadow-md transition group flex-shrink-0 w-[280px] sm:w-[330px] flex flex-col justify-between">
+                    <div class="bg-[#1F0733] rounded-2xl border border-[#FFB800]/30 overflow-hidden shadow-lg hover:shadow-2xl hover:border-[#FFB800] transition group flex-shrink-0 w-[280px] sm:w-[330px] flex flex-col justify-between">
                         <div>
                             <div class="aspect-video w-full bg-[#D8D0E0]/30 relative overflow-hidden flex items-center justify-center cursor-pointer" onclick="playInlineVideo(this, 'ARbhi5qttgY')">
                                 <img src="https://img.youtube.com/vi/ARbhi5qttgY/hqdefault.jpg" alt="¿Qué sería de mí? - Fari Alomia" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
                                 <div class="absolute inset-0 bg-[#17121C]/35 flex items-center justify-center">
-                                    <div class="w-12 h-12 bg-[#2B0A45] text-[#FFB800] rounded-full flex items-center justify-center text-lg shadow-xl group-hover:scale-110 transition">
+                                    <div class="w-12 h-12 bg-[#2B0A45] text-[#2B0A45] rounded-full flex items-center justify-center text-lg shadow-xl group-hover:scale-110 transition">
                                         <i class="fa-solid fa-play ml-0.5"></i>
                                     </div>
                                 </div>
                             </div>
                             <div class="p-4">
-                                <h4 class="text-sm font-bold text-[#17121C] line-clamp-2">¿Qué sería de mí? | Fari Alomia | Adoración</h4>
+                                <h4 class="text-sm font-bold text-white line-clamp-2">¿Qué sería de mí? | Fari Alomia | Adoración</h4>
                             </div>
                         </div>
                         <div class="px-4 pb-4">
-                            <button onclick="playInlineVideo(this.parentElement.parentElement.querySelector('.aspect-video'), 'ARbhi5qttgY')" class="text-xs font-bold text-[#2B0A45] hover:text-[#3A1A55] flex items-center gap-1">
-                                <i class="fa-solid fa-circle-play text-[#FFB800]"></i> <span data-es="Reproducir directamente aquí ▶" data-en="Play directly here ▶" data-nl="Speel hier af ▶">Reproducir directamente aquí ▶</span>
+                            <button onclick="playInlineVideo(this.parentElement.parentElement.querySelector('.aspect-video'), 'ARbhi5qttgY')" class="text-xs font-bold text-[#FFB800] hover:text-white flex items-center gap-1">
+                                <i class="fa-solid fa-circle-play text-[#2B0A45]"></i> <span data-es="Reproducir directamente aquí ▶" data-en="Play directly here ▶" data-nl="Speel hier af ▶">Reproducir directamente aquí ▶</span>
                             </button>
                         </div>
                     </div>
 
                     <!-- CANCIÓN 3 -->
-                    <div class="bg-white rounded-2xl border border-[#D8D0E0] overflow-hidden shadow-sm hover:shadow-md transition group flex-shrink-0 w-[280px] sm:w-[330px] flex flex-col justify-between">
+                    <div class="bg-[#1F0733] rounded-2xl border border-[#FFB800]/30 overflow-hidden shadow-lg hover:shadow-2xl hover:border-[#FFB800] transition group flex-shrink-0 w-[280px] sm:w-[330px] flex flex-col justify-between">
                         <div>
                             <div class="aspect-video w-full bg-[#D8D0E0]/30 relative overflow-hidden flex items-center justify-center cursor-pointer" onclick="playInlineVideo(this, 'STs7UQf0NL8')">
                                 <img src="https://img.youtube.com/vi/STs7UQf0NL8/hqdefault.jpg" alt="Te Clamé - Fari Alomia" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
                                 <div class="absolute inset-0 bg-[#17121C]/35 flex items-center justify-center">
-                                    <div class="w-12 h-12 bg-[#2B0A45] text-[#FFB800] rounded-full flex items-center justify-center text-lg shadow-xl group-hover:scale-110 transition">
+                                    <div class="w-12 h-12 bg-[#2B0A45] text-[#2B0A45] rounded-full flex items-center justify-center text-lg shadow-xl group-hover:scale-110 transition">
                                         <i class="fa-solid fa-play ml-0.5"></i>
                                     </div>
                                 </div>
                             </div>
                             <div class="p-4">
-                                <h4 class="text-sm font-bold text-[#17121C] line-clamp-2">Te Clamé - Fari Alomia | Fuerza en el dolor</h4>
+                                <h4 class="text-sm font-bold text-white line-clamp-2">Te Clamé - Fari Alomia | Fuerza en el dolor</h4>
                             </div>
                         </div>
                         <div class="px-4 pb-4">
-                            <button onclick="playInlineVideo(this.parentElement.parentElement.querySelector('.aspect-video'), 'STs7UQf0NL8')" class="text-xs font-bold text-[#2B0A45] hover:text-[#3A1A55] flex items-center gap-1">
-                                <i class="fa-solid fa-circle-play text-[#FFB800]"></i> <span data-es="Reproducir directamente aquí ▶" data-en="Play directly here ▶" data-nl="Speel hier af ▶">Reproducir directamente aquí ▶</span>
+                            <button onclick="playInlineVideo(this.parentElement.parentElement.querySelector('.aspect-video'), 'STs7UQf0NL8')" class="text-xs font-bold text-[#FFB800] hover:text-white flex items-center gap-1">
+                                <i class="fa-solid fa-circle-play text-[#2B0A45]"></i> <span data-es="Reproducir directamente aquí ▶" data-en="Play directly here ▶" data-nl="Speel hier af ▶">Reproducir directamente aquí ▶</span>
                             </button>
                         </div>
                     </div>
@@ -332,7 +332,7 @@
             <div class="pt-1 pb-4 md:pt-2 md:pb-5 px-4 max-w-7xl mx-auto space-y-3">
                 <div class="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 border-b border-[#2B0A45]/15 pb-2">
                     <div>
-                        <span class="inline-flex items-center gap-2 bg-[#E8E2EE] text-[#2B0A45] font-black text-xs sm:text-sm px-4 py-1.5 rounded-2xl shadow-sm border border-[#2B0A45]/10">
+                        <span class="inline-flex items-center gap-2 bg-[#FFB800] text-[#17121C] font-black text-xs sm:text-sm px-4 py-1.5 rounded-2xl shadow-md">
                             <i class="fa-solid fa-seedling text-xs text-[#2B0A45]"></i>
                             <span data-es="Aplica Bien - Vida en orden" data-en="Aplica Bien - Life in Order" data-nl="Aplica Bien - Leven op Orde">Aplica Bien - Vida en orden</span>
                         </span>
@@ -341,52 +341,52 @@
                         <a href="https://www.youtube.com/@AplicaBien?sub_confirmation=1" target="_blank" class="bg-[#3A1A55] hover:bg-[#2B0A45] text-white font-extrabold px-4 py-1.5 rounded-full text-xs shadow-sm transition flex items-center gap-1.5">
                             <i class="fa-brands fa-youtube text-[#FFB800]"></i> <span data-es="¡Suscribirme!" data-en="¡Subscribe!" data-nl="Abonneren!">¡Suscribirme!</span>
                         </a>
-                        <button onclick="showSection('mentoring')" class="text-xs font-bold text-[#3A1A55] hover:underline flex items-center gap-1" data-es="Ver Mentorías →" data-en="Go to Mentoring →" data-nl="Naar Mentoring →">Ver Mentorías →</button>
+                        <button onclick="showSection('mentoring')" class="text-xs font-bold text-[#FFB800] hover:underline flex items-center gap-1" data-es="Ver Mentorías →" data-en="Go to Mentoring →" data-nl="Naar Mentoring →">Ver Mentorías →</button>
                     </div>
                 </div>
 
                 <!-- CARRUSEL SLIDER APLICA BIEN -->
                 <div id="inicio-aplicabien-carousel" class="flex flex-nowrap gap-5 overflow-x-auto scroll-smooth py-2 px-1 no-scrollbar">
                     <!-- VIDEO REAL 1 -->
-                    <div class="bg-white rounded-2xl border border-[#D8D0E0] overflow-hidden shadow-sm hover:shadow-md transition group flex-shrink-0 w-[280px] sm:w-[330px] flex flex-col justify-between">
+                    <div class="bg-[#1F0733] rounded-2xl border border-[#FFB800]/30 overflow-hidden shadow-lg hover:shadow-2xl hover:border-[#FFB800] transition group flex-shrink-0 w-[280px] sm:w-[330px] flex flex-col justify-between">
                         <div>
                             <div class="aspect-video w-full bg-[#D8D0E0]/30 relative overflow-hidden flex items-center justify-center cursor-pointer" onclick="playInlineVideo(this, 'C457N_66WJk')">
                                 <img src="https://img.youtube.com/vi/C457N_66WJk/hqdefault.jpg" alt="El RETO DE EVANGELIZAR correctamente| DEN HAGG | evangelismo 001" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
                                 <div class="absolute inset-0 bg-[#17121C]/35 flex items-center justify-center">
-                                    <div class="w-12 h-12 bg-[#3A1A55] text-[#FFB800] rounded-full flex items-center justify-center text-lg shadow-xl group-hover:scale-110 transition">
+                                    <div class="w-12 h-12 bg-[#3A1A55] text-[#2B0A45] rounded-full flex items-center justify-center text-lg shadow-xl group-hover:scale-110 transition">
                                         <i class="fa-solid fa-play ml-0.5"></i>
                                     </div>
                                 </div>
                             </div>
                             <div class="p-4">
-                                <h4 class="text-sm font-bold text-[#17121C] line-clamp-2">El RETO DE EVANGELIZAR correctamente| DEN HAGG | evangelismo 001</h4>
+                                <h4 class="text-sm font-bold text-white line-clamp-2">El RETO DE EVANGELIZAR correctamente| DEN HAGG | evangelismo 001</h4>
                             </div>
                         </div>
                         <div class="px-4 pb-4">
-                            <button onclick="playInlineVideo(this.parentElement.parentElement.querySelector('.aspect-video'), 'C457N_66WJk')" class="text-xs font-bold text-[#3A1A55] hover:text-[#2B0A45] flex items-center gap-1">
-                                <i class="fa-solid fa-circle-play text-[#FFB800]"></i> <span data-es="Reproducir directamente aquí ▶" data-en="Play directly here ▶" data-nl="Speel hier af ▶">Reproducir directamente aquí ▶</span>
+                            <button onclick="playInlineVideo(this.parentElement.parentElement.querySelector('.aspect-video'), 'C457N_66WJk')" class="text-xs font-bold text-[#FFB800] hover:text-white flex items-center gap-1">
+                                <i class="fa-solid fa-circle-play text-[#2B0A45]"></i> <span data-es="Reproducir directamente aquí ▶" data-en="Play directly here ▶" data-nl="Speel hier af ▶">Reproducir directamente aquí ▶</span>
                             </button>
                         </div>
                     </div>
 
                     <!-- VIDEO REAL 2 -->
-                    <div class="bg-white rounded-2xl border border-[#D8D0E0] overflow-hidden shadow-sm hover:shadow-md transition group flex-shrink-0 w-[280px] sm:w-[330px] flex flex-col justify-between">
+                    <div class="bg-[#1F0733] rounded-2xl border border-[#FFB800]/30 overflow-hidden shadow-lg hover:shadow-2xl hover:border-[#FFB800] transition group flex-shrink-0 w-[280px] sm:w-[330px] flex flex-col justify-between">
                         <div>
                             <div class="aspect-video w-full bg-[#D8D0E0]/30 relative overflow-hidden flex items-center justify-center cursor-pointer" onclick="playInlineVideo(this, '_ubLq0uU4VE')">
                                 <img src="https://img.youtube.com/vi/_ubLq0uU4VE/hqdefault.jpg" alt="Aplica Estos 3 Pasos y tus Hábitos Cambiarán" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
                                 <div class="absolute inset-0 bg-[#17121C]/35 flex items-center justify-center">
-                                    <div class="w-12 h-12 bg-[#3A1A55] text-[#FFB800] rounded-full flex items-center justify-center text-lg shadow-xl group-hover:scale-110 transition">
+                                    <div class="w-12 h-12 bg-[#3A1A55] text-[#2B0A45] rounded-full flex items-center justify-center text-lg shadow-xl group-hover:scale-110 transition">
                                         <i class="fa-solid fa-play ml-0.5"></i>
                                     </div>
                                 </div>
                             </div>
                             <div class="p-4">
-                                <h4 class="text-sm font-bold text-[#17121C] line-clamp-2">Aplica Estos 3 Pasos y tus Hábitos Cambiarán | Reflexión 001</h4>
+                                <h4 class="text-sm font-bold text-white line-clamp-2">Aplica Estos 3 Pasos y tus Hábitos Cambiarán | Reflexión 001</h4>
                             </div>
                         </div>
                         <div class="px-4 pb-4">
-                            <button onclick="playInlineVideo(this.parentElement.parentElement.querySelector('.aspect-video'), '_ubLq0uU4VE')" class="text-xs font-bold text-[#3A1A55] hover:text-[#2B0A45] flex items-center gap-1">
-                                <i class="fa-solid fa-circle-play text-[#FFB800]"></i> <span data-es="Reproducir directamente aquí ▶" data-en="Play directly here ▶" data-nl="Speel hier af ▶">Reproducir directamente aquí ▶</span>
+                            <button onclick="playInlineVideo(this.parentElement.parentElement.querySelector('.aspect-video'), '_ubLq0uU4VE')" class="text-xs font-bold text-[#FFB800] hover:text-white flex items-center gap-1">
+                                <i class="fa-solid fa-circle-play text-[#2B0A45]"></i> <span data-es="Reproducir directamente aquí ▶" data-en="Play directly here ▶" data-nl="Speel hier af ▶">Reproducir directamente aquí ▶</span>
                             </button>
                         </div>
                     </div>
@@ -398,7 +398,7 @@
             <div class="pt-1 pb-4 md:pt-2 md:pb-5 px-4 max-w-7xl mx-auto space-y-3">
                 <div class="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 border-b border-[#2B0A45]/15 pb-2">
                     <div>
-                        <span class="inline-flex items-center gap-2 bg-[#E8E2EE] text-[#2B0A45] font-black text-xs sm:text-sm px-4 py-1.5 rounded-2xl shadow-sm border border-[#2B0A45]/10">
+                        <span class="inline-flex items-center gap-2 bg-[#FFB800] text-[#17121C] font-black text-xs sm:text-sm px-4 py-1.5 rounded-2xl shadow-md">
                             <i class="fa-solid fa-camera text-xs text-[#2B0A45]"></i>
                             <span data-es="Fotografía, Video & Marcas" data-en="Photo, Video & Brands" data-nl="Fotografie, Video & Merken">Fotografía, Video & Marcas</span>
                         </span>
@@ -406,7 +406,7 @@
                     <div class="flex items-center gap-3 w-full sm:w-auto justify-end">
                         <button onclick="showSection('portafolio')" class="bg-[#2B0A45] hover:bg-[#3A1A55] text-white font-extrabold px-5 py-2 rounded-full text-xs shadow-md transition flex items-center gap-2 transform hover:-translate-y-0.5">
                             <span data-es="Ver Álbumes" data-en="View Albums" data-nl="Bekijk Albums">Ver Álbumes</span>
-                            <i class="fa-solid fa-arrow-right text-[#FFB800] text-xs"></i>
+                            <i class="fa-solid fa-arrow-right text-[#2B0A45] text-xs"></i>
                         </button>
                     </div>
                 </div>
@@ -415,7 +415,7 @@
                 <div id="inicio-foto-carousel" class="flex flex-nowrap gap-5 overflow-x-auto scroll-smooth py-2 px-1 no-scrollbar">
                     
                     <!-- TARJETA 1: BODA (PRIMERO) -->
-                    <div onclick="showSection('portafolio')" class="bg-white rounded-2xl border border-[#D8D0E0] overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 group flex-shrink-0 w-[260px] sm:w-[300px] flex flex-col justify-between cursor-pointer transform hover:-translate-y-1">
+                    <div onclick="showSection('portafolio')" class="bg-[#1F0733] rounded-2xl border border-[#FFB800]/30 overflow-hidden shadow-lg hover:shadow-2xl hover:border-[#FFB800] transition-all duration-300 group flex-shrink-0 w-[260px] sm:w-[300px] flex flex-col justify-between cursor-pointer transform hover:-translate-y-1">
                         <div>
                             <div class="aspect-[4/3] w-full bg-[#D8D0E0]/30 relative overflow-hidden">
                                 <img src="assets/portfolio/bodas/bodas_01.jpg" alt="Boda" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
@@ -424,18 +424,18 @@
                                 </div>
                             </div>
                             <div class="p-4">
-                                <h4 class="text-sm font-bold text-[#17121C] group-hover:text-[#2B0A45] transition-colors" data-es="Sesiones de Boda & Parejas" data-en="Wedding & Couple Sessions" data-nl="Bruiloft & Koppels Sessies">Sesiones de Boda & Parejas</h4>
-                                <p class="text-xs text-[#17121C]/70 font-medium mt-1" data-es="Capturando momentos mágicos y auténticos en Holanda." data-en="Capturing magical, authentic moments in Netherlands." data-nl="Leg magische, authentieke momenten vast in Nederland.">Capturando momentos mágicos y auténticos en Holanda.</p>
+                                <h4 class="text-sm font-bold text-white group-hover:text-[#FFB800] transition-colors" data-es="Sesiones de Boda & Parejas" data-en="Wedding & Couple Sessions" data-nl="Bruiloft & Koppels Sessies">Sesiones de Boda & Parejas</h4>
+                                <p class="text-xs text-[#D8D0E0] font-medium mt-1" data-es="Capturando momentos mágicos y auténticos en Holanda." data-en="Capturing magical, authentic moments in Netherlands." data-nl="Leg magische, authentieke momenten vast in Nederland.">Capturando momentos mágicos y auténticos en Holanda.</p>
                             </div>
                         </div>
-                        <div class="px-4 pb-4 pt-1 border-t border-[#D8D0E0]/50 flex items-center justify-between text-xs font-extrabold text-[#2B0A45]">
+                        <div class="px-4 pb-4 pt-1 border-t border-[#FFB800]/20 flex items-center justify-between text-xs font-extrabold text-[#FFB800]">
                             <span data-es="Ver Álbumes →" data-en="View Albums →" data-nl="Bekijk Albums →">Ver Álbumes →</span>
-                            <i class="fa-solid fa-chevron-right text-xs text-[#FFB800] group-hover:translate-x-1 transition"></i>
+                            <i class="fa-solid fa-chevron-right text-xs text-[#2B0A45] group-hover:translate-x-1 transition"></i>
                         </div>
                     </div>
 
                     <!-- TARJETA 2: FAMILIA (SEGUNDO) -->
-                    <div onclick="showSection('portafolio')" class="bg-white rounded-2xl border border-[#D8D0E0] overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 group flex-shrink-0 w-[260px] sm:w-[300px] flex flex-col justify-between cursor-pointer transform hover:-translate-y-1">
+                    <div onclick="showSection('portafolio')" class="bg-[#1F0733] rounded-2xl border border-[#FFB800]/30 overflow-hidden shadow-lg hover:shadow-2xl hover:border-[#FFB800] transition-all duration-300 group flex-shrink-0 w-[260px] sm:w-[300px] flex flex-col justify-between cursor-pointer transform hover:-translate-y-1">
                         <div>
                             <div class="aspect-[4/3] w-full bg-[#D8D0E0]/30 relative overflow-hidden">
                                 <img src="assets/portfolio/familia/exterior/familia_01.jpg" alt="Familia" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
@@ -444,18 +444,18 @@
                                 </div>
                             </div>
                             <div class="p-4">
-                                <h4 class="text-sm font-bold text-[#17121C] group-hover:text-[#2B0A45] transition-colors" data-es="Sesiones Familiares & Maternidad" data-en="Family & Maternity Sessions" data-nl="Familie & Zwangerschap Sessies">Sesiones Familiares & Maternidad</h4>
-                                <p class="text-xs text-[#17121C]/70 font-medium mt-1" data-es="Recuerdos familiares llenos de calidez y vida." data-en="Warm, lively family memories." data-nl="Warme, levendige familieherinneringen.">Recuerdos familiares llenos de calidez y vida.</p>
+                                <h4 class="text-sm font-bold text-white group-hover:text-[#FFB800] transition-colors" data-es="Sesiones Familiares & Maternidad" data-en="Family & Maternity Sessions" data-nl="Familie & Zwangerschap Sessies">Sesiones Familiares & Maternidad</h4>
+                                <p class="text-xs text-[#D8D0E0] font-medium mt-1" data-es="Recuerdos familiares llenos de calidez y vida." data-en="Warm, lively family memories." data-nl="Warme, levendige familieherinneringen.">Recuerdos familiares llenos de calidez y vida.</p>
                             </div>
                         </div>
-                        <div class="px-4 pb-4 pt-1 border-t border-[#D8D0E0]/50 flex items-center justify-between text-xs font-extrabold text-[#2B0A45]">
+                        <div class="px-4 pb-4 pt-1 border-t border-[#FFB800]/20 flex items-center justify-between text-xs font-extrabold text-[#FFB800]">
                             <span data-es="Ver Álbumes →" data-en="View Albums →" data-nl="Bekijk Albums →">Ver Álbumes →</span>
-                            <i class="fa-solid fa-chevron-right text-xs text-[#FFB800] group-hover:translate-x-1 transition"></i>
+                            <i class="fa-solid fa-chevron-right text-xs text-[#2B0A45] group-hover:translate-x-1 transition"></i>
                         </div>
                     </div>
 
                     <!-- TARJETA 3: EVENTOS (TERCERO) -->
-                    <div onclick="showSection('portafolio')" class="bg-white rounded-2xl border border-[#D8D0E0] overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 group flex-shrink-0 w-[260px] sm:w-[300px] flex flex-col justify-between cursor-pointer transform hover:-translate-y-1">
+                    <div onclick="showSection('portafolio')" class="bg-[#1F0733] rounded-2xl border border-[#FFB800]/30 overflow-hidden shadow-lg hover:shadow-2xl hover:border-[#FFB800] transition-all duration-300 group flex-shrink-0 w-[260px] sm:w-[300px] flex flex-col justify-between cursor-pointer transform hover:-translate-y-1">
                         <div>
                             <div class="aspect-[4/3] w-full bg-[#D8D0E0]/30 relative overflow-hidden">
                                 <img src="assets/portfolio/eventos/eventos_01.jpg" alt="Eventos" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
@@ -464,18 +464,18 @@
                                 </div>
                             </div>
                             <div class="p-4">
-                                <h4 class="text-sm font-bold text-[#17121C] group-hover:text-[#2B0A45] transition-colors" data-es="Cobertura de Eventos Especiales" data-en="Special Event Coverage" data-nl="Speciale Evenementen Dekking">Cobertura de Eventos Especiales</h4>
-                                <p class="text-xs text-[#17121C]/70 font-medium mt-1" data-es="Celebraciones, reuniones y eventos memorables." data-en="Celebrations, gatherings, and memorable events." data-nl="Vieringen, bijeenkomsten en gedenkwaardige evenementen.">Celebraciones, reuniones y eventos memorables.</p>
+                                <h4 class="text-sm font-bold text-white group-hover:text-[#FFB800] transition-colors" data-es="Cobertura de Eventos Especiales" data-en="Special Event Coverage" data-nl="Speciale Evenementen Dekking">Cobertura de Eventos Especiales</h4>
+                                <p class="text-xs text-[#D8D0E0] font-medium mt-1" data-es="Celebraciones, reuniones y eventos memorables." data-en="Celebrations, gatherings, and memorable events." data-nl="Vieringen, bijeenkomsten en gedenkwaardige evenementen.">Celebraciones, reuniones y eventos memorables.</p>
                             </div>
                         </div>
-                        <div class="px-4 pb-4 pt-1 border-t border-[#D8D0E0]/50 flex items-center justify-between text-xs font-extrabold text-[#2B0A45]">
+                        <div class="px-4 pb-4 pt-1 border-t border-[#FFB800]/20 flex items-center justify-between text-xs font-extrabold text-[#FFB800]">
                             <span data-es="Ver Álbumes →" data-en="View Albums →" data-nl="Bekijk Albums →">Ver Álbumes →</span>
-                            <i class="fa-solid fa-chevron-right text-xs text-[#FFB800] group-hover:translate-x-1 transition"></i>
+                            <i class="fa-solid fa-chevron-right text-xs text-[#2B0A45] group-hover:translate-x-1 transition"></i>
                         </div>
                     </div>
 
                     <!-- TARJETA 4: PRODUCCIÓN AUDIOVISUAL & MARCAS (ÚLTIMO) -->
-                    <div onclick="showSection('portafolio')" class="bg-white rounded-2xl border border-[#D8D0E0] overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 group flex-shrink-0 w-[260px] sm:w-[300px] flex flex-col justify-between cursor-pointer transform hover:-translate-y-1">
+                    <div onclick="showSection('portafolio')" class="bg-[#1F0733] rounded-2xl border border-[#FFB800]/30 overflow-hidden shadow-lg hover:shadow-2xl hover:border-[#FFB800] transition-all duration-300 group flex-shrink-0 w-[260px] sm:w-[300px] flex flex-col justify-between cursor-pointer transform hover:-translate-y-1">
                         <div>
                             <div class="aspect-[4/3] w-full bg-[#D8D0E0]/30 relative overflow-hidden">
                                 <img src="assets/portfolio/retratos/retratos_01.jpg" alt="Producción Audiovisual & Marcas" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
@@ -484,13 +484,13 @@
                                 </div>
                             </div>
                             <div class="p-4">
-                                <h4 class="text-sm font-bold text-[#17121C] group-hover:text-[#2B0A45] transition-colors" data-es="Producción Audiovisual & Contenido" data-en="Audiovisual Production & Content" data-nl="Audiovisuele Productie & Content">Producción Audiovisual & Contenido</h4>
-                                <p class="text-xs text-[#17121C]/70 font-medium mt-1" data-es="Videos, retratos profesionales y contenido estratégico para marcas." data-en="Videos, professional portraits, and brand content." data-nl="Video's, professionele portretten en strategische merkcontent.">Videos, retratos profesionales y contenido estratégico para marcas.</p>
+                                <h4 class="text-sm font-bold text-white group-hover:text-[#FFB800] transition-colors" data-es="Producción Audiovisual & Contenido" data-en="Audiovisual Production & Content" data-nl="Audiovisuele Productie & Content">Producción Audiovisual & Contenido</h4>
+                                <p class="text-xs text-[#D8D0E0] font-medium mt-1" data-es="Videos, retratos profesionales y contenido estratégico para marcas." data-en="Videos, professional portraits, and brand content." data-nl="Video's, professionele portretten en strategische merkcontent.">Videos, retratos profesionales y contenido estratégico para marcas.</p>
                             </div>
                         </div>
-                        <div class="px-4 pb-4 pt-1 border-t border-[#D8D0E0]/50 flex items-center justify-between text-xs font-extrabold text-[#2B0A45]">
+                        <div class="px-4 pb-4 pt-1 border-t border-[#FFB800]/20 flex items-center justify-between text-xs font-extrabold text-[#FFB800]">
                             <span data-es="Ver Álbumes →" data-en="View Albums →" data-nl="Bekijk Albums →">Ver Álbumes →</span>
-                            <i class="fa-solid fa-chevron-right text-xs text-[#FFB800] group-hover:translate-x-1 transition"></i>
+                            <i class="fa-solid fa-chevron-right text-xs text-[#2B0A45] group-hover:translate-x-1 transition"></i>
                         </div>
                     </div>
 
@@ -498,29 +498,29 @@
             </div>
 
             <!-- EXPLORA LAS SECCIONES RE DISEÑADO Y MÁS ATRACTIVO -->
-            <div class="py-6 bg-[#D8D0E0]/25 border-t border-[#2B0A45]/10 px-4 mt-2">
+            <div class="py-6 bg-[#1F0733]/80 border-t border-[#FFB800]/20 px-4 mt-4">
                 <div class="max-w-7xl mx-auto">
                     <div class="text-center max-w-2xl mx-auto mb-6 space-y-1">
-                        <span class="px-3.5 py-1 rounded-full bg-[#FFB800]/20 text-[#2B0A45] text-[10px] font-black uppercase tracking-wider inline-block" data-es="Navegación Rápida" data-en="Quick Navigation" data-nl="Snelle Navigatie">Navegación Rápida</span>
-                        <h2 class="text-2xl sm:text-3xl font-serif font-black text-[#17121C]" data-es="Explora las Secciones" data-en="Explore Sections" data-nl="Ontdek de Secties">Explora las Secciones</h2>
-                        <p class="text-xs sm:text-sm text-[#17121C]/80 font-medium" data-es="Haz clic en cualquiera de estas tarjetas para acceder directamente a su contenido:" data-en="Click any card below to navigate directly to its content:" data-nl="Klik op een van de kaarten om direct naar de inhoud te navigeren:">Haz clic en cualquiera de estas tarjetas para acceder directamente a su contenido:</p>
+                        <span class="px-3.5 py-1 rounded-full bg-[#FFB800] text-[#17121C] text-[10px] font-black uppercase tracking-wider inline-block" data-es="Navegación Rápida" data-en="Quick Navigation" data-nl="Snelle Navigatie">Navegación Rápida</span>
+                        <h2 class="text-2xl sm:text-3xl font-serif font-black text-white" data-es="Explora las Secciones" data-en="Explore Sections" data-nl="Ontdek de Secties">Explora las Secciones</h2>
+                        <p class="text-xs sm:text-sm text-[#D8D0E0] font-medium" data-es="Haz clic en cualquiera de estas tarjetas para acceder directamente a su contenido:" data-en="Click any card below to navigate directly to its content:" data-nl="Klik op een van de kaarten om direct naar de inhoud te navigeren:">Haz clic en cualquiera de estas tarjetas para acceder directamente a su contenido:</p>
                     </div>
 
                     <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
                         <!-- TARJETA MÚSICA -->
-                        <div onclick="showSection('musica')" class="bg-white p-5 rounded-2xl border-2 border-[#D8D0E0] hover:border-[#2B0A45] cursor-pointer transition-all duration-300 transform hover:-translate-y-1.5 group shadow-sm hover:shadow-xl flex flex-col justify-between relative overflow-hidden">
+                        <div onclick="showSection('musica')" class="bg-[#2B0A45] p-5 rounded-2xl border-2 border-[#3A1A55] hover:border-[#FFB800] cursor-pointer transition-all duration-300 transform hover:-translate-y-1.5 group shadow-lg hover:shadow-2xl flex flex-col justify-between relative overflow-hidden">
                             <div class="absolute top-0 left-0 right-0 h-1.5 bg-[#2B0A45]"></div>
                             <div>
                                 <div class="flex items-center justify-between mb-3 pt-1">
-                                    <div class="w-11 h-11 bg-[#2B0A45] text-[#FFB800] rounded-xl flex items-center justify-center text-xl group-hover:bg-[#FFB800] group-hover:text-[#2B0A45] transition-colors shadow-md">
+                                    <div class="w-11 h-11 bg-[#3A1A55] text-[#FFB800] rounded-xl flex items-center justify-center text-xl group-hover:bg-[#FFB800] group-hover:text-[#2B0A45] transition-colors shadow-md">
                                         <i class="fa-solid fa-music"></i>
                                     </div>
-                                    <span class="text-[10px] font-black uppercase tracking-wider px-2.5 py-1 rounded-md bg-[#2B0A45]/10 text-[#2B0A45]" data-es="Música" data-en="Music" data-nl="Muziek">Música</span>
+                                    <span class="text-[10px] font-black uppercase tracking-wider px-2.5 py-1 rounded-md bg-[#FFB800]/20 text-[#FFB800]" data-es="Música" data-en="Music" data-nl="Muziek">Música</span>
                                 </div>
-                                <h3 class="text-base font-bold text-[#17121C] mb-1.5 group-hover:text-[#2B0A45] transition-colors" data-es="Canal de Música (@farialomia)" data-en="Music Channel (@farialomia)" data-nl="Muziekkanaal (@farialomia)">Canal de Música (@farialomia)</h3>
-                                <p class="text-xs text-[#17121C]/80 font-medium leading-relaxed" data-es="Canciones para transmitir fe, paz y propósito. Escucha los últimos lanzamientos." data-en="Songs to convey faith, peace, and purpose. Listen to latest releases." data-nl="Liedjes over geloof, vrede en doel. Luister naar de nieuwste releases.">Canciones para transmitir fe, paz y propósito. Escucha los últimos lanzamientos.</p>
+                                <h3 class="text-base font-bold text-white mb-1.5 group-hover:text-[#FFB800] transition-colors" data-es="Canal de Música (@farialomia)" data-en="Music Channel (@farialomia)" data-nl="Muziekkanaal (@farialomia)">Canal de Música (@farialomia)</h3>
+                                <p class="text-xs text-[#D8D0E0] font-medium leading-relaxed" data-es="Canciones para transmitir fe, paz y propósito. Escucha los últimos lanzamientos." data-en="Songs to convey faith, peace, and purpose. Listen to latest releases." data-nl="Liedjes over geloof, vrede en doel. Luister naar de nieuwste releases.">Canciones para transmitir fe, paz y propósito. Escucha los últimos lanzamientos.</p>
                             </div>
-                            <div class="mt-4 pt-3 border-t border-[#D8D0E0]/60 flex items-center justify-between text-xs font-extrabold text-[#2B0A45]">
+                            <div class="mt-4 pt-3 border-t border-[#3A1A55] flex items-center justify-between text-xs font-extrabold text-[#FFB800]">
                                 <span data-es="Explorar Canciones" data-en="Explore Songs" data-nl="Ontdek Liedjes">Explorar Canciones</span>
                                 <div class="w-7 h-7 rounded-full bg-[#2B0A45] text-white group-hover:bg-[#FFB800] group-hover:text-[#2B0A45] flex items-center justify-center transition-all group-hover:translate-x-1">
                                     <i class="fa-solid fa-arrow-right text-xs"></i>
@@ -529,19 +529,19 @@
                         </div>
 
                         <!-- TARJETA MENTORING -->
-                        <div onclick="showSection('mentoring')" class="bg-white p-5 rounded-2xl border-2 border-[#D8D0E0] hover:border-[#3A1A55] cursor-pointer transition-all duration-300 transform hover:-translate-y-1.5 group shadow-sm hover:shadow-xl flex flex-col justify-between relative overflow-hidden">
+                        <div onclick="showSection('mentoring')" class="bg-[#2B0A45] p-5 rounded-2xl border-2 border-[#3A1A55] hover:border-[#FFB800] cursor-pointer transition-all duration-300 transform hover:-translate-y-1.5 group shadow-lg hover:shadow-2xl flex flex-col justify-between relative overflow-hidden">
                             <div class="absolute top-0 left-0 right-0 h-1.5 bg-[#3A1A55]"></div>
                             <div>
                                 <div class="flex items-center justify-between mb-3 pt-1">
-                                    <div class="w-11 h-11 bg-[#3A1A55] text-[#FFB800] rounded-xl flex items-center justify-center text-xl group-hover:bg-[#FFB800] group-hover:text-[#3A1A55] transition-colors shadow-md">
+                                    <div class="w-11 h-11 bg-[#3A1A55] text-[#2B0A45] rounded-xl flex items-center justify-center text-xl group-hover:bg-[#FFB800] group-hover:text-[#3A1A55] transition-colors shadow-md">
                                         <i class="fa-solid fa-compass"></i>
                                     </div>
-                                    <span class="text-[10px] font-black uppercase tracking-wider px-2.5 py-1 rounded-md bg-[#3A1A55]/10 text-[#3A1A55]" data-es="Mentoría" data-en="Mentoring" data-nl="Mentoring">Mentoría</span>
+                                    <span class="text-[10px] font-black uppercase tracking-wider px-2.5 py-1 rounded-md bg-[#FFB800]/20 text-[#FFB800]" data-es="Mentoría" data-en="Mentoring" data-nl="Mentoring">Mentoría</span>
                                 </div>
-                                <h3 class="text-base font-bold text-[#17121C] mb-1.5 group-hover:text-[#3A1A55] transition-colors" data-es="Mentoring Aplica Bien" data-en="Aplica Bien Mentoring" data-nl="Aplica Bien Mentoring">Mentoring Aplica Bien</h3>
-                                <p class="text-xs text-[#17121C]/80 font-medium leading-relaxed" data-es="Pasa de la intención a la acción. Hábitos, estrategia de creadores y emprendimiento." data-en="From intention to action. Habits, creator strategy, and business organization." data-nl="Van intentie naar actie. Gewoonten, makerstrategie en ondernemerschap.">Pasa de la intención a la acción. Hábitos, estrategia de creadores y emprendimiento.</p>
+                                <h3 class="text-base font-bold text-white mb-1.5 group-hover:text-[#FFB800] transition-colors" data-es="Mentoring Aplica Bien" data-en="Aplica Bien Mentoring" data-nl="Aplica Bien Mentoring">Mentoring Aplica Bien</h3>
+                                <p class="text-xs text-[#D8D0E0] font-medium leading-relaxed" data-es="Pasa de la intención a la acción. Hábitos, estrategia de creadores y emprendimiento." data-en="From intention to action. Habits, creator strategy, and business organization." data-nl="Van intentie naar actie. Gewoonten, makerstrategie en ondernemerschap.">Pasa de la intención a la acción. Hábitos, estrategia de creadores y emprendimiento.</p>
                             </div>
-                            <div class="mt-4 pt-3 border-t border-[#D8D0E0]/60 flex items-center justify-between text-xs font-extrabold text-[#3A1A55]">
+                            <div class="mt-4 pt-3 border-t border-[#3A1A55] flex items-center justify-between text-xs font-extrabold text-[#FFB800]">
                                 <span data-es="Ver Mentorías" data-en="View Mentoring" data-nl="Bekijk Mentoring">Ver Mentorías</span>
                                 <div class="w-7 h-7 rounded-full bg-[#3A1A55] text-white group-hover:bg-[#FFB800] group-hover:text-[#3A1A55] flex items-center justify-center transition-all group-hover:translate-x-1">
                                     <i class="fa-solid fa-arrow-right text-xs"></i>
@@ -550,19 +550,19 @@
                         </div>
 
                         <!-- TARJETA PORTAFOLIO -->
-                        <div onclick="showSection('portafolio')" class="bg-white p-5 rounded-2xl border-2 border-[#D8D0E0] hover:border-[#2B0A45] cursor-pointer transition-all duration-300 transform hover:-translate-y-1.5 group shadow-sm hover:shadow-xl flex flex-col justify-between relative overflow-hidden">
+                        <div onclick="showSection('portafolio')" class="bg-[#2B0A45] p-5 rounded-2xl border-2 border-[#3A1A55] hover:border-[#FFB800] cursor-pointer transition-all duration-300 transform hover:-translate-y-1.5 group shadow-lg hover:shadow-2xl flex flex-col justify-between relative overflow-hidden">
                             <div class="absolute top-0 left-0 right-0 h-1.5 bg-[#2B0A45]"></div>
                             <div>
                                 <div class="flex items-center justify-between mb-3 pt-1">
                                     <div class="w-11 h-11 bg-[#2B0A45] text-white rounded-xl flex items-center justify-center text-xl group-hover:bg-[#FFB800] group-hover:text-[#2B0A45] transition-colors shadow-md">
                                         <i class="fa-solid fa-camera"></i>
                                     </div>
-                                    <span class="text-[10px] font-black uppercase tracking-wider px-2.5 py-1 rounded-md bg-[#2B0A45]/10 text-[#2B0A45]" data-es="Foto, Video & Marcas" data-en="Photo, Video & Brands" data-nl="Foto, Video & Merken">Foto, Video & Marcas</span>
+                                    <span class="text-[10px] font-black uppercase tracking-wider px-2.5 py-1 rounded-md bg-[#FFB800]/20 text-[#FFB800]" data-es="Foto, Video & Marcas" data-en="Photo, Video & Brands" data-nl="Foto, Video & Merken">Foto, Video & Marcas</span>
                                 </div>
-                                <h3 class="text-base font-bold text-[#17121C] mb-1.5 group-hover:text-[#2B0A45] transition-colors" data-es="Fotografía, Video & Contenido" data-en="Photography, Video & Content" data-nl="Fotografie, Video & Content">Fotografía, Video & Contenido</h3>
-                                <p class="text-xs text-[#17121C]/80 font-medium leading-relaxed" data-es="Sesiones fotográficas (bodas, familias, parejas), producción de video y creación de contenido para marcas." data-en="Photo sessions (weddings, families, couples), video production, and brand content creation." data-nl="Fotosessies (bruiloften, families, stellen), videoproductie en merkcontent.">Sesiones fotográficas (bodas, familias, parejas), producción de video y creación de contenido para marcas.</p>
+                                <h3 class="text-base font-bold text-white mb-1.5 group-hover:text-[#FFB800] transition-colors" data-es="Fotografía, Video & Contenido" data-en="Photography, Video & Content" data-nl="Fotografie, Video & Content">Fotografía, Video & Contenido</h3>
+                                <p class="text-xs text-[#D8D0E0] font-medium leading-relaxed" data-es="Sesiones fotográficas (bodas, familias, parejas), producción de video y creación de contenido para marcas." data-en="Photo sessions (weddings, families, couples), video production, and brand content creation." data-nl="Fotosessies (bruiloften, families, stellen), videoproductie en merkcontent.">Sesiones fotográficas (bodas, familias, parejas), producción de video y creación de contenido para marcas.</p>
                             </div>
-                            <div class="mt-4 pt-3 border-t border-[#D8D0E0]/60 flex items-center justify-between text-xs font-extrabold text-[#2B0A45]">
+                            <div class="mt-4 pt-3 border-t border-[#3A1A55] flex items-center justify-between text-xs font-extrabold text-[#FFB800]">
                                 <span data-es="Ver Álbumes" data-en="View Albums" data-nl="Bekijk Albums">Ver Álbumes</span>
                                 <div class="w-7 h-7 rounded-full bg-[#2B0A45] text-white group-hover:bg-[#FFB800] group-hover:text-[#2B0A45] flex items-center justify-center transition-all group-hover:translate-x-1">
                                     <i class="fa-solid fa-arrow-right text-xs"></i>
@@ -571,19 +571,19 @@
                         </div>
 
                         <!-- TARJETA RECURSOS -->
-                        <div onclick="showSection('recursos')" class="bg-white p-5 rounded-2xl border-2 border-[#D8D0E0] hover:border-[#FFB800] cursor-pointer transition-all duration-300 transform hover:-translate-y-1.5 group shadow-sm hover:shadow-xl flex flex-col justify-between relative overflow-hidden">
+                        <div onclick="showSection('recursos')" class="bg-[#2B0A45] p-5 rounded-2xl border-2 border-[#3A1A55] hover:border-[#FFB800] cursor-pointer transition-all duration-300 transform hover:-translate-y-1.5 group shadow-lg hover:shadow-2xl flex flex-col justify-between relative overflow-hidden">
                             <div class="absolute top-0 left-0 right-0 h-1.5 bg-[#FFB800]"></div>
                             <div>
                                 <div class="flex items-center justify-between mb-3 pt-1">
-                                    <div class="w-11 h-11 bg-[#2B0A45] text-[#FFB800] rounded-xl flex items-center justify-center text-xl group-hover:bg-[#FFB800] group-hover:text-[#2B0A45] transition-colors shadow-md">
+                                    <div class="w-11 h-11 bg-[#3A1A55] text-[#FFB800] rounded-xl flex items-center justify-center text-xl group-hover:bg-[#FFB800] group-hover:text-[#2B0A45] transition-colors shadow-md">
                                         <i class="fa-solid fa-file-pdf"></i>
                                     </div>
                                     <span class="text-[10px] font-black uppercase tracking-wider px-2.5 py-1 rounded-md bg-[#FFB800]/20 text-[#2B0A45]" data-es="Recursos" data-en="Resources" data-nl="Bronnen">Recursos</span>
                                 </div>
-                                <h3 class="text-base font-bold text-[#17121C] mb-1.5 group-hover:text-[#2B0A45] transition-colors" data-es="Recursos Gratis (PDF)" data-en="Free Resources (PDF)" data-nl="Gratis Bronnen (PDF)">Recursos Gratis (PDF)</h3>
-                                <p class="text-xs text-[#17121C]/80 font-medium leading-relaxed" data-es="Descarga guías de hábitos, planificadores y recursos bíblicos para fortalecer tu vida." data-en="Download habit guides, planners, and biblical resources to strengthen your life." data-nl="Download gewoontegidsen, planners en bijbelse bronnen.">Descarga guías de hábitos, planificadores y recursos bíblicos para fortalecer tu vida.</p>
+                                <h3 class="text-base font-bold text-white mb-1.5 group-hover:text-[#FFB800] transition-colors" data-es="Recursos Gratis (PDF)" data-en="Free Resources (PDF)" data-nl="Gratis Bronnen (PDF)">Recursos Gratis (PDF)</h3>
+                                <p class="text-xs text-[#D8D0E0] font-medium leading-relaxed" data-es="Descarga guías de hábitos, planificadores y recursos bíblicos para fortalecer tu vida." data-en="Download habit guides, planners, and biblical resources to strengthen your life." data-nl="Download gewoontegidsen, planners en bijbelse bronnen.">Descarga guías de hábitos, planificadores y recursos bíblicos para fortalecer tu vida.</p>
                             </div>
-                            <div class="mt-4 pt-3 border-t border-[#D8D0E0]/60 flex items-center justify-between text-xs font-extrabold text-[#2B0A45]">
+                            <div class="mt-4 pt-3 border-t border-[#3A1A55] flex items-center justify-between text-xs font-extrabold text-[#FFB800]">
                                 <span data-es="Descargar PDFs" data-en="Download PDFs" data-nl="Download PDF's">Descargar PDFs</span>
                                 <div class="w-7 h-7 rounded-full bg-[#2B0A45] text-white group-hover:bg-[#FFB800] group-hover:text-[#2B0A45] flex items-center justify-center transition-all group-hover:translate-x-1">
                                     <i class="fa-solid fa-arrow-right text-xs"></i>
