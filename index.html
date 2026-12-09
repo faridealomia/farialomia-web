@@ -152,6 +152,7 @@
             <!-- DESKTOP NAV -->
             <nav class="hidden md:flex items-center space-x-6 text-sm font-bold text-[#17121C]">
                 <button onclick="showSection('inicio')" id="nav-inicio" class="nav-link py-1.5 hover:text-[#2B0A45] transition active" data-es="Inicio" data-en="Home" data-nl="Home">Inicio</button>
+                <button onclick="showSection('acerca')" id="nav-acerca" class="nav-link py-1.5 hover:text-[#2B0A45] transition" data-es="Acerca de Mí" data-en="About Me" data-nl="Over Mij">Acerca de Mí</button>
                 <button onclick="showSection('musica')" id="nav-musica" class="nav-link py-1.5 hover:text-[#2B0A45] transition" data-es="Música" data-en="Music" data-nl="Muziek">Música</button>
                 <button onclick="showSection('mentoring')" id="nav-mentoring" class="nav-link py-1.5 hover:text-[#2B0A45] transition" data-es="Mentoría (Aplica Bien)" data-en="Mentoring (Aplica Bien)" data-nl="Mentoring (Aplica Bien)">Mentoría (Aplica Bien)</button>
                 <button onclick="showSection('portafolio')" id="nav-portafolio" class="nav-link py-1.5 hover:text-[#2B0A45] transition" data-es="Portafolio Fotográfico" data-en="Photography" data-nl="Fotografie Portfolio">Portafolio Fotográfico</button>
@@ -183,6 +184,7 @@
         <!-- MOBILE MENU -->
         <div id="mobile-menu" class="hidden md:hidden bg-[#F7F3ED] border-b border-[#D8D0E0] px-6 py-4 space-y-3">
             <button onclick="showSection('inicio'); toggleMobileMenu();" class="block w-full text-left text-[#17121C] font-bold py-1.5 border-b border-[#D8D0E0]" data-es="Inicio" data-en="Home" data-nl="Home">Inicio</button>
+            <button onclick="showSection('acerca'); toggleMobileMenu();" class="block w-full text-left text-[#17121C] font-bold py-1.5 border-b border-[#D8D0E0]" data-es="Acerca de Mí" data-en="About Me" data-nl="Over Mij">Acerca de Mí</button>
             <button onclick="showSection('musica'); toggleMobileMenu();" class="block w-full text-left text-[#17121C] font-bold py-1.5 border-b border-[#D8D0E0]" data-es="Música" data-en="Music" data-nl="Muziek">Música</button>
             <button onclick="showSection('mentoring'); toggleMobileMenu();" class="block w-full text-left text-[#17121C] font-bold py-1.5 border-b border-[#D8D0E0]" data-es="Mentoría (Aplica Bien)" data-en="Mentoring (Aplica Bien)" data-nl="Mentoring (Aplica Bien)">Mentoría (Aplica Bien)</button>
             <button onclick="showSection('portafolio'); toggleMobileMenu();" class="block w-full text-left text-[#17121C] font-bold py-1.5 border-b border-[#D8D0E0]" data-es="Portafolio Fotográfico" data-en="Photography" data-nl="Fotografie Portfolio">Portafolio Fotográfico</button>
@@ -195,49 +197,65 @@
     <main class="grow pt-20">
 
         <!-- ================= SECCIÓN 1: INICIO (Artística & Resumen) ================= -->
-        <section id="sec-inicio" class="page-section active">
-            <!-- HERO ARTÍSTICO COMPACTO -->
-            <div class="pt-2 pb-2 md:pt-4 md:pb-3 px-4 max-w-7xl mx-auto">
-                <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
-                    
-                    <!-- FOTO DE PERFIL CON MARCO Y NOMBRES -->
-                    <div class="lg:col-span-5 order-1 lg:order-1">
-                        <div class="relative mx-auto max-w-xs rounded-3xl overflow-hidden border-4 border-[#2B0A45] p-2 bg-white shadow-xl shadow-[#2B0A45]/20">
-                            <div class="aspect-[4/5] w-full rounded-2xl bg-[#D8D0E0]/30 overflow-hidden relative group flex items-center justify-center">
-                                <img id="img-profile" src="Pagina Web Fari/foto perfil/perfil.jpg" alt="Faride Alomia" class="w-full h-full object-cover object-top group-hover:scale-105 transition duration-500">
-                                <div class="absolute inset-0 bg-gradient-to-t from-[#17121C]/85 via-transparent to-transparent"></div>
-                                <div class="absolute bottom-4 left-5 right-5">
-                                    <h3 class="text-2xl font-script text-white tracking-wide">Fari Alomia <span class="text-[#FFB800]">♡</span></h3>
-                                    <p class="text-[11px] text-[#D8D0E0] font-bold tracking-wider uppercase mt-0.5" data-es="Cantautora • Administradora • Fotógrafa • Mentora" data-en="Singer-Songwriter • Business Admin • Photographer • Mentor" data-nl="Singer-Songwriter • Bedrijfskundige • Fotograaf • Mentor">Cantautora • Administradora • Fotógrafa • Mentora</p>
-                                </div>
-                            </div>
-                        </div>
+                <section id="sec-inicio" class="page-section active">
+            <!-- HERO BANNER IMPACTANTE ESTILO ARTISTA CON COLORES DE MARCA -->
+            <div class="relative w-full bg-gradient-to-b from-[#2B0A45] via-[#3A1A55] to-[#2B0A45] text-white py-12 md:py-20 px-4 overflow-hidden border-b-4 border-[#FFB800]">
+                <!-- DECORACIÓN DE LUZ DE FONDO -->
+                <div class="absolute inset-0 opacity-20 bg-[radial-gradient(circle_at_center,_var(--tw-gradient-stops))] from-[#FFB800] via-transparent to-transparent pointer-events-none"></div>
+                
+                <div class="max-w-6xl mx-auto text-center relative z-10 space-y-6">
+                    <!-- BADGE SUPERIOR -->
+                    <div class="inline-flex items-center gap-2 px-5 py-1.5 rounded-full bg-[#FFB800] text-[#17121C] text-xs font-black uppercase tracking-widest shadow-lg">
+                        <i class="fa-solid fa-heart text-[#2B0A45]"></i> <span data-es="CREA • INSPIRA • TRANSFORMA" data-en="CREATE • INSPIRE • TRANSFORM" data-nl="CREËER • INSPIREER • TRANSFORMEER">CREA • INSPIRA • TRANSFORMA</span>
                     </div>
 
-                    <!-- TEXTO DE BIENVENIDA ARTÍSTICO -->
-                    <div class="lg:col-span-7 order-2 lg:order-2 space-y-4 text-center lg:text-left">
-                        <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#2B0A45] text-white text-[11px] font-black uppercase tracking-widest shadow-sm">
-                            <i class="fa-solid fa-heart text-[#FFB800]"></i> <span data-es="CREA • INSPIRA • TRANSFORMA" data-en="CREATE • INSPIRE • TRANSFORM" data-nl="CREËER • INSPIREER • TRANSFORMEER">CREA • INSPIRA • TRANSFORMA</span>
-                        </div>
+                    <!-- FOTO DENTRO DEL BANNER AL ESTILO EVAN CRAFT -->
+                    <div class="relative mx-auto w-44 h-44 sm:w-56 sm:h-56 md:w-64 md:h-64 rounded-full overflow-hidden border-4 border-[#FFB800] shadow-2xl shadow-black/50 group">
+                        <img src="Pagina Web Fari/foto perfil/perfil.jpg" alt="Faride Alomia" class="w-full h-full object-cover object-top group-hover:scale-105 transition duration-500">
+                    </div>
 
-                        <h1 class="text-3xl sm:text-5xl font-serif text-[#17121C] font-black leading-tight">
-                            <span class="text-[#2B0A45] font-bold italic" data-es="Fe & Propósito" data-en="Faith & Purpose" data-nl="Geloof & Doel">Fe & Propósito</span>
+                    <!-- TITULAR DE IMPACTO -->
+                    <div class="space-y-2 max-w-3xl mx-auto">
+                        <h1 class="text-4xl sm:text-6xl md:text-7xl font-serif font-black tracking-tight text-white drop-shadow-md">
+                            FARIDE ALOMIA
                         </h1>
-
-                        <p class="text-[#17121C] text-sm sm:text-base leading-relaxed font-semibold opacity-90" data-es="Bienvenido a mi espacio oficial. Aquí encontrarás mi música en YouTube (@farialomia), mi canal 'Aplica Bien' sobre desarrollo de hábitos y vida, mis servicios de mentoría profesional, mi portafolio fotográfico, producción de video y creación de contenido para marcas." data-en="Welcome to my official space. Here you will find my music on YouTube (@farialomia), my 'Aplica Bien' channel on habit and life development, my professional mentoring services, my photography portfolio, video production, and brand content creation." data-nl="Welkom op mijn officiële pagina. Hier vind je mijn muziek op YouTube (@farialomia), mijn kanaal 'Aplica Bien' over gewoonten en levensontwikkeling, mijn professionele mentoring, fotografie portfolio, videoproductie en merkcontent.">
-                            Bienvenido a mi espacio oficial. Aquí encontrarás mi música en YouTube (@farialomia), mi canal "Aplica Bien" sobre desarrollo de hábitos y vida, mis servicios de mentoría profesional, mi portafolio fotográfico, producción de video y creación de contenido para marcas.
+                        <p class="text-xl sm:text-2xl font-script text-[#FFB800] tracking-wide">
+                            "Uniendo el arte, la administración y la fe para crecer con propósito."
                         </p>
-
-                        <div class="flex flex-wrap items-center justify-center lg:justify-start gap-3 pt-2">
-                            <a href="https://www.youtube.com/@farialomia" target="_blank" class="bg-[#2B0A45] hover:bg-[#3A1A55] text-white font-extrabold px-6 py-2.5 rounded-full shadow-md shadow-[#2B0A45]/20 text-xs transition flex items-center gap-2">
-                                <i class="fa-brands fa-youtube text-base text-[#FFB800]"></i> <span data-es="Ver Canal @farialomia" data-en="Visit @farialomia" data-nl="Bekijk Kanaal @farialomia">Ver Canal @farialomia</span>
-                            </a>
-                            <button onclick="showSection('musica')" class="bg-[#FFB800] hover:bg-[#2B0A45] text-[#17121C] hover:text-white font-extrabold px-6 py-2.5 rounded-full shadow-sm text-xs transition flex items-center gap-2">
-                                <i class="fa-solid fa-music"></i> <span data-es="Escuchar Canciones" data-en="Listen to Songs" data-nl="Beluister Liedjes">Escuchar Canciones</span>
-                            </button>
-                        </div>
+                        <p class="text-xs sm:text-sm font-bold uppercase tracking-wider text-[#D8D0E0] pt-1" data-es="Cantautora • Administradora • Fotógrafa" data-en="Singer-Songwriter • Business Admin • Photographer" data-nl="Singer-Songwriter • Bedrijfskundige • Fotograaf">
+                            Cantautora • Administradora • Fotógrafa
+                        </p>
                     </div>
 
+                    <!-- BOTONES DE ACCIÓN DIRECTOS EN HERO -->
+                    <div class="flex flex-wrap items-center justify-center gap-4 pt-4">
+                        <button onclick="showSection('musica')" class="bg-[#FFB800] hover:bg-white text-[#17121C] font-black px-8 py-3.5 rounded-full shadow-xl text-sm transition transform hover:-translate-y-0.5 flex items-center gap-2">
+                            <i class="fa-solid fa-play"></i> <span data-es="Escuchar Canciones ▶" data-en="Listen to Songs ▶" data-nl="Beluister Liedjes ▶">Escuchar Canciones ▶</span>
+                        </button>
+                        <button onclick="showSection('acerca')" class="bg-white/10 hover:bg-white/20 border-2 border-white/40 text-white font-extrabold px-8 py-3.5 rounded-full shadow-lg text-sm transition transform hover:-translate-y-0.5 flex items-center gap-2 backdrop-blur-sm">
+                            <i class="fa-solid fa-heart text-[#FFB800]"></i> <span data-es="Conóceme (Acerca de Mí)" data-en="About Me" data-nl="Over Mij">Conóceme (Acerca de Mí)</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- TARJETA CÁLIDA TEASER CONÓCEME EN EL INICIO -->
+            <div class="py-6 px-4 max-w-7xl mx-auto">
+                <div class="bg-gradient-to-r from-[#2B0A45] to-[#3A1A55] text-white rounded-3xl p-6 sm:p-8 shadow-xl flex flex-col md:flex-row items-center justify-between gap-6 relative overflow-hidden border border-[#FFB800]/30">
+                    <div class="space-y-2 text-center md:text-left">
+                        <span class="inline-block bg-[#FFB800] text-[#17121C] text-[10px] sm:text-xs font-black px-3 py-1 rounded-full uppercase tracking-widest">
+                            ✨ BIENVENIDO A MI ESPACIO
+                        </span>
+                        <h3 class="text-2xl sm:text-3xl font-serif font-bold text-white">
+                            Uniendo fe, orden y propósito
+                        </h3>
+                        <p class="text-xs sm:text-sm text-[#F7F3ED]/90 max-w-2xl leading-relaxed">
+                            "Acompañándote a renovar tus hábitos, estructurar tus proyectos y atesorar momentos reales a través de la música, la fotografía y la mentoría."
+                        </p>
+                    </div>
+                    <button onclick="showSection('acerca')" class="bg-[#FFB800] hover:bg-white text-[#17121C] font-extrabold px-6 py-3 rounded-full text-xs shadow-lg transition flex-shrink-0 flex items-center gap-2">
+                        <span>Conóceme más</span> <i class="fa-solid fa-arrow-right"></i>
+                    </button>
                 </div>
             </div>
 
@@ -620,6 +638,152 @@
 
 
         <!-- ================= SECCIÓN 2: MÚSICA (DIRECTO A LOS VIDEOS CON SLIDER) ================= -->
+        
+        <!-- ================= SECCIÓN: ACERCA DE MÍ ================= -->
+        <section id="sec-acerca" class="page-section">
+            <div class="py-12 px-4 max-w-6xl mx-auto space-y-12">
+                
+                <!-- ENCABEZADO ELEGANTE DE SECCIÓN -->
+                <div class="text-center space-y-3 bg-[#2B0A45] text-white p-8 md:p-10 rounded-3xl shadow-xl relative overflow-hidden">
+                    <div class="absolute -top-12 -right-12 w-48 h-48 bg-[#FFB800]/10 rounded-full blur-2xl"></div>
+                    <span class="inline-block bg-[#FFB800] text-[#17121C] text-xs font-black px-4 py-1 rounded-full uppercase tracking-widest" data-es="CONÓCEME • FARIDE ALOMIA" data-en="ABOUT ME • FARIDE ALOMIA" data-nl="OVER MIJ • FARIDE ALOMIA">
+                        CONÓCEME • FARIDE ALOMIA
+                    </span>
+                    <h2 class="text-3xl sm:text-5xl font-serif font-black" data-es="Cantautora • Administradora • Fotógrafa" data-en="Singer-Songwriter • Business Admin • Photographer" data-nl="Singer-Songwriter • Bedrijfskundige • Fotograaf">
+                        Cantautora • Administradora • Fotógrafa
+                    </h2>
+                    <p class="text-xl sm:text-2xl font-script text-[#FFB800]" data-es="&quot;Uniendo el arte, la administración y la fe para crecer con propósito.&quot;" data-en="&quot;Uniting art, management, and faith to grow with purpose.&quot;" data-nl="&quot;Kunst, management en geloof verenigen om doelgericht te groeien.&quot;">
+                        "Uniendo el arte, la administración y la fe para crecer con propósito."
+                    </p>
+                </div>
+
+                <!-- CONTENIDO PRINCIPAL: FOTO + BIOGRAFÍA COMPLETA -->
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+                    
+                    <!-- FOTO Y TARJETAS DE INSIGNIAS -->
+                    <div class="lg:col-span-5 space-y-6">
+                        <div class="relative mx-auto max-w-sm rounded-3xl overflow-hidden border-4 border-[#FFB800] shadow-2xl bg-white p-3">
+                            <img src="Pagina Web Fari/foto perfil/perfil.jpg" alt="Faride Alomia" class="w-full h-auto rounded-2xl object-cover">
+                            <div class="p-4 text-center bg-[#F7F3ED] rounded-xl mt-3">
+                                <h3 class="text-2xl font-script text-[#2B0A45]">Faride Alomia <span class="text-[#FFB800]">♡</span></h3>
+                                <p class="text-xs font-bold text-[#17121C] opacity-80 uppercase tracking-wider mt-1">Holanda • Colombia</p>
+                            </div>
+                        </div>
+
+                        <!-- BADGES DE TRAYECTORIA Y FORMACIÓN -->
+                        <div class="space-y-3">
+                            <div class="p-4 bg-white rounded-2xl border border-[#D8D0E0] shadow-sm flex items-start gap-3">
+                                <div class="w-10 h-10 rounded-xl bg-[#2B0A45] text-[#FFB800] flex items-center justify-center text-lg flex-shrink-0">
+                                    <i class="fa-solid fa-graduation-cap"></i>
+                                </div>
+                                <div>
+                                    <h4 class="text-sm font-bold text-[#2B0A45]">Administración & Gestión</h4>
+                                    <p class="text-xs text-[#17121C]/80 leading-relaxed">Administradora de Empresas y Tecnóloga en Gestión Administrativa.</p>
+                                </div>
+                            </div>
+
+                            <div class="p-4 bg-white rounded-2xl border border-[#D8D0E0] shadow-sm flex items-start gap-3">
+                                <div class="w-10 h-10 rounded-xl bg-[#2B0A45] text-[#FFB800] flex items-center justify-center text-lg flex-shrink-0">
+                                    <i class="fa-solid fa-camera"></i>
+                                </div>
+                                <div>
+                                    <h4 class="text-sm font-bold text-[#2B0A45]">+5 Años en Fotografía</h4>
+                                    <p class="text-xs text-[#17121C]/80 leading-relaxed">Ganadora de premio fotográfico y destacada en medios y revistas en Colombia.</p>
+                                </div>
+                            </div>
+
+                            <div class="p-4 bg-white rounded-2xl border border-[#D8D0E0] shadow-sm flex items-start gap-3">
+                                <div class="w-10 h-10 rounded-xl bg-[#2B0A45] text-[#FFB800] flex items-center justify-center text-lg flex-shrink-0">
+                                    <i class="fa-solid fa-music"></i>
+                                </div>
+                                <div>
+                                    <h4 class="text-sm font-bold text-[#2B0A45]">Música & Composición</h4>
+                                    <p class="text-xs text-[#17121C]/80 leading-relaxed">Cantautora con composiciones inspiradas en la fe, historias reales y propósito.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- TEXTO DE BIOGRAFÍA COMPLETA -->
+                    <div class="lg:col-span-7 space-y-6">
+                        
+                        <!-- CITA INSPIRADORA -->
+                        <div class="p-6 bg-[#2B0A45]/5 border-l-4 border-[#2B0A45] rounded-r-2xl space-y-2">
+                            <i class="fa-solid fa-quote-left text-2xl text-[#FFB800]"></i>
+                            <p class="text-base sm:text-lg font-serif italic text-[#2B0A45] font-semibold leading-relaxed">
+                                "Creo que la fe, el arte y la buena administración no están separados: cuando ponemos a Jesús en el centro y aplicamos orden, sabiduría y constancia, nuestra vida diaria empieza a transformarse."
+                            </p>
+                        </div>
+
+                        <div class="space-y-4 text-[#17121C] text-sm sm:text-base leading-relaxed">
+                            <p>
+                                Soy <strong>Faride</strong>, administradora de empresas y tecnóloga en gestión administrativa, con formación complementaria en gerencia del talento humano, estados financieros, mercadeo, emprendimiento y promoción social de la comunidad. A lo largo de mi camino he unido la formación práctica con el acompañamiento humano, el arte y la vida espiritual.
+                            </p>
+
+                            <p>
+                                En la <strong>fotografía</strong> cuento con más de 5 años de experiencia. Tuve el honor de ser galardonada por una fundación fotográfica y de salir en varios medios de comunicación y revistas en mi país. Sin embargo, desde que conocí a Jesús, le di a mi arte un propósito más profundo, humano y familiar: capturar la esencia de la vida, disfrutar los momentos en comunidad y atesorar recuerdos reales con sentido.
+                            </p>
+
+                            <p>
+                                La <strong>música</strong> siempre ha hecho parte de mi vida. Como cantautora, encuentro en cada canción un espacio cercano para compartir reflexiones, fe y vivencias reales que abrazan el corazón.
+                            </p>
+                        </div>
+
+                        <!-- TARJETA: QUÉ ENCONTRARÁS EN ESTE ESPACIO -->
+                        <div class="bg-white p-6 rounded-3xl border border-[#D8D0E0] shadow-md space-y-4">
+                            <h3 class="text-lg font-bold text-[#2B0A45] flex items-center gap-2">
+                                <i class="fa-solid fa-heart text-[#FFB800]"></i>
+                                En este espacio compartimos herramientas aplicables para ayudarte a:
+                            </h3>
+
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs sm:text-sm font-semibold text-[#17121C]">
+                                <div class="p-3 bg-[#F7F3ED] rounded-2xl flex items-center gap-2.5">
+                                    <span class="text-lg">🌱</span>
+                                    <span>Renovar tus hábitos y cultivar crecimiento personal y espiritual.</span>
+                                </div>
+                                <div class="p-3 bg-[#F7F3ED] rounded-2xl flex items-center gap-2.5">
+                                    <span class="text-lg">⏳</span>
+                                    <span>Organizar mejor tu tiempo y tus prioridades.</span>
+                                </div>
+                                <div class="p-3 bg-[#F7F3ED] rounded-2xl flex items-center gap-2.5">
+                                    <span class="text-lg">💡</span>
+                                    <span>Fortalecer y ordenar tus finanzas.</span>
+                                </div>
+                                <div class="p-3 bg-[#F7F3ED] rounded-2xl flex items-center gap-2.5">
+                                    <span class="text-lg">🚀</span>
+                                    <span>Dar forma y hacer crecer tus proyectos o emprendimientos con propósito.</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- MENSAJE FINAL Y LLAMADO A LA ACCIÓN -->
+                        <div class="p-6 bg-[#2B0A45] text-white rounded-3xl space-y-4 text-center">
+                            <p class="text-base sm:text-lg font-script text-[#FFB800] leading-relaxed">
+                                "Si buscas un lugar cercano, real y práctico para crecer paso a paso de la mano de Dios, este espacio es para ti. 🫂💗"
+                            </p>
+                            
+                            <div class="flex flex-wrap items-center justify-center gap-3 pt-2">
+                                <button onclick="showSection('mentoring')" class="bg-[#FFB800] hover:bg-white text-[#17121C] font-extrabold px-5 py-2.5 rounded-full text-xs transition">
+                                    💬 Agendar Mentoría
+                                </button>
+                                <button onclick="showSection('portafolio')" class="bg-white/20 hover:bg-white/30 text-white font-extrabold px-5 py-2.5 rounded-full text-xs transition">
+                                    📷 Ver Portafolio Fotográfico
+                                </button>
+                                <button onclick="showSection('musica')" class="bg-white/20 hover:bg-white/30 text-white font-extrabold px-5 py-2.5 rounded-full text-xs transition">
+                                    🎵 Escuchar Música
+                                </button>
+                                <button onclick="showSection('recursos')" class="bg-white/20 hover:bg-white/30 text-white font-extrabold px-5 py-2.5 rounded-full text-xs transition">
+                                    📥 Recursos Gratis
+                                </button>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
         <section id="sec-musica" class="page-section">
             <div class="py-4 md:py-6 px-4 max-w-7xl mx-auto space-y-4">
                 
