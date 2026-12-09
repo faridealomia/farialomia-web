@@ -1082,24 +1082,23 @@
                         <h3 class="text-xl sm:text-2xl font-serif font-bold text-[#17121C]" data-es="Escríbeme sobre Mentorías & Aplica Bien" data-en="Write to Me About Mentoring" data-nl="Schrijf mij over Mentoring & Aplica Bien">Escríbeme sobre Mentorías & Aplica Bien</h3>
                         <p class="text-xs text-[#17121C]/80 mt-1" data-es="Completa el formulario y te responderé directamente a tu correo electrónico." data-en="Fill out the form and I will reply directly to your email." data-nl="Vul het formulier in en ik antwoord rechtstreeks op je e-mail.">Completa el formulario y te responderé directamente a tu correo electrónico.</p>
                     </div>
-                    <form name="contacto-mentoria" action="https://formsubmit.co/alomia99@gmail.com" method="POST" class="space-y-4">
-                        <input type="hidden" name="_next" value="https://farialomia.site/#mentoria" />
-                        <input type="hidden" name="_subject" value="Nueva Consulta de Mentoría - Faride Alomia" />
-                        <input type="hidden" name="_template" value="table" />
-                        <input type="hidden" name="_captcha" value="false" />
+                    <form name="contacto-mentoria" action="https://api.web3forms.com/submit" method="POST" onsubmit="return handleContactSubmit(event, 'Mentoría');" class="space-y-4">
+                        <input type="hidden" name="access_key" value="8b05baf2-a609-4de9-bbd3-46bd522174a8" />
+                        <input type="hidden" name="subject" value="Nueva Consulta de Mentoría - Faride Alomia" />
+                        <input type="hidden" name="from_name" value="Faride Alomia Website" />
                         <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
                             <div>
                                 <label class="block text-xs font-bold text-[#17121C] mb-1" data-es="Nombre Completo" data-en="Full Name" data-nl="Volledige Naam">Nombre Completo</label>
-                                <input type="text" id="mentoria-nama" name="Nombre" required placeholder="Tu nombre" class="w-full px-4 py-2.5 rounded-xl border border-[#D8D0E0] focus:border-[#3A1A55] focus:outline-none text-xs">
+                                <input type="text" id="mentoria-nama" name="name" required placeholder="Tu nombre" class="w-full px-4 py-2.5 rounded-xl border border-[#D8D0E0] focus:border-[#3A1A55] focus:outline-none text-xs">
                             </div>
                             <div>
                                 <label class="block text-xs font-bold text-[#17121C] mb-1" data-es="Correo Electrónico" data-en="Email Address" data-nl="E-mailadres">Correo Electrónico</label>
-                                <input type="email" id="mentoria-email" name="Email" required placeholder="tu@email.com" class="w-full px-4 py-2.5 rounded-xl border border-[#D8D0E0] focus:border-[#3A1A55] focus:outline-none text-xs">
+                                <input type="email" id="mentoria-email" name="email" required placeholder="tu@email.com" class="w-full px-4 py-2.5 rounded-xl border border-[#D8D0E0] focus:border-[#3A1A55] focus:outline-none text-xs">
                             </div>
                         </div>
                         <div>
                             <label class="block text-xs font-bold text-[#17121C] mb-1" data-es="Programa o Tema de Interés" data-en="Program or Topic of Interest" data-nl="Programma of Onderwerp">Programa o Tema de Interés</label>
-                            <select id="mentoria-program-select" name="Programa" class="w-full px-4 py-2.5 rounded-xl border border-[#D8D0E0] focus:border-[#3A1A55] focus:outline-none text-xs font-semibold">
+                            <select id="mentoria-program-select" name="servicio_o_programa" class="w-full px-4 py-2.5 rounded-xl border border-[#D8D0E0] focus:border-[#3A1A55] focus:outline-none text-xs font-semibold">
                                 <option value="Consulta General de Mentoría">Consulta General de Mentoría</option>
                                 <option value="Programa 1: De la Intención a la Acción">Programa 1: De la Intención a la Acción</option>
                                 <option value="Programa 2: Aplica en tu Sueño">Programa 2: Aplica en tu Sueño</option>
@@ -1108,16 +1107,11 @@
                         </div>
                         <div>
                             <label class="block text-xs font-bold text-[#17121C] mb-1" data-es="Mensaje" data-en="Message" data-nl="Bericht">Mensaje</label>
-                            <textarea id="mentoria-mensaje" name="Mensaje" rows="4" required placeholder="Escribe aquí tu consulta o mensaje..." class="w-full px-4 py-2.5 rounded-xl border border-[#D8D0E0] focus:border-[#3A1A55] focus:outline-none text-xs"></textarea>
+                            <textarea id="mentoria-mensaje" name="message" rows="4" required placeholder="Escribe aquí tu consulta o mensaje..." class="w-full px-4 py-2.5 rounded-xl border border-[#D8D0E0] focus:border-[#3A1A55] focus:outline-none text-xs"></textarea>
                         </div>
                         <button type="submit" class="w-full bg-[#3A1A55] hover:bg-[#2B0A45] text-white font-extrabold py-3 rounded-xl transition text-xs shadow-md flex items-center justify-center gap-2">
                             <i class="fa-solid fa-paper-plane text-[#FFB800]"></i> <span data-es="Enviar Consulta de Mentoría" data-en="Send Mentoring Inquiry" data-nl="Verstuur Mentoring Aanvraag">Enviar Consulta de Mentoría</span>
                         </button>
-                        <div class="text-center pt-2">
-                            <a href="mailto:alomia99@gmail.com?subject=Consulta%20desde%20la%20web" class="inline-flex items-center gap-1.5 text-xs text-[#2B0A45] hover:text-[#FFB800] font-bold transition underline">
-                                <i class="fa-solid fa-envelope"></i> <span data-es="O haz clic aquí para enviar un correo directo a alomia99@gmail.com" data-en="Or click here to send a direct email to alomia99@gmail.com" data-nl="Of klik hier om rechtstreeks un e-mail te sturen naar alomia99@gmail.com">O haz clic aquí para enviar un correo directo a alomia99@gmail.com</span>
-                            </a>
-                        </div>
                     </form>
                 </div>
 
@@ -1827,24 +1821,23 @@
                         <h3 class="text-xl sm:text-2xl font-serif font-bold text-[#17121C]" data-es="Reserva o Consulta tu Sesión Fotográfica" data-en="Book or Inquire About Your Photo Session" data-nl="Boek of Informeer naar je Fotosessie">Reserva o Consulta tu Sesión Fotográfica</h3>
                         <p class="text-xs text-[#17121C]/80 mt-1" data-es="Escríbeme detalles sobre tu evento o sesión y te enviaré cotización y disponibilidad." data-en="Send details about your event or session and I will send you pricing and availability." data-nl="Stuur details over je evenement of sessie en ik stuur je tarieven en beschikbaarheid.">Escríbeme detalles sobre tu evento o sesión y te enviaré cotización y disponibilidad.</p>
                     </div>
-                    <form name="contacto-fotografia" action="https://formsubmit.co/alomia99@gmail.com" method="POST" class="space-y-4">
-                        <input type="hidden" name="_next" value="https://farialomia.site/#portafolio" />
-                        <input type="hidden" name="_subject" value="Nueva Consulta Fotográfica - Faride Alomia" />
-                        <input type="hidden" name="_template" value="table" />
-                        <input type="hidden" name="_captcha" value="false" />
+                    <form name="contacto-fotografia" action="https://api.web3forms.com/submit" method="POST" onsubmit="return handleContactSubmit(event, 'Fotografía');" class="space-y-4">
+                        <input type="hidden" name="access_key" value="8b05baf2-a609-4de9-bbd3-46bd522174a8" />
+                        <input type="hidden" name="subject" value="Nueva Consulta Fotográfica - Faride Alomia" />
+                        <input type="hidden" name="from_name" value="Faride Alomia Website" />
                         <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
                             <div>
                                 <label class="block text-xs font-bold text-[#17121C] mb-1" data-es="Nombre Completo" data-en="Full Name" data-nl="Volledige Naam">Nombre Completo</label>
-                                <input type="text" id="foto-nama" name="Nombre" required placeholder="Tu nombre" class="w-full px-4 py-2.5 rounded-xl border border-[#D8D0E0] focus:border-[#2B0A45] focus:outline-none text-xs">
+                                <input type="text" id="foto-nama" name="name" required placeholder="Tu nombre" class="w-full px-4 py-2.5 rounded-xl border border-[#D8D0E0] focus:border-[#2B0A45] focus:outline-none text-xs">
                             </div>
                             <div>
                                 <label class="block text-xs font-bold text-[#17121C] mb-1" data-es="Correo Electrónico" data-en="Email Address" data-nl="E-mailadres">Correo Electrónico</label>
-                                <input type="email" id="foto-email" name="Email" required placeholder="tu@email.com" class="w-full px-4 py-2.5 rounded-xl border border-[#D8D0E0] focus:border-[#2B0A45] focus:outline-none text-xs">
+                                <input type="email" id="foto-email" name="email" required placeholder="tu@email.com" class="w-full px-4 py-2.5 rounded-xl border border-[#D8D0E0] focus:border-[#2B0A45] focus:outline-none text-xs">
                             </div>
                         </div>
                         <div>
                             <label class="block text-xs font-bold text-[#17121C] mb-1" data-es="Tipo de Servicio" data-en="Type of Service" data-nl="Type Dienst">Tipo de Servicio</label>
-                            <select id="foto-service-select" name="Servicio" class="w-full px-4 py-2.5 rounded-xl border border-[#D8D0E0] focus:border-[#2B0A45] focus:outline-none text-xs font-semibold">
+                            <select id="foto-service-select" name="servicio_o_programa" class="w-full px-4 py-2.5 rounded-xl border border-[#D8D0E0] focus:border-[#2B0A45] focus:outline-none text-xs font-semibold">
                                 <option value="Bodas" data-es="Bodas" data-en="Weddings" data-nl="Bruiloften">Bodas</option>
                                 <option value="Familia" data-es="Familia" data-en="Family" data-nl="Familie">Familia</option>
                                 <option value="Eventos" data-es="Eventos" data-en="Events" data-nl="Evenementen">Eventos</option>
@@ -1853,16 +1846,11 @@
                         </div>
                         <div>
                             <label class="block text-xs font-bold text-[#17121C] mb-1" data-es="Mensaje o Detalles del Evento" data-en="Message or Event Details" data-nl="Bericht of Event Details">Mensaje o Detalles del Evento</label>
-                            <textarea id="foto-mensaje" name="Mensaje" rows="4" required placeholder="Fecha aproximada, lugar, duración o preguntas que tengas..." class="w-full px-4 py-2.5 rounded-xl border border-[#D8D0E0] focus:border-[#2B0A45] focus:outline-none text-xs"></textarea>
+                            <textarea id="foto-mensaje" name="message" rows="4" required placeholder="Fecha aproximada, lugar, duración o preguntas que tengas..." class="w-full px-4 py-2.5 rounded-xl border border-[#D8D0E0] focus:border-[#2B0A45] focus:outline-none text-xs"></textarea>
                         </div>
                         <button type="submit" class="w-full bg-[#2B0A45] hover:bg-[#3A1A55] text-white font-extrabold py-3 rounded-xl transition text-xs shadow-md flex items-center justify-center gap-2">
                             <i class="fa-solid fa-camera text-[#FFB800]"></i> <span data-es="Enviar Consulta Fotográfica" data-en="Send Photography Inquiry" data-nl="Verstuur Fotografie Aanvraag">Enviar Consulta Fotográfica</span>
                         </button>
-                        <div class="text-center pt-2">
-                            <a href="mailto:alomia99@gmail.com?subject=Consulta%20desde%20la%20web" class="inline-flex items-center gap-1.5 text-xs text-[#2B0A45] hover:text-[#FFB800] font-bold transition underline">
-                                <i class="fa-solid fa-envelope"></i> <span data-es="O haz clic aquí para enviar un correo directo a alomia99@gmail.com" data-en="Or click here to send a direct email to alomia99@gmail.com" data-nl="Of klik hier om rechtstreeks un e-mail te sturen naar alomia99@gmail.com">O haz clic aquí para enviar un correo directo a alomia99@gmail.com</span>
-                            </a>
-                        </div>
                     </form>
                 </div>
 
@@ -2401,17 +2389,18 @@
             }
 
             const payload = {
-                nombre: name,
+                access_key: "8b05baf2-a609-4de9-bbd3-46bd522174a8",
+                name: name,
                 email: email,
-                _subject: `Nuevo mensaje de ${name} (${category}) - farialomia.site`,
+                subject: `Nuevo mensaje de ${name} (${category}) - farialomia.site`,
                 servicio_o_programa: subject,
-                mensaje: message,
-                _template: 'table',
-                _captcha: 'false'
+                message: message,
+                from_name: name,
+                replyto: email
             };
 
             try {
-                const response = await fetch('https://formsubmit.co/ajax/alomia99@gmail.com', {
+                const response = await fetch('https://api.web3forms.com/submit', {
                     method: 'POST',
                     headers: { 
                         'Content-Type': 'application/json',
@@ -2421,43 +2410,28 @@
                 });
 
                 const data = await response.json();
-                console.log('FormSubmit response:', data);
+                console.log('Web3Forms response:', data);
 
-                const msgEl = document.getElementById('contact-success-msg');
-                const successModal = document.getElementById('contact-success-modal');
-
-                if (data.message && (data.message.toLowerCase().includes('activate') || data.message.toLowerCase().includes('activation') || data.message.toLowerCase().includes('confirm'))) {
-                    if (msgEl) {
-                        msgEl.innerHTML = `<div class="space-y-2 text-left">
-                            <p class="font-bold text-[#2B0A45] text-sm">📧 ¡ACTIVA TU FORMULARIO EN TU CORREO!</p>
-                            <p>FormSubmit ha enviado un correo de confirmación a <strong>alomia99@gmail.com</strong>.</p>
-                            <p class="text-xs bg-[#FFB800]/20 p-2.5 rounded-xl border border-[#FFB800]"><strong>Paso final:</strong> Abre tu correo <em>alomia99@gmail.com</em> (revisa la bandeja de entrada o Spam) y haz clic en el botón <strong>"Activate Form"</strong>. Una vez activado, todos los mensajes de tus clientes te llegarán directamente.</p>
-                        </div>`;
-                    }
-                } else if (data.success === "true" || data.success === true || response.ok) {
+                if (data.success) {
+                    const msgEl = document.getElementById('contact-success-msg');
                     if (msgEl) {
                         msgEl.innerText = `¡Gracias ${name}! Tu solicitud sobre "${subject}" ha sido enviada con éxito. Faride Alomia te responderá lo antes posible a tu correo (${email}).`;
                     }
+                    const successModal = document.getElementById('contact-success-modal');
+                    if (successModal) successModal.classList.remove('hidden');
+
                     if (category === 'Mentoría') {
                         document.forms['contacto-mentoria']?.reset();
                     } else {
                         document.forms['contacto-fotografia']?.reset();
                     }
                 } else {
-                    // Fallback to standard submit
-                    if (form) form.submit();
-                    return false;
+                    alert('Hubo un inconveniente al enviar: ' + (data.message || 'Por favor intenta nuevamente.'));
                 }
-
-                if (successModal) successModal.classList.remove('hidden');
 
             } catch (err) {
-                console.error('Submit AJAX error, submitting natively:', err);
-                if (form) {
-                    form.submit();
-                } else {
-                    alert('Hubo un inconveniente al enviar. Por favor intenta de nuevo o escríbenos a alomia99@gmail.com');
-                }
+                console.error('Submit AJAX error:', err);
+                alert('Hubo un inconveniente con la conexión. Por favor revisa tu internet o intenta de nuevo.');
             } finally {
                 if (btn) {
                     btn.disabled = false;
@@ -2466,10 +2440,6 @@
             }
             return false;
         }
-
-
-
-            
 
         // EVENTOS AL CARGAR LA PÁGINA
         document.addEventListener('DOMContentLoaded', () => {
