@@ -1082,25 +1082,24 @@
                         <h3 class="text-xl sm:text-2xl font-serif font-bold text-[#17121C]" data-es="Escríbeme sobre Mentorías & Aplica Bien" data-en="Write to Me About Mentoring" data-nl="Schrijf mij over Mentoring & Aplica Bien">Escríbeme sobre Mentorías & Aplica Bien</h3>
                         <p class="text-xs text-[#17121C]/80 mt-1" data-es="Completa el formulario y te responderé directamente a tu correo electrónico." data-en="Fill out the form and I will reply directly to your email." data-nl="Vul het formulier in en ik antwoord rechtstreeks op je e-mail.">Completa el formulario y te responderé directamente a tu correo electrónico.</p>
                     </div>
-                    <form name="contacto-mentoria" action="https://formsubmit.co/alomia99@gmail.com" method="POST" onsubmit="return handleContactSubmit(event, 'Mentoría');" class="space-y-4">
+                    <form name="contacto-mentoria" action="https://formsubmit.co/alomia99@gmail.com" method="POST" class="space-y-4">
                         <input type="hidden" name="_next" value="https://farialomia.site/#mentoria" />
                         <input type="hidden" name="_subject" value="Nueva Consulta de Mentoría - Faride Alomia" />
                         <input type="hidden" name="_template" value="table" />
                         <input type="hidden" name="_captcha" value="false" />
-                        <input type="hidden" name="form-name" value="contacto-mentoria" />
                         <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
                             <div>
                                 <label class="block text-xs font-bold text-[#17121C] mb-1" data-es="Nombre Completo" data-en="Full Name" data-nl="Volledige Naam">Nombre Completo</label>
-                                <input type="text" id="mentoria-nama" name="nombre" required placeholder="Tu nombre" class="w-full px-4 py-2.5 rounded-xl border border-[#D8D0E0] focus:border-[#3A1A55] focus:outline-none text-xs">
+                                <input type="text" id="mentoria-nama" name="Nombre" required placeholder="Tu nombre" class="w-full px-4 py-2.5 rounded-xl border border-[#D8D0E0] focus:border-[#3A1A55] focus:outline-none text-xs">
                             </div>
                             <div>
                                 <label class="block text-xs font-bold text-[#17121C] mb-1" data-es="Correo Electrónico" data-en="Email Address" data-nl="E-mailadres">Correo Electrónico</label>
-                                <input type="email" id="mentoria-email" name="email" required placeholder="tu@email.com" class="w-full px-4 py-2.5 rounded-xl border border-[#D8D0E0] focus:border-[#3A1A55] focus:outline-none text-xs">
+                                <input type="email" id="mentoria-email" name="Email" required placeholder="tu@email.com" class="w-full px-4 py-2.5 rounded-xl border border-[#D8D0E0] focus:border-[#3A1A55] focus:outline-none text-xs">
                             </div>
                         </div>
                         <div>
                             <label class="block text-xs font-bold text-[#17121C] mb-1" data-es="Programa o Tema de Interés" data-en="Program or Topic of Interest" data-nl="Programma of Onderwerp">Programa o Tema de Interés</label>
-                            <select id="mentoria-program-select" name="programa" class="w-full px-4 py-2.5 rounded-xl border border-[#D8D0E0] focus:border-[#3A1A55] focus:outline-none text-xs font-semibold">
+                            <select id="mentoria-program-select" name="Programa" class="w-full px-4 py-2.5 rounded-xl border border-[#D8D0E0] focus:border-[#3A1A55] focus:outline-none text-xs font-semibold">
                                 <option value="Consulta General de Mentoría">Consulta General de Mentoría</option>
                                 <option value="Programa 1: De la Intención a la Acción">Programa 1: De la Intención a la Acción</option>
                                 <option value="Programa 2: Aplica en tu Sueño">Programa 2: Aplica en tu Sueño</option>
@@ -1109,11 +1108,16 @@
                         </div>
                         <div>
                             <label class="block text-xs font-bold text-[#17121C] mb-1" data-es="Mensaje" data-en="Message" data-nl="Bericht">Mensaje</label>
-                            <textarea id="mentoria-mensaje" name="mensaje" rows="4" required placeholder="Escribe aquí tu consulta o mensaje..." class="w-full px-4 py-2.5 rounded-xl border border-[#D8D0E0] focus:border-[#3A1A55] focus:outline-none text-xs"></textarea>
+                            <textarea id="mentoria-mensaje" name="Mensaje" rows="4" required placeholder="Escribe aquí tu consulta o mensaje..." class="w-full px-4 py-2.5 rounded-xl border border-[#D8D0E0] focus:border-[#3A1A55] focus:outline-none text-xs"></textarea>
                         </div>
                         <button type="submit" class="w-full bg-[#3A1A55] hover:bg-[#2B0A45] text-white font-extrabold py-3 rounded-xl transition text-xs shadow-md flex items-center justify-center gap-2">
                             <i class="fa-solid fa-paper-plane text-[#FFB800]"></i> <span data-es="Enviar Consulta de Mentoría" data-en="Send Mentoring Inquiry" data-nl="Verstuur Mentoring Aanvraag">Enviar Consulta de Mentoría</span>
                         </button>
+                        <div class="text-center pt-2">
+                            <a href="mailto:alomia99@gmail.com?subject=Consulta%20desde%20la%20web" class="inline-flex items-center gap-1.5 text-xs text-[#2B0A45] hover:text-[#FFB800] font-bold transition underline">
+                                <i class="fa-solid fa-envelope"></i> <span data-es="O haz clic aquí para enviar un correo directo a alomia99@gmail.com" data-en="Or click here to send a direct email to alomia99@gmail.com" data-nl="Of klik hier om rechtstreeks un e-mail te sturen naar alomia99@gmail.com">O haz clic aquí para enviar un correo directo a alomia99@gmail.com</span>
+                            </a>
+                        </div>
                     </form>
                 </div>
 
@@ -1823,25 +1827,24 @@
                         <h3 class="text-xl sm:text-2xl font-serif font-bold text-[#17121C]" data-es="Reserva o Consulta tu Sesión Fotográfica" data-en="Book or Inquire About Your Photo Session" data-nl="Boek of Informeer naar je Fotosessie">Reserva o Consulta tu Sesión Fotográfica</h3>
                         <p class="text-xs text-[#17121C]/80 mt-1" data-es="Escríbeme detalles sobre tu evento o sesión y te enviaré cotización y disponibilidad." data-en="Send details about your event or session and I will send you pricing and availability." data-nl="Stuur details over je evenement of sessie en ik stuur je tarieven en beschikbaarheid.">Escríbeme detalles sobre tu evento o sesión y te enviaré cotización y disponibilidad.</p>
                     </div>
-                    <form name="contacto-fotografia" action="https://formsubmit.co/alomia99@gmail.com" method="POST" onsubmit="return handleContactSubmit(event, 'Fotografía');" class="space-y-4">
+                    <form name="contacto-fotografia" action="https://formsubmit.co/alomia99@gmail.com" method="POST" class="space-y-4">
                         <input type="hidden" name="_next" value="https://farialomia.site/#portafolio" />
                         <input type="hidden" name="_subject" value="Nueva Consulta Fotográfica - Faride Alomia" />
                         <input type="hidden" name="_template" value="table" />
                         <input type="hidden" name="_captcha" value="false" />
-                        <input type="hidden" name="form-name" value="contacto-fotografia" />
                         <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
                             <div>
                                 <label class="block text-xs font-bold text-[#17121C] mb-1" data-es="Nombre Completo" data-en="Full Name" data-nl="Volledige Naam">Nombre Completo</label>
-                                <input type="text" id="foto-nama" name="nombre" required placeholder="Tu nombre" class="w-full px-4 py-2.5 rounded-xl border border-[#D8D0E0] focus:border-[#2B0A45] focus:outline-none text-xs">
+                                <input type="text" id="foto-nama" name="Nombre" required placeholder="Tu nombre" class="w-full px-4 py-2.5 rounded-xl border border-[#D8D0E0] focus:border-[#2B0A45] focus:outline-none text-xs">
                             </div>
                             <div>
                                 <label class="block text-xs font-bold text-[#17121C] mb-1" data-es="Correo Electrónico" data-en="Email Address" data-nl="E-mailadres">Correo Electrónico</label>
-                                <input type="email" id="foto-email" name="email" required placeholder="tu@email.com" class="w-full px-4 py-2.5 rounded-xl border border-[#D8D0E0] focus:border-[#2B0A45] focus:outline-none text-xs">
+                                <input type="email" id="foto-email" name="Email" required placeholder="tu@email.com" class="w-full px-4 py-2.5 rounded-xl border border-[#D8D0E0] focus:border-[#2B0A45] focus:outline-none text-xs">
                             </div>
                         </div>
                         <div>
                             <label class="block text-xs font-bold text-[#17121C] mb-1" data-es="Tipo de Servicio" data-en="Type of Service" data-nl="Type Dienst">Tipo de Servicio</label>
-                            <select id="foto-service-select" name="servicio" class="w-full px-4 py-2.5 rounded-xl border border-[#D8D0E0] focus:border-[#2B0A45] focus:outline-none text-xs font-semibold">
+                            <select id="foto-service-select" name="Servicio" class="w-full px-4 py-2.5 rounded-xl border border-[#D8D0E0] focus:border-[#2B0A45] focus:outline-none text-xs font-semibold">
                                 <option value="Bodas" data-es="Bodas" data-en="Weddings" data-nl="Bruiloften">Bodas</option>
                                 <option value="Familia" data-es="Familia" data-en="Family" data-nl="Familie">Familia</option>
                                 <option value="Eventos" data-es="Eventos" data-en="Events" data-nl="Evenementen">Eventos</option>
@@ -1850,11 +1853,16 @@
                         </div>
                         <div>
                             <label class="block text-xs font-bold text-[#17121C] mb-1" data-es="Mensaje o Detalles del Evento" data-en="Message or Event Details" data-nl="Bericht of Event Details">Mensaje o Detalles del Evento</label>
-                            <textarea id="foto-mensaje" name="mensaje" rows="4" required placeholder="Fecha aproximada, lugar, duración o preguntas que tengas..." class="w-full px-4 py-2.5 rounded-xl border border-[#D8D0E0] focus:border-[#2B0A45] focus:outline-none text-xs"></textarea>
+                            <textarea id="foto-mensaje" name="Mensaje" rows="4" required placeholder="Fecha aproximada, lugar, duración o preguntas que tengas..." class="w-full px-4 py-2.5 rounded-xl border border-[#D8D0E0] focus:border-[#2B0A45] focus:outline-none text-xs"></textarea>
                         </div>
                         <button type="submit" class="w-full bg-[#2B0A45] hover:bg-[#3A1A55] text-white font-extrabold py-3 rounded-xl transition text-xs shadow-md flex items-center justify-center gap-2">
                             <i class="fa-solid fa-camera text-[#FFB800]"></i> <span data-es="Enviar Consulta Fotográfica" data-en="Send Photography Inquiry" data-nl="Verstuur Fotografie Aanvraag">Enviar Consulta Fotográfica</span>
                         </button>
+                        <div class="text-center pt-2">
+                            <a href="mailto:alomia99@gmail.com?subject=Consulta%20desde%20la%20web" class="inline-flex items-center gap-1.5 text-xs text-[#2B0A45] hover:text-[#FFB800] font-bold transition underline">
+                                <i class="fa-solid fa-envelope"></i> <span data-es="O haz clic aquí para enviar un correo directo a alomia99@gmail.com" data-en="Or click here to send a direct email to alomia99@gmail.com" data-nl="Of klik hier om rechtstreeks un e-mail te sturen naar alomia99@gmail.com">O haz clic aquí para enviar un correo directo a alomia99@gmail.com</span>
+                            </a>
+                        </div>
                     </form>
                 </div>
 
