@@ -1082,11 +1082,10 @@
                         <h3 class="text-xl sm:text-2xl font-serif font-bold text-[#17121C]" data-es="Escríbeme sobre Mentorías & Aplica Bien" data-en="Write to Me About Mentoring" data-nl="Schrijf mij over Mentoring & Aplica Bien">Escríbeme sobre Mentorías & Aplica Bien</h3>
                         <p class="text-xs text-[#17121C]/80 mt-1" data-es="Completa el formulario y te responderé directamente a tu correo electrónico." data-en="Fill out the form and I will reply directly to your email." data-nl="Vul het formulier in en ik antwoord rechtstreeks op je e-mail.">Completa el formulario y te responderé directamente a tu correo electrónico.</p>
                     </div>
-                    <form name="contacto-mentoria" action="https://api.web3forms.com/submit" method="POST" class="space-y-4">
+                    <form name="contacto-mentoria" action="https://api.web3forms.com/submit" method="POST" onsubmit="return handleContactSubmit(event, 'Mentoría');" class="space-y-4">
                         <input type="hidden" name="access_key" value="8b05baf2-a609-4de9-bbd3-46bd522174a8" />
                         <input type="hidden" name="subject" value="Nueva Consulta de Mentoría - Faride Alomia" />
                         <input type="hidden" name="from_name" value="Faride Alomia Website" />
-                        <input type="hidden" name="redirect" value="https://web3forms.com/success" />
                         <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
                             <div>
                                 <label class="block text-xs font-bold text-[#17121C] mb-1" data-es="Nombre Completo" data-en="Full Name" data-nl="Volledige Naam">Nombre Completo</label>
@@ -1822,11 +1821,10 @@
                         <h3 class="text-xl sm:text-2xl font-serif font-bold text-[#17121C]" data-es="Reserva o Consulta tu Sesión Fotográfica" data-en="Book or Inquire About Your Photo Session" data-nl="Boek of Informeer naar je Fotosessie">Reserva o Consulta tu Sesión Fotográfica</h3>
                         <p class="text-xs text-[#17121C]/80 mt-1" data-es="Escríbeme detalles sobre tu evento o sesión y te enviaré cotización y disponibilidad." data-en="Send details about your event or session and I will send you pricing and availability." data-nl="Stuur details over je evenement of sessie en ik stuur je tarieven en beschikbaarheid.">Escríbeme detalles sobre tu evento o sesión y te enviaré cotización y disponibilidad.</p>
                     </div>
-                    <form name="contacto-fotografia" action="https://api.web3forms.com/submit" method="POST" class="space-y-4">
+                    <form name="contacto-fotografia" action="https://api.web3forms.com/submit" method="POST" onsubmit="return handleContactSubmit(event, 'Fotografía');" class="space-y-4">
                         <input type="hidden" name="access_key" value="8b05baf2-a609-4de9-bbd3-46bd522174a8" />
                         <input type="hidden" name="subject" value="Nueva Consulta Fotográfica - Faride Alomia" />
                         <input type="hidden" name="from_name" value="Faride Alomia Website" />
-                        <input type="hidden" name="redirect" value="https://web3forms.com/success" />
                         <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
                             <div>
                                 <label class="block text-xs font-bold text-[#17121C] mb-1" data-es="Nombre Completo" data-en="Full Name" data-nl="Volledige Naam">Nombre Completo</label>
@@ -2390,16 +2388,11 @@
                 return false;
             }
 
-            const payload = {
-                access_key: "8b05baf2-a609-4de9-bbd3-46bd522174a8",
-                name: name,
-                email: email,
-                subject: `Nuevo mensaje de ${name} (${category}) - farialomia.site`,
-                servicio_o_programa: subject,
-                message: message,
-                from_name: name,
-                replyto: email
-            };
+            const formData = form ? new FormData(form) : new FormData();
+            const object = Object.fromEntries(formData);
+            object.access_key = "8b05baf2-a609-4de9-bbd3-46bd522174a8";
+            object.subject = `Nuevo mensaje de ${name} (${category}) - farialomia.site`;
+            object.servicio_o_programa = subject;
 
             try {
                 const response = await fetch('https://api.web3forms.com/submit', {
@@ -2408,13 +2401,13 @@
                         'Content-Type': 'application/json',
                         'Accept': 'application/json'
                     },
-                    body: JSON.stringify(payload)
+                    body: JSON.stringify(object)
                 });
 
                 const data = await response.json();
                 console.log('Web3Forms response:', data);
 
-                if (data.success) {
+                if (data.success || response.status === 200) {
                     const msgEl = document.getElementById('contact-success-msg');
                     if (msgEl) {
                         msgEl.innerText = `¡Gracias ${name}! Tu solicitud sobre "${subject}" ha sido enviada con éxito. Faride Alomia te responderá lo antes posible a tu correo (${email}).`;
@@ -2422,18 +2415,14 @@
                     const successModal = document.getElementById('contact-success-modal');
                     if (successModal) successModal.classList.remove('hidden');
 
-                    if (category === 'Mentoría') {
-                        document.forms['contacto-mentoria']?.reset();
-                    } else {
-                        document.forms['contacto-fotografia']?.reset();
-                    }
+                    if (form) form.reset();
                 } else {
-                    alert('Hubo un inconveniente al enviar: ' + (data.message || 'Por favor intenta nuevamente.'));
+                    if (form) form.submit();
                 }
 
             } catch (err) {
-                console.error('Submit AJAX error:', err);
-                alert('Hubo un inconveniente con la conexión. Por favor revisa tu internet o intenta de nuevo.');
+                console.error('Submit AJAX error, fallback to form submit:', err);
+                if (form) form.submit();
             } finally {
                 if (btn) {
                     btn.disabled = false;
