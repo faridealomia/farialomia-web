@@ -127,6 +127,9 @@
             font-weight: 800;
             border-bottom: 3px solid #FFB800;
         }
+                body {
+            transition: background-color 0.7s cubic-bezier(0.16, 1, 0.3, 1), color 0.5s ease;
+        }
         /* Ocultar barra de scroll para carruseles sin perder funcionalidad */
         .no-scrollbar::-webkit-scrollbar {
             display: none;
@@ -146,7 +149,7 @@
         netlifyObserver.observe(document.documentElement, { childList: true, subtree: true });
     </script>
 </head>
-<body class="font-sans antialiased text-[#17121C] selection:bg-[#FFB800] selection:text-[#17121C] min-h-screen flex flex-col">
+<body class="font-sans antialiased text-[#17121C] selection:bg-[#FFB800] selection:text-[#17121C] min-h-screen flex flex-col transition-colors duration-700 ease-out">
 
         <!-- HEADER / NAVIGATION (DARK PREMIUM MORADO PROFUNDO) -->
     <header class="fixed top-0 left-0 right-0 z-50 bg-[#2B0A45]/95 backdrop-blur-md border-b border-[#FFB800]/30 shadow-xl text-white">
@@ -204,7 +207,7 @@
     <main class="grow pt-20">
 
         <!-- ================= SECCIÓN 1: INICIO (Artística & Resumen) ================= -->
-                <section id="sec-inicio" class="page-section active bg-[#F3EEF8] text-[#17121C]">
+                <section id="sec-inicio" class="page-section active bg-[#100422] text-white">
             <!-- HERO BANNER IMPACTANTE ESTILO ARTISTA CON COLORES DE MARCA -->
             <div class="relative w-full bg-gradient-to-b from-[#1F0733] via-[#2B0A45] to-[#3A1A55] text-white pt-12 pb-20 md:pt-16 md:pb-28 px-4 overflow-hidden">
                 <!-- DECORACIÓN DE LUZ DE FONDO -->
@@ -244,7 +247,7 @@
                         </button>
                     <!-- DIVISOR ORGÁNICO EN ONDA (TRANSICIÓN MORADO PROFUNDO -> LAVANDA SUAVE) -->
                     <div class="absolute bottom-0 left-0 right-0 w-full overflow-hidden leading-none pointer-events-none z-10">
-                        <svg class="relative block w-full h-10 sm:h-14 md:h-20 text-[#F3EEF8]" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" preserveAspectRatio="none">
+                        <svg class="relative block w-full h-10 sm:h-14 md:h-20 text-[#100422]" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" preserveAspectRatio="none">
                             <path d="M0,0 C150,90 350,-40 500,60 C650,160 900,10 1200,40 L1200,120 L0,120 Z" fill="currentColor"></path>
                         </svg>
                     </div>
@@ -758,13 +761,13 @@
             </div>
         </section>
 
-        <section id="sec-musica" class="page-section bg-[#F3EEF8] text-[#17121C]">
+        <section id="sec-musica" class="page-section bg-[#230935] text-white">
             <div class="py-4 md:py-6 px-4 max-w-7xl mx-auto space-y-4">
                 
                 <!-- ENCABEZADO COMPACTO DE MÚSICA CON BOTONES DIRECTOS -->
                 <div class="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 border-b border-[#2B0A45]/15 pb-3">
                     <div>
-                        <span class="inline-flex items-center gap-2 bg-[#E8E2EE] text-[#2B0A45] font-black text-xs sm:text-sm px-4 py-1.5 rounded-2xl shadow-sm border border-[#2B0A45]/10">
+                        <span class="inline-flex items-center gap-2 bg-[#FFB800] text-[#17121C] font-black text-xs sm:text-sm px-4 py-1.5 rounded-2xl shadow-sm border border-[#2B0A45]/10">
                             <i class="fa-solid fa-music text-xs text-[#FFB800]"></i>
                             <span data-es="Música" data-en="Music" data-nl="Muziek">Música</span>
                         </span>
@@ -867,13 +870,13 @@
 
 
         <!-- ================= SECCIÓN 3: MENTORING & CONSULTORÍA (DIRECTO) ================= -->
-        <section id="sec-mentoring" class="page-section bg-[#F3EEF8] text-[#17121C]">
+        <section id="sec-mentoring" class="page-section bg-[#1B062C] text-white">
             <div class="py-4 md:py-6 px-4 max-w-7xl mx-auto space-y-5">
                 
                 <!-- ENCABEZADO COMPACTO DE MENTORÍA -->
                 <div class="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 border-b border-[#2B0A45]/15 pb-3">
                     <div>
-                        <span class="inline-flex items-center gap-2 bg-[#E8E2EE] text-[#2B0A45] font-black text-xs sm:text-sm px-4 py-1.5 rounded-2xl shadow-sm border border-[#2B0A45]/10">
+                        <span class="inline-flex items-center gap-2 bg-[#FFB800] text-[#17121C] font-black text-xs sm:text-sm px-4 py-1.5 rounded-2xl shadow-sm border border-[#2B0A45]/10">
                             <i class="fa-solid fa-seedling text-xs text-[#2B0A45]"></i>
                             <span data-es="Aplica Bien - Vida en orden" data-en="Aplica Bien - Life in Order" data-nl="Aplica Bien - Leven op Orde">Aplica Bien - Vida en orden</span>
                         </span>
@@ -1105,12 +1108,12 @@
         <!-- ================= SECCIÓN 4: PORTAFOLIO FOTOGRÁFICO (DIRECTO) ================= -->
         
                         <!-- ================= SECCIÓN 4: PORTAFOLIO FOTOGRÁFICO ================= -->
-        <section id="sec-portafolio" class="page-section bg-[#F3EEF8] text-[#17121C]">
+        <section id="sec-portafolio" class="page-section bg-[#121016] text-white">
             <div class="py-6 md:py-8 px-4 max-w-7xl mx-auto space-y-6">
                 
                 <div class="border-b border-[#2B0A45]/15 pb-3 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3">
                     <div>
-                        <h2 class="text-base sm:text-lg font-black text-[#2B0A45] flex items-center gap-2 py-1">
+                        <h2 class="text-base sm:text-lg font-black text-white flex items-center gap-2 py-1">
                             <i class="fa-solid fa-camera text-xs text-[#2B0A45]"></i>
                             <span data-es="Portafolio Fotográfico" data-en="Photography Portfolio" data-nl="Fotografie Portfolio">Portafolio Fotográfico</span>
                         </h2>
@@ -1844,7 +1847,7 @@
             <div class="py-6 md:py-8 px-4 max-w-7xl mx-auto space-y-6">
                 
                 <div class="border-b border-[#2B0A45]/15 pb-3 flex items-center justify-between">
-                    <h2 class="text-base sm:text-lg font-black text-[#2B0A45] flex items-center gap-2 py-1">
+                    <h2 class="text-base sm:text-lg font-black text-white flex items-center gap-2 py-1">
                         <i class="fa-solid fa-file-pdf text-xs text-[#2B0A45]"></i>
                         <span data-es="Recursos Gratis" data-en="Free Resources" data-nl="Gratis Bronnen">Recursos Gratis</span>
                     </h2>
@@ -2028,6 +2031,21 @@
                 } catch(e) {}
             }
             window.scrollTo({ top: 0, behavior: 'smooth' });
+
+            // OPTION 4: TEMA DINÁMICO POR SECCIÓN
+            const themeColors = {
+                "inicio": "#100422",
+                "acerca": "#F3EEF8",
+                "musica": "#230935",
+                "mentoring": "#1B062C",
+                "portafolio": "#121016",
+                "recursos": "#F3EEF8"
+            };
+            if (themeColors[sectionId]) {
+                document.body.style.backgroundColor = themeColors[sectionId];
+            } else {
+                document.body.style.backgroundColor = "#100422";
+            }
         }
 
         function toggleMobileMenu() {
