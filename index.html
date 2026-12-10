@@ -612,20 +612,18 @@
             </div>
 
                         <!-- FOTOGRAFÍA, VIDEO & MARCAS - MARCO GRANDE EXPANSIVO SLIDER -->
-            <div class="pt-2 pb-6 px-4 max-w-7xl mx-auto">
-                <div id="featured-photo-frame" class="relative w-full h-[450px] sm:h-[580px] md:h-[660px] rounded-3xl overflow-hidden border-2 border-[#E3D2EC] shadow-2xl group bg-[#3D0E35]" onmouseenter="pauseFeaturedSlider()" onmouseleave="startFeaturedSlider()">
+            <div class="pt-2 pb-6 px-2 sm:px-4 max-w-7xl mx-auto">
+                <div id="featured-photo-frame" class="relative w-full h-[70vh] min-h-[520px] max-h-[700px] sm:h-[580px] md:h-[660px] rounded-3xl overflow-hidden border-2 border-[#E3D2EC] shadow-2xl group bg-[#3D0E35]" onmouseenter="pauseFeaturedSlider()" onmouseleave="startFeaturedSlider()">
                     
                     <!-- ETIQUETA SUPERIOR Y BOTÓN DE ÁLBUMES INTEGRADOS EN LA FOTO -->
-                    <div class="absolute top-4 left-4 sm:top-6 sm:left-6 z-20">
-                        <span class="inline-flex items-center gap-2 bg-black/40 text-white font-black text-xs sm:text-sm px-4 py-2 rounded-2xl backdrop-blur-md border border-white/20 shadow-lg">
+                    <div class="absolute top-3 inset-x-3 sm:top-6 sm:inset-x-6 z-20 flex items-center justify-between gap-2">
+                        <span class="inline-flex items-center gap-1.5 sm:gap-2 bg-black/40 text-white font-black text-[11px] sm:text-sm px-3 sm:px-4 py-1.5 sm:py-2 rounded-2xl backdrop-blur-md border border-white/20 shadow-lg shrink min-w-0">
                             <i class="fa-solid fa-camera text-xs text-[#D6248A]"></i>
-                            <span data-es="Fotografía, Video & Marcas" data-en="Photo, Video & Brands" data-nl="Fotografie, Video & Merken">Fotografía, Video & Marcas</span>
+                            <span class="truncate" data-es="Fotografía & Video" data-en="Photo & Video" data-nl="Fotografie & Video">Fotografía & Video</span>
                         </span>
-                    </div>
 
-                    <div class="absolute top-4 right-4 sm:top-6 sm:right-6 z-20">
-                        <button onclick="showSection('portafolio')" class="bg-white/20 hover:bg-white text-white hover:text-[#3D0E35] font-extrabold px-4 sm:px-5 py-2 rounded-full text-xs backdrop-blur-md transition-all border border-white/30 shadow-lg flex items-center gap-1.5">
-                            <span data-es="Ver Todos los Álbumes" data-en="View All Albums" data-nl="Bekijk Alle Albums">Ver Todos los Álbumes</span>
+                        <button onclick="showSection('portafolio')" class="bg-white/20 hover:bg-white text-white hover:text-[#3D0E35] font-extrabold px-3 sm:px-5 py-1.5 sm:py-2 rounded-full text-[11px] sm:text-xs backdrop-blur-md transition-all border border-white/30 shadow-lg flex items-center gap-1.5 shrink-0">
+                            <span data-es="Ver Álbumes" data-en="View Albums" data-nl="Bekijk Albums">Ver Álbumes</span>
                             <i class="fa-solid fa-arrow-right text-xs"></i>
                         </button>
                     </div>
@@ -702,13 +700,7 @@
                         <i class="fa-solid fa-chevron-right text-sm sm:text-base"></i>
                     </button>
 
-                    <!-- BARRA DE PÍLDORAS NAVEGADORAS EN LA PARTE INFERIOR -->
-                    <div class="absolute bottom-4 left-1/2 -translate-x-1/2 z-20 flex flex-wrap items-center justify-center gap-1.5 sm:gap-2 max-w-[95%] px-3 py-1.5 rounded-full bg-black/40 backdrop-blur-md border border-white/20 shadow-xl">
-                        <button onclick="setFeaturedSlide(0)" class="featured-tab px-3 sm:px-4 py-1 sm:py-1.5 rounded-full text-[10px] sm:text-xs font-bold transition-all bg-[#F38333] text-[#3D0E35] shadow-md" data-es="Bodas" data-en="Weddings" data-nl="Bruiloften">Bodas</button>
-                        <button onclick="setFeaturedSlide(1)" class="featured-tab px-3 sm:px-4 py-1 sm:py-1.5 rounded-full text-[10px] sm:text-xs font-bold transition-all bg-white/20 hover:bg-white/40 text-white" data-es="Familia" data-en="Family" data-nl="Familie">Familia</button>
-                        <button onclick="setFeaturedSlide(2)" class="featured-tab px-3 sm:px-4 py-1 sm:py-1.5 rounded-full text-[10px] sm:text-xs font-bold transition-all bg-white/20 hover:bg-white/40 text-white" data-es="Eventos" data-en="Events" data-nl="Evenementen">Eventos</button>
-                        <button onclick="setFeaturedSlide(3)" class="featured-tab px-3 sm:px-4 py-1 sm:py-1.5 rounded-full text-[10px] sm:text-xs font-bold transition-all bg-white/20 hover:bg-white/40 text-white" data-es="Videos para Marcas" data-en="Videos for Brands" data-nl="Video's voor Merken">Videos para Marcas</button>
-                    </div>
+
 
                 </div>
             </div>
