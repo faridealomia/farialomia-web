@@ -2732,73 +2732,126 @@
             return false;
         }
 
+        const CURATED_MUSIC_VIDEOS = [
+            { id: '4MRwwUbAGSU', title: 'TAN TRISTE Y TAN LEJOS - Fari Alomia - Himno (visualizer)' },
+            { id: 'ARbhi5qttgY', title: '¿Qué sería de mí? | Fari Alomia | Adoración profunda' },
+            { id: 'STs7UQf0NL8', title: 'Te Clamé - Fari Alomia | Encuentra fuerza en el dolor' },
+            { id: 'J3VIoirmIww', title: 'Alabaré a mi Señor | Música que inspira a seguir en el camino | Fari Alomia' },
+            { id: 'PQdQPNCaeII', title: 'Construiré mi Vida (Versión Español) Build my life - Fari Alomia' },
+            { id: 'k0roZ5PDRNk', title: 'Quiero Conocer a Jesús - Fari Alomia | Worship Video' },
+            { id: 'TVfAEgHXtQo', title: 'Lo Único Que Quiero - Fari Alomia | Adoración' },
+            { id: 'OD1GO2dvamg', title: 'Renuévame - Fari Alomia | Alabanza' },
+            { id: 'eKykyNW2Njc', title: 'Nunca te rindas - Fari Alomia | Himno' },
+            { id: '0D9oT3YQVpk', title: 'Lo Harás Otra Vez - Fari Alomia | Adoración' },
+            { id: 'xg1e6uc0YlI', title: 'Promesas de Dios - Fari Alomia | Himno' },
+            { id: 'HcggrAgU9aQ', title: 'Nunca Desmayes - Fari Alomia | Himno' }
+        ];
+
         async function loadLatestYouTubeVideos(channelId) {
-            if (!channelId) return;
-            try {
-                const rssUrl = `https://www.youtube.com/feeds/videos.xml?channel_id=${channelId}`;
-                const apiUrl = `https://api.rss2json.com/v1/api.json?rss_url=${encodeURIComponent(rssUrl)}`;
-                const response = await fetch(apiUrl);
-                const data = await response.json();
-                
-                if (data.status === 'ok' && data.items && data.items.length > 0) {
-                    const normalVideos = data.items.filter(item => isNormalHorizontalVideo(item)).slice(0, 12);
-                    if (normalVideos.length > 0) {
-                        const sliderCardsHTML = normalVideos.map(item => {
-                            const videoId = item.link.split('v=')[1]?.split('&')[0] || item.guid.split(':')[2];
-                            const decodedTitle = decodeHTMLEntities(item.title);
-                            return `
-                    <div class="bg-white rounded-2xl border border-[#E3D2EC] overflow-hidden shadow-sm hover:shadow-md transition group flex-shrink-0 w-[280px] sm:w-[340px] flex flex-col justify-between snap-start">
-                        <div>
-                            <div class="aspect-video w-full bg-[#3D0E35]/10 overflow-hidden relative cursor-pointer" onclick="playInlineVideo(this, '${videoId}')">
-                                <img src="https://img.youtube.com/vi/${videoId}/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://img.youtube.com/vi/${videoId}/mqdefault.jpg'" alt="${escapeHtml(decodedTitle)}" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
-                                <div class="absolute inset-0 bg-[#3D0E35]/25 group-hover:bg-[#3D0E35]/40 transition flex items-center justify-center">
-                                    <div class="w-11 h-11 sm:w-13 sm:h-13 bg-white/95 group-hover:bg-white text-[#D6248A] rounded-full flex items-center justify-center shadow-xl group-hover:scale-110 transition">
-                                        <i class="fa-solid fa-play ml-0.5 text-sm sm:text-base"></i>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="p-4 sm:p-5">
-                                <h4 class="text-sm sm:text-base font-black text-[#3D0E35] line-clamp-2 leading-snug">${escapeHtml(decodedTitle)}</h4>
-                            </div>
-                        </div>
-                        <div class="px-4 pb-4 sm:px-5 sm:pb-5">
-                            <button onclick="playInlineVideo(this.parentElement.parentElement.querySelector('.aspect-video'), '${videoId}')" class="text-xs sm:text-sm font-bold text-[#3D0E35] hover:text-[#D6248A] flex items-center gap-1.5 transition">
-                                <i class="fa-solid fa-circle-play text-[#3D0E35] text-sm"></i> <span>Reproducir directamente aquí ▶</span>
-                            </button>
-                        </div>
-                    </div>`;
-                        }).join('');
+            let finalVideos = [...CURATED_MUSIC_VIDEOS];
 
-                        const gridCardsHTML = normalVideos.map(item => {
-                            const videoId = item.link.split('v=')[1]?.split('&')[0] || item.guid.split(':')[2];
-                            const decodedTitle = decodeHTMLEntities(item.title);
-                            return `
-                    <div class="group cursor-pointer flex flex-col space-y-2" onclick="playInlineVideo(this.querySelector('.aspect-video'), '${videoId}')">
-                        <div class="aspect-video w-full bg-[#3D0E35]/10 rounded-2xl sm:rounded-3xl overflow-hidden relative shadow-md group-hover:shadow-xl transition-all duration-300 border border-[#E3D2EC]">
-                            <img src="https://img.youtube.com/vi/${videoId}/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://img.youtube.com/vi/${videoId}/mqdefault.jpg'" alt="${escapeHtml(decodedTitle)}" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
-                            <div class="absolute inset-0 bg-[#3D0E35]/25 group-hover:bg-[#3D0E35]/40 transition flex items-center justify-center">
-                                <div class="w-10 h-10 sm:w-12 sm:h-12 bg-white/95 group-hover:bg-white text-[#D6248A] rounded-full flex items-center justify-center shadow-xl group-hover:scale-110 transition">
-                                    <i class="fa-solid fa-play ml-0.5 text-xs sm:text-base"></i>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="px-0.5">
-                            <h4 class="text-xs sm:text-sm font-black uppercase tracking-tight text-[#3D0E35] line-clamp-1 group-hover:text-[#D6248A] transition-colors">
-                                ${escapeHtml(decodedTitle)}
-                            </h4>
-                            <p class="text-[10px] sm:text-xs font-bold uppercase tracking-wider text-[#3D0E35]/60">
-                                SENCILLO • REPRODUCIR ▶
-                            </p>
-                        </div>
-                    </div>`;
-                        }).join('');
+            if (channelId) {
+                try {
+                    const rssUrl = `https://www.youtube.com/feeds/videos.xml?channel_id=${channelId}`;
+                    const apiUrl = `https://api.rss2json.com/v1/api.json?rss_url=${encodeURIComponent(rssUrl)}`;
+                    const response = await fetch(apiUrl);
+                    const data = await response.json();
+                    
+                    if (data.status === 'ok' && data.items && data.items.length > 0) {
+                        const rssNormal = data.items
+                            .filter(item => isNormalHorizontalVideo(item))
+                            .map(item => {
+                                const videoId = item.link.split('v=')[1]?.split('&')[0] || item.guid.split(':')[2];
+                                return {
+                                    id: videoId,
+                                    title: decodeHTMLEntities(item.title)
+                                };
+                            })
+                            .filter(v => v.id);
 
-                        const c1 = document.getElementById('inicio-musica-carousel');
-                        const c2 = document.getElementById('sec-musica-carousel');
-                        if (c1 && sliderCardsHTML) c1.innerHTML = sliderCardsHTML;
-                        if (c2 && gridCardsHTML) c2.innerHTML = gridCardsHTML;
+                        // Merge RSS videos with curated list without duplicates
+                        const seenIds = new Set();
+                        const mergedList = [];
+
+                        for (const v of rssNormal) {
+                            if (!seenIds.has(v.id)) {
+                                seenIds.add(v.id);
+                                mergedList.push(v);
+                            }
+                        }
+
+                        for (const v of CURATED_MUSIC_VIDEOS) {
+                            if (!seenIds.has(v.id)) {
+                                seenIds.add(v.id);
+                                mergedList.push(v);
+                            }
+                        }
+
+                        if (mergedList.length > 0) {
+                            finalVideos = mergedList;
+                        }
                     }
+                } catch (err) {
+                    console.log("Feed YouTube:", err);
                 }
+            }
+
+            // Render all videos
+            const sliderCardsHTML = finalVideos.map(item => {
+                const videoId = item.id;
+                const decodedTitle = item.title;
+                return `
+        <div class="bg-white rounded-2xl border border-[#E3D2EC] overflow-hidden shadow-sm hover:shadow-md transition group flex-shrink-0 w-[280px] sm:w-[340px] flex flex-col justify-between snap-start">
+            <div>
+                <div class="aspect-video w-full bg-[#3D0E35]/10 overflow-hidden relative cursor-pointer" onclick="playInlineVideo(this, '${videoId}')">
+                    <img src="https://img.youtube.com/vi/${videoId}/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://img.youtube.com/vi/${videoId}/mqdefault.jpg'" alt="${escapeHtml(decodedTitle)}" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                    <div class="absolute inset-0 bg-[#3D0E35]/25 group-hover:bg-[#3D0E35]/40 transition flex items-center justify-center">
+                        <div class="w-11 h-11 sm:w-13 sm:h-13 bg-white/95 group-hover:bg-white text-[#D6248A] rounded-full flex items-center justify-center shadow-xl group-hover:scale-110 transition">
+                            <i class="fa-solid fa-play ml-0.5 text-sm sm:text-base"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="p-4 sm:p-5">
+                    <h4 class="text-sm sm:text-base font-black text-[#3D0E35] line-clamp-2 leading-snug">${escapeHtml(decodedTitle)}</h4>
+                </div>
+            </div>
+            <div class="px-4 pb-4 sm:px-5 sm:pb-5">
+                <button onclick="playInlineVideo(this.parentElement.parentElement.querySelector('.aspect-video'), '${videoId}')" class="text-xs sm:text-sm font-bold text-[#3D0E35] hover:text-[#D6248A] flex items-center gap-1.5 transition">
+                    <i class="fa-solid fa-circle-play text-[#3D0E35] text-sm"></i> <span>Reproducir directamente aquí ▶</span>
+                </button>
+            </div>
+        </div>`;
+            }).join('');
+
+            const gridCardsHTML = finalVideos.map(item => {
+                const videoId = item.id;
+                const decodedTitle = item.title;
+                return `
+        <div class="group cursor-pointer flex flex-col space-y-2" onclick="playInlineVideo(this.querySelector('.aspect-video'), '${videoId}')">
+            <div class="aspect-video w-full bg-[#3D0E35]/10 rounded-2xl sm:rounded-3xl overflow-hidden relative shadow-md group-hover:shadow-xl transition-all duration-300 border border-[#E3D2EC]">
+                <img src="https://img.youtube.com/vi/${videoId}/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://img.youtube.com/vi/${videoId}/mqdefault.jpg'" alt="${escapeHtml(decodedTitle)}" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                <div class="absolute inset-0 bg-[#3D0E35]/25 group-hover:bg-[#3D0E35]/40 transition flex items-center justify-center">
+                    <div class="w-10 h-10 sm:w-12 sm:h-12 bg-white/95 group-hover:bg-white text-[#D6248A] rounded-full flex items-center justify-center shadow-xl group-hover:scale-110 transition">
+                        <i class="fa-solid fa-play ml-0.5 text-xs sm:text-base"></i>
+                    </div>
+                </div>
+            </div>
+            <div class="px-0.5">
+                <h4 class="text-xs sm:text-sm font-black uppercase tracking-tight text-[#3D0E35] line-clamp-1 group-hover:text-[#D6248A] transition-colors">
+                    ${escapeHtml(decodedTitle)}
+                </h4>
+                <p class="text-[10px] sm:text-xs font-bold uppercase tracking-wider text-[#3D0E35]/60">
+                    SENCILLO • REPRODUCIR ▶
+                </p>
+            </div>
+        </div>`;
+            }).join('');
+
+            const c1 = document.getElementById('inicio-musica-carousel');
+            const c2 = document.getElementById('sec-musica-carousel');
+            if (c1 && sliderCardsHTML) c1.innerHTML = sliderCardsHTML;
+            if (c2 && gridCardsHTML) c2.innerHTML = gridCardsHTML;
+        }
             } catch (err) {
                 console.log("Feed YouTube:", err);
             }
