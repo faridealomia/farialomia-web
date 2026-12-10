@@ -455,275 +455,235 @@
                 </div>
 
                 <!-- SLIDER HORIZONTAL DESLIZABLE DE MÚSICA (ESPACIOSO) -->
-                <div id="inicio-musica-carousel" class="flex overflow-x-auto gap-6 sm:gap-8 no-scrollbar pb-4 snap-x snap-mandatory scroll-smooth">
-                    
-                    <!-- CANCIÓN 1 -->
-                    <div class="bg-white rounded-2xl border border-[#E3D2EC] overflow-hidden shadow-sm hover:shadow-md transition group flex-shrink-0 w-[280px] sm:w-[340px] flex flex-col justify-between snap-start">
-                        <div>
-                            <div class="aspect-video w-full bg-[#3D0E35]/10 overflow-hidden relative cursor-pointer" onclick="playInlineVideo(this, '4MRwwUbAGSU')">
-                                <img src="https://img.youtube.com/vi/4MRwwUbAGSU/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://img.youtube.com/vi/4MRwwUbAGSU/mqdefault.jpg'" alt="TAN TRISTE Y TAN LEJOS" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
-                                <div class="absolute inset-0 bg-[#3D0E35]/25 group-hover:bg-[#3D0E35]/40 transition flex items-center justify-center">
-                                    <div class="w-11 h-11 sm:w-13 sm:h-13 bg-white/95 group-hover:bg-white text-[#D6248A] rounded-full flex items-center justify-center shadow-xl group-hover:scale-110 transition">
-                                        <i class="fa-solid fa-play ml-0.5 text-sm sm:text-base"></i>
-                                    </div>
+                <div id="inicio-musica-carousel" class="flex overflow-x-auto gap-6 sm:gap-8 no-scrollbar pt-6 pb-6 snap-x snap-mandatory scroll-smooth items-center">
+                    <div class="group cursor-pointer flex flex-col space-y-2 flex-shrink-0 w-[280px] sm:w-[320px] snap-start" onclick="playInlineVideo(this.querySelector('.aspect-video'), '4MRwwUbAGSU')">
+                        <div class="aspect-video w-full bg-[#3D0E35]/10 rounded-2xl sm:rounded-3xl overflow-hidden relative shadow-md group-hover:shadow-xl transition-all duration-300 border border-[#E3D2EC]">
+                            <img src="https://img.youtube.com/vi/4MRwwUbAGSU/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://img.youtube.com/vi/4MRwwUbAGSU/mqdefault.jpg'" alt="TAN TRISTE Y TAN LEJOS - Fari Alomia - Himno (visualizer)" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                            <div class="absolute inset-0 bg-[#3D0E35]/25 group-hover:bg-[#3D0E35]/40 transition flex items-center justify-center">
+                                <div class="w-10 h-10 sm:w-12 sm:h-12 bg-white/95 group-hover:bg-white text-[#D6248A] rounded-full flex items-center justify-center shadow-xl group-hover:scale-110 transition">
+                                    <i class="fa-solid fa-play ml-0.5 text-xs sm:text-base"></i>
                                 </div>
                             </div>
-                            <div class="p-4 sm:p-5">
-                                <h4 class="text-sm sm:text-base font-black text-[#3D0E35] line-clamp-2 leading-snug">TAN TRISTE Y TAN LEJOS - Fari Alomia - Himno (visualizer)</h4>
-                            </div>
                         </div>
-                        <div class="px-4 pb-4 sm:px-5 sm:pb-5">
-                            <button onclick="playInlineVideo(this.parentElement.parentElement.querySelector('.aspect-video'), '4MRwwUbAGSU')" class="text-xs sm:text-sm font-bold text-[#3D0E35] hover:text-[#D6248A] flex items-center gap-1.5 transition">
-                                <i class="fa-solid fa-circle-play text-[#3D0E35] text-sm"></i> <span data-es="Reproducir directamente aquí ▶" data-en="Play directly here ▶" data-nl="Speel hier af ▶">Reproducir directamente aquí ▶</span>
-                            </button>
+                        <div class="px-0.5">
+                            <h4 class="text-xs sm:text-sm font-black uppercase tracking-tight text-[#3D0E35] line-clamp-1 group-hover:text-[#D6248A] transition-colors">
+                                TAN TRISTE Y TAN LEJOS - Fari Alomia - Himno (visualizer)
+                            </h4>
+                            <p class="text-[10px] sm:text-xs font-bold uppercase tracking-wider text-[#3D0E35]/60">
+                                SENCILLO • REPRODUCIR ▶
+                            </p>
                         </div>
                     </div>
 
-                    <!-- CANCIÓN 2 -->
-                    <div class="bg-white rounded-2xl border border-[#E3D2EC] overflow-hidden shadow-sm hover:shadow-md transition group flex-shrink-0 w-[280px] sm:w-[340px] flex flex-col justify-between snap-start">
-                        <div>
-                            <div class="aspect-video w-full bg-[#3D0E35]/10 overflow-hidden relative cursor-pointer" onclick="playInlineVideo(this, 'ARbhi5qttgY')">
-                                <img src="https://img.youtube.com/vi/ARbhi5qttgY/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://img.youtube.com/vi/ARbhi5qttgY/mqdefault.jpg'" alt="¿QUÉ SERÍA DE MÍ?" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
-                                <div class="absolute inset-0 bg-[#3D0E35]/25 group-hover:bg-[#3D0E35]/40 transition flex items-center justify-center">
-                                    <div class="w-11 h-11 sm:w-13 sm:h-13 bg-white/95 group-hover:bg-white text-[#D6248A] rounded-full flex items-center justify-center shadow-xl group-hover:scale-110 transition">
-                                        <i class="fa-solid fa-play ml-0.5 text-sm sm:text-base"></i>
-                                    </div>
+                    <div class="group cursor-pointer flex flex-col space-y-2 flex-shrink-0 w-[280px] sm:w-[320px] snap-start" onclick="playInlineVideo(this.querySelector('.aspect-video'), 'ARbhi5qttgY')">
+                        <div class="aspect-video w-full bg-[#3D0E35]/10 rounded-2xl sm:rounded-3xl overflow-hidden relative shadow-md group-hover:shadow-xl transition-all duration-300 border border-[#E3D2EC]">
+                            <img src="https://img.youtube.com/vi/ARbhi5qttgY/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://img.youtube.com/vi/ARbhi5qttgY/mqdefault.jpg'" alt="¿Qué sería de mí? | Fari Alomia | Adoración profunda" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                            <div class="absolute inset-0 bg-[#3D0E35]/25 group-hover:bg-[#3D0E35]/40 transition flex items-center justify-center">
+                                <div class="w-10 h-10 sm:w-12 sm:h-12 bg-white/95 group-hover:bg-white text-[#D6248A] rounded-full flex items-center justify-center shadow-xl group-hover:scale-110 transition">
+                                    <i class="fa-solid fa-play ml-0.5 text-xs sm:text-base"></i>
                                 </div>
                             </div>
-                            <div class="p-4 sm:p-5">
-                                <h4 class="text-sm sm:text-base font-black text-[#3D0E35] line-clamp-2 leading-snug">¿Qué sería de mí? | Fari Alomia | Adoración profunda</h4>
-                            </div>
                         </div>
-                        <div class="px-4 pb-4 sm:px-5 sm:pb-5">
-                            <button onclick="playInlineVideo(this.parentElement.parentElement.querySelector('.aspect-video'), 'ARbhi5qttgY')" class="text-xs sm:text-sm font-bold text-[#3D0E35] hover:text-[#D6248A] flex items-center gap-1.5 transition">
-                                <i class="fa-solid fa-circle-play text-[#3D0E35] text-sm"></i> <span data-es="Reproducir directamente aquí ▶" data-en="Play directly here ▶" data-nl="Speel hier af ▶">Reproducir directamente aquí ▶</span>
-                            </button>
+                        <div class="px-0.5">
+                            <h4 class="text-xs sm:text-sm font-black uppercase tracking-tight text-[#3D0E35] line-clamp-1 group-hover:text-[#D6248A] transition-colors">
+                                ¿Qué sería de mí? | Fari Alomia | Adoración profunda
+                            </h4>
+                            <p class="text-[10px] sm:text-xs font-bold uppercase tracking-wider text-[#3D0E35]/60">
+                                SENCILLO • REPRODUCIR ▶
+                            </p>
                         </div>
                     </div>
 
-                    <!-- CANCIÓN 3 -->
-                    <div class="bg-white rounded-2xl border border-[#E3D2EC] overflow-hidden shadow-sm hover:shadow-md transition group flex-shrink-0 w-[280px] sm:w-[340px] flex flex-col justify-between snap-start">
-                        <div>
-                            <div class="aspect-video w-full bg-[#3D0E35]/10 overflow-hidden relative cursor-pointer" onclick="playInlineVideo(this, 'STs7UQf0NL8')">
-                                <img src="https://img.youtube.com/vi/STs7UQf0NL8/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://img.youtube.com/vi/STs7UQf0NL8/mqdefault.jpg'" alt="TE CLAMÉ" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
-                                <div class="absolute inset-0 bg-[#3D0E35]/25 group-hover:bg-[#3D0E35]/40 transition flex items-center justify-center">
-                                    <div class="w-11 h-11 sm:w-13 sm:h-13 bg-white/95 group-hover:bg-white text-[#D6248A] rounded-full flex items-center justify-center shadow-xl group-hover:scale-110 transition">
-                                        <i class="fa-solid fa-play ml-0.5 text-sm sm:text-base"></i>
-                                    </div>
+                    <div class="group cursor-pointer flex flex-col space-y-2 flex-shrink-0 w-[280px] sm:w-[320px] snap-start" onclick="playInlineVideo(this.querySelector('.aspect-video'), 'STs7UQf0NL8')">
+                        <div class="aspect-video w-full bg-[#3D0E35]/10 rounded-2xl sm:rounded-3xl overflow-hidden relative shadow-md group-hover:shadow-xl transition-all duration-300 border border-[#E3D2EC]">
+                            <img src="https://img.youtube.com/vi/STs7UQf0NL8/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://img.youtube.com/vi/STs7UQf0NL8/mqdefault.jpg'" alt="Te Clamé - Fari Alomia | Encuentra fuerza en el dolor" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                            <div class="absolute inset-0 bg-[#3D0E35]/25 group-hover:bg-[#3D0E35]/40 transition flex items-center justify-center">
+                                <div class="w-10 h-10 sm:w-12 sm:h-12 bg-white/95 group-hover:bg-white text-[#D6248A] rounded-full flex items-center justify-center shadow-xl group-hover:scale-110 transition">
+                                    <i class="fa-solid fa-play ml-0.5 text-xs sm:text-base"></i>
                                 </div>
                             </div>
-                            <div class="p-4 sm:p-5">
-                                <h4 class="text-sm sm:text-base font-black text-[#3D0E35] line-clamp-2 leading-snug">Te Clamé - Fari Alomia | Encuentra fuerza en el dolor</h4>
-                            </div>
                         </div>
-                        <div class="px-4 pb-4 sm:px-5 sm:pb-5">
-                            <button onclick="playInlineVideo(this.parentElement.parentElement.querySelector('.aspect-video'), 'STs7UQf0NL8')" class="text-xs sm:text-sm font-bold text-[#3D0E35] hover:text-[#D6248A] flex items-center gap-1.5 transition">
-                                <i class="fa-solid fa-circle-play text-[#3D0E35] text-sm"></i> <span data-es="Reproducir directamente aquí ▶" data-en="Play directly here ▶" data-nl="Speel hier af ▶">Reproducir directamente aquí ▶</span>
-                            </button>
+                        <div class="px-0.5">
+                            <h4 class="text-xs sm:text-sm font-black uppercase tracking-tight text-[#3D0E35] line-clamp-1 group-hover:text-[#D6248A] transition-colors">
+                                Te Clamé - Fari Alomia | Encuentra fuerza en el dolor
+                            </h4>
+                            <p class="text-[10px] sm:text-xs font-bold uppercase tracking-wider text-[#3D0E35]/60">
+                                SENCILLO • REPRODUCIR ▶
+                            </p>
                         </div>
                     </div>
 
-                    <!-- CANCIÓN 4 -->
-                    <div class="bg-white rounded-2xl border border-[#E3D2EC] overflow-hidden shadow-sm hover:shadow-md transition group flex-shrink-0 w-[280px] sm:w-[340px] flex flex-col justify-between snap-start">
-                        <div>
-                            <div class="aspect-video w-full bg-[#3D0E35]/10 overflow-hidden relative cursor-pointer" onclick="playInlineVideo(this, 'J3VIoirmIww')">
-                                <img src="https://img.youtube.com/vi/J3VIoirmIww/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://img.youtube.com/vi/J3VIoirmIww/mqdefault.jpg'" alt="ALABARÉ A MI SEÑOR" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
-                                <div class="absolute inset-0 bg-[#3D0E35]/25 group-hover:bg-[#3D0E35]/40 transition flex items-center justify-center">
-                                    <div class="w-11 h-11 sm:w-13 sm:h-13 bg-white/95 group-hover:bg-white text-[#D6248A] rounded-full flex items-center justify-center shadow-xl group-hover:scale-110 transition">
-                                        <i class="fa-solid fa-play ml-0.5 text-sm sm:text-base"></i>
-                                    </div>
+                    <div class="group cursor-pointer flex flex-col space-y-2 flex-shrink-0 w-[280px] sm:w-[320px] snap-start" onclick="playInlineVideo(this.querySelector('.aspect-video'), 'J3VIoirmIww')">
+                        <div class="aspect-video w-full bg-[#3D0E35]/10 rounded-2xl sm:rounded-3xl overflow-hidden relative shadow-md group-hover:shadow-xl transition-all duration-300 border border-[#E3D2EC]">
+                            <img src="https://img.youtube.com/vi/J3VIoirmIww/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://img.youtube.com/vi/J3VIoirmIww/mqdefault.jpg'" alt="Alabaré a mi Señor | Música que inspira a seguir en el camino | Fari Alomia" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                            <div class="absolute inset-0 bg-[#3D0E35]/25 group-hover:bg-[#3D0E35]/40 transition flex items-center justify-center">
+                                <div class="w-10 h-10 sm:w-12 sm:h-12 bg-white/95 group-hover:bg-white text-[#D6248A] rounded-full flex items-center justify-center shadow-xl group-hover:scale-110 transition">
+                                    <i class="fa-solid fa-play ml-0.5 text-xs sm:text-base"></i>
                                 </div>
                             </div>
-                            <div class="p-4 sm:p-5">
-                                <h4 class="text-sm sm:text-base font-black text-[#3D0E35] line-clamp-2 leading-snug">Alabaré a mi Señor | Música que inspira a seguir en el camino | Fari Alomia</h4>
-                            </div>
                         </div>
-                        <div class="px-4 pb-4 sm:px-5 sm:pb-5">
-                            <button onclick="playInlineVideo(this.parentElement.parentElement.querySelector('.aspect-video'), 'J3VIoirmIww')" class="text-xs sm:text-sm font-bold text-[#3D0E35] hover:text-[#D6248A] flex items-center gap-1.5 transition">
-                                <i class="fa-solid fa-circle-play text-[#3D0E35] text-sm"></i> <span data-es="Reproducir directamente aquí ▶" data-en="Play directly here ▶" data-nl="Speel hier af ▶">Reproducir directamente aquí ▶</span>
-                            </button>
+                        <div class="px-0.5">
+                            <h4 class="text-xs sm:text-sm font-black uppercase tracking-tight text-[#3D0E35] line-clamp-1 group-hover:text-[#D6248A] transition-colors">
+                                Alabaré a mi Señor | Música que inspira a seguir en el camino | Fari Alomia
+                            </h4>
+                            <p class="text-[10px] sm:text-xs font-bold uppercase tracking-wider text-[#3D0E35]/60">
+                                SENCILLO • REPRODUCIR ▶
+                            </p>
                         </div>
                     </div>
 
-                    <!-- CANCIÓN 5 -->
-                    <div class="bg-white rounded-2xl border border-[#E3D2EC] overflow-hidden shadow-sm hover:shadow-md transition group flex-shrink-0 w-[280px] sm:w-[340px] flex flex-col justify-between snap-start">
-                        <div>
-                            <div class="aspect-video w-full bg-[#3D0E35]/10 overflow-hidden relative cursor-pointer" onclick="playInlineVideo(this, 'PQdQPNCaeII')">
-                                <img src="https://img.youtube.com/vi/PQdQPNCaeII/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://img.youtube.com/vi/PQdQPNCaeII/mqdefault.jpg'" alt="CONSTRUIRÉ MI VIDA" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
-                                <div class="absolute inset-0 bg-[#3D0E35]/25 group-hover:bg-[#3D0E35]/40 transition flex items-center justify-center">
-                                    <div class="w-11 h-11 sm:w-13 sm:h-13 bg-white/95 group-hover:bg-white text-[#D6248A] rounded-full flex items-center justify-center shadow-xl group-hover:scale-110 transition">
-                                        <i class="fa-solid fa-play ml-0.5 text-sm sm:text-base"></i>
-                                    </div>
+                    <div class="group cursor-pointer flex flex-col space-y-2 flex-shrink-0 w-[280px] sm:w-[320px] snap-start" onclick="playInlineVideo(this.querySelector('.aspect-video'), 'PQdQPNCaeII')">
+                        <div class="aspect-video w-full bg-[#3D0E35]/10 rounded-2xl sm:rounded-3xl overflow-hidden relative shadow-md group-hover:shadow-xl transition-all duration-300 border border-[#E3D2EC]">
+                            <img src="https://img.youtube.com/vi/PQdQPNCaeII/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://img.youtube.com/vi/PQdQPNCaeII/mqdefault.jpg'" alt="Construiré mi Vida (Versión Español) Build my life - Fari Alomia" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                            <div class="absolute inset-0 bg-[#3D0E35]/25 group-hover:bg-[#3D0E35]/40 transition flex items-center justify-center">
+                                <div class="w-10 h-10 sm:w-12 sm:h-12 bg-white/95 group-hover:bg-white text-[#D6248A] rounded-full flex items-center justify-center shadow-xl group-hover:scale-110 transition">
+                                    <i class="fa-solid fa-play ml-0.5 text-xs sm:text-base"></i>
                                 </div>
                             </div>
-                            <div class="p-4 sm:p-5">
-                                <h4 class="text-sm sm:text-base font-black text-[#3D0E35] line-clamp-2 leading-snug">Construiré mi Vida (Versión Español) Build my life - Fari Alomia</h4>
-                            </div>
                         </div>
-                        <div class="px-4 pb-4 sm:px-5 sm:pb-5">
-                            <button onclick="playInlineVideo(this.parentElement.parentElement.querySelector('.aspect-video'), 'PQdQPNCaeII')" class="text-xs sm:text-sm font-bold text-[#3D0E35] hover:text-[#D6248A] flex items-center gap-1.5 transition">
-                                <i class="fa-solid fa-circle-play text-[#3D0E35] text-sm"></i> <span data-es="Reproducir directamente aquí ▶" data-en="Play directly here ▶" data-nl="Speel hier af ▶">Reproducir directamente aquí ▶</span>
-                            </button>
+                        <div class="px-0.5">
+                            <h4 class="text-xs sm:text-sm font-black uppercase tracking-tight text-[#3D0E35] line-clamp-1 group-hover:text-[#D6248A] transition-colors">
+                                Construiré mi Vida (Versión Español) Build my life - Fari Alomia
+                            </h4>
+                            <p class="text-[10px] sm:text-xs font-bold uppercase tracking-wider text-[#3D0E35]/60">
+                                SENCILLO • REPRODUCIR ▶
+                            </p>
                         </div>
                     </div>
 
-                    <!-- CANCIÓN 6 -->
-                    <div class="bg-white rounded-2xl border border-[#E3D2EC] overflow-hidden shadow-sm hover:shadow-md transition group flex-shrink-0 w-[280px] sm:w-[340px] flex flex-col justify-between snap-start">
-                        <div>
-                            <div class="aspect-video w-full bg-[#3D0E35]/10 overflow-hidden relative cursor-pointer" onclick="playInlineVideo(this, 'k0roZ5PDRNk')">
-                                <img src="https://img.youtube.com/vi/k0roZ5PDRNk/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://img.youtube.com/vi/k0roZ5PDRNk/mqdefault.jpg'" alt="QUIERO CONOCER A JESÚS" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
-                                <div class="absolute inset-0 bg-[#3D0E35]/25 group-hover:bg-[#3D0E35]/40 transition flex items-center justify-center">
-                                    <div class="w-11 h-11 sm:w-13 sm:h-13 bg-white/95 group-hover:bg-white text-[#D6248A] rounded-full flex items-center justify-center shadow-xl group-hover:scale-110 transition">
-                                        <i class="fa-solid fa-play ml-0.5 text-sm sm:text-base"></i>
-                                    </div>
+                    <div class="group cursor-pointer flex flex-col space-y-2 flex-shrink-0 w-[280px] sm:w-[320px] snap-start" onclick="playInlineVideo(this.querySelector('.aspect-video'), 'k0roZ5PDRNk')">
+                        <div class="aspect-video w-full bg-[#3D0E35]/10 rounded-2xl sm:rounded-3xl overflow-hidden relative shadow-md group-hover:shadow-xl transition-all duration-300 border border-[#E3D2EC]">
+                            <img src="https://img.youtube.com/vi/k0roZ5PDRNk/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://img.youtube.com/vi/k0roZ5PDRNk/mqdefault.jpg'" alt="Quiero Conocer a Jesús - Fari Alomia | Worship Video" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                            <div class="absolute inset-0 bg-[#3D0E35]/25 group-hover:bg-[#3D0E35]/40 transition flex items-center justify-center">
+                                <div class="w-10 h-10 sm:w-12 sm:h-12 bg-white/95 group-hover:bg-white text-[#D6248A] rounded-full flex items-center justify-center shadow-xl group-hover:scale-110 transition">
+                                    <i class="fa-solid fa-play ml-0.5 text-xs sm:text-base"></i>
                                 </div>
                             </div>
-                            <div class="p-4 sm:p-5">
-                                <h4 class="text-sm sm:text-base font-black text-[#3D0E35] line-clamp-2 leading-snug">Quiero Conocer a Jesús: Una Alabanza Profunda en la dificultad - Fari Alomia</h4>
-                            </div>
                         </div>
-                        <div class="px-4 pb-4 sm:px-5 sm:pb-5">
-                            <button onclick="playInlineVideo(this.parentElement.parentElement.querySelector('.aspect-video'), 'k0roZ5PDRNk')" class="text-xs sm:text-sm font-bold text-[#3D0E35] hover:text-[#D6248A] flex items-center gap-1.5 transition">
-                                <i class="fa-solid fa-circle-play text-[#3D0E35] text-sm"></i> <span data-es="Reproducir directamente aquí ▶" data-en="Play directly here ▶" data-nl="Speel hier af ▶">Reproducir directamente aquí ▶</span>
-                            </button>
+                        <div class="px-0.5">
+                            <h4 class="text-xs sm:text-sm font-black uppercase tracking-tight text-[#3D0E35] line-clamp-1 group-hover:text-[#D6248A] transition-colors">
+                                Quiero Conocer a Jesús - Fari Alomia | Worship Video
+                            </h4>
+                            <p class="text-[10px] sm:text-xs font-bold uppercase tracking-wider text-[#3D0E35]/60">
+                                SENCILLO • REPRODUCIR ▶
+                            </p>
                         </div>
                     </div>
 
-                    <!-- CANCIÓN 7 -->
-                    <div class="bg-white rounded-2xl border border-[#E3D2EC] overflow-hidden shadow-sm hover:shadow-md transition group flex-shrink-0 w-[280px] sm:w-[340px] flex flex-col justify-between snap-start">
-                        <div>
-                            <div class="aspect-video w-full bg-[#3D0E35]/10 overflow-hidden relative cursor-pointer" onclick="playInlineVideo(this, 'TVfAEgHXtQo')">
-                                <img src="https://img.youtube.com/vi/TVfAEgHXtQo/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://img.youtube.com/vi/TVfAEgHXtQo/mqdefault.jpg'" alt="LO ÚNICO QUE QUIERO" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
-                                <div class="absolute inset-0 bg-[#3D0E35]/25 group-hover:bg-[#3D0E35]/40 transition flex items-center justify-center">
-                                    <div class="w-11 h-11 sm:w-13 sm:h-13 bg-white/95 group-hover:bg-white text-[#D6248A] rounded-full flex items-center justify-center shadow-xl group-hover:scale-110 transition">
-                                        <i class="fa-solid fa-play ml-0.5 text-sm sm:text-base"></i>
-                                    </div>
+                    <div class="group cursor-pointer flex flex-col space-y-2 flex-shrink-0 w-[280px] sm:w-[320px] snap-start" onclick="playInlineVideo(this.querySelector('.aspect-video'), 'TVfAEgHXtQo')">
+                        <div class="aspect-video w-full bg-[#3D0E35]/10 rounded-2xl sm:rounded-3xl overflow-hidden relative shadow-md group-hover:shadow-xl transition-all duration-300 border border-[#E3D2EC]">
+                            <img src="https://img.youtube.com/vi/TVfAEgHXtQo/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://img.youtube.com/vi/TVfAEgHXtQo/mqdefault.jpg'" alt="Lo Único Que Quiero - Fari Alomia | Adoración" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                            <div class="absolute inset-0 bg-[#3D0E35]/25 group-hover:bg-[#3D0E35]/40 transition flex items-center justify-center">
+                                <div class="w-10 h-10 sm:w-12 sm:h-12 bg-white/95 group-hover:bg-white text-[#D6248A] rounded-full flex items-center justify-center shadow-xl group-hover:scale-110 transition">
+                                    <i class="fa-solid fa-play ml-0.5 text-xs sm:text-base"></i>
                                 </div>
                             </div>
-                            <div class="p-4 sm:p-5">
-                                <h4 class="text-sm sm:text-base font-black text-[#3D0E35] line-clamp-2 leading-snug">Lo Único Que Quiero - Fari Alomia || Cover cristiano</h4>
-                            </div>
                         </div>
-                        <div class="px-4 pb-4 sm:px-5 sm:pb-5">
-                            <button onclick="playInlineVideo(this.parentElement.parentElement.querySelector('.aspect-video'), 'TVfAEgHXtQo')" class="text-xs sm:text-sm font-bold text-[#3D0E35] hover:text-[#D6248A] flex items-center gap-1.5 transition">
-                                <i class="fa-solid fa-circle-play text-[#3D0E35] text-sm"></i> <span data-es="Reproducir directamente aquí ▶" data-en="Play directly here ▶" data-nl="Speel hier af ▶">Reproducir directamente aquí ▶</span>
-                            </button>
+                        <div class="px-0.5">
+                            <h4 class="text-xs sm:text-sm font-black uppercase tracking-tight text-[#3D0E35] line-clamp-1 group-hover:text-[#D6248A] transition-colors">
+                                Lo Único Que Quiero - Fari Alomia | Adoración
+                            </h4>
+                            <p class="text-[10px] sm:text-xs font-bold uppercase tracking-wider text-[#3D0E35]/60">
+                                SENCILLO • REPRODUCIR ▶
+                            </p>
                         </div>
                     </div>
 
-                    <!-- CANCIÓN 8 -->
-                    <div class="bg-white rounded-2xl border border-[#E3D2EC] overflow-hidden shadow-sm hover:shadow-md transition group flex-shrink-0 w-[280px] sm:w-[340px] flex flex-col justify-between snap-start">
-                        <div>
-                            <div class="aspect-video w-full bg-[#3D0E35]/10 overflow-hidden relative cursor-pointer" onclick="playInlineVideo(this, 'OD1GO2dvamg')">
-                                <img src="https://img.youtube.com/vi/OD1GO2dvamg/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://img.youtube.com/vi/OD1GO2dvamg/mqdefault.jpg'" alt="RENUÉVAME" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
-                                <div class="absolute inset-0 bg-[#3D0E35]/25 group-hover:bg-[#3D0E35]/40 transition flex items-center justify-center">
-                                    <div class="w-11 h-11 sm:w-13 sm:h-13 bg-white/95 group-hover:bg-white text-[#D6248A] rounded-full flex items-center justify-center shadow-xl group-hover:scale-110 transition">
-                                        <i class="fa-solid fa-play ml-0.5 text-sm sm:text-base"></i>
-                                    </div>
+                    <div class="group cursor-pointer flex flex-col space-y-2 flex-shrink-0 w-[280px] sm:w-[320px] snap-start" onclick="playInlineVideo(this.querySelector('.aspect-video'), 'OD1GO2dvamg')">
+                        <div class="aspect-video w-full bg-[#3D0E35]/10 rounded-2xl sm:rounded-3xl overflow-hidden relative shadow-md group-hover:shadow-xl transition-all duration-300 border border-[#E3D2EC]">
+                            <img src="https://img.youtube.com/vi/OD1GO2dvamg/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://img.youtube.com/vi/OD1GO2dvamg/mqdefault.jpg'" alt="Renuévame - Fari Alomia | Alabanza" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                            <div class="absolute inset-0 bg-[#3D0E35]/25 group-hover:bg-[#3D0E35]/40 transition flex items-center justify-center">
+                                <div class="w-10 h-10 sm:w-12 sm:h-12 bg-white/95 group-hover:bg-white text-[#D6248A] rounded-full flex items-center justify-center shadow-xl group-hover:scale-110 transition">
+                                    <i class="fa-solid fa-play ml-0.5 text-xs sm:text-base"></i>
                                 </div>
                             </div>
-                            <div class="p-4 sm:p-5">
-                                <h4 class="text-sm sm:text-base font-black text-[#3D0E35] line-clamp-2 leading-snug">Renuévame | Ya no quiero ser igual - Fari Alomia</h4>
-                            </div>
                         </div>
-                        <div class="px-4 pb-4 sm:px-5 sm:pb-5">
-                            <button onclick="playInlineVideo(this.parentElement.parentElement.querySelector('.aspect-video'), 'OD1GO2dvamg')" class="text-xs sm:text-sm font-bold text-[#3D0E35] hover:text-[#D6248A] flex items-center gap-1.5 transition">
-                                <i class="fa-solid fa-circle-play text-[#3D0E35] text-sm"></i> <span data-es="Reproducir directamente aquí ▶" data-en="Play directly here ▶" data-nl="Speel hier af ▶">Reproducir directamente aquí ▶</span>
-                            </button>
+                        <div class="px-0.5">
+                            <h4 class="text-xs sm:text-sm font-black uppercase tracking-tight text-[#3D0E35] line-clamp-1 group-hover:text-[#D6248A] transition-colors">
+                                Renuévame - Fari Alomia | Alabanza
+                            </h4>
+                            <p class="text-[10px] sm:text-xs font-bold uppercase tracking-wider text-[#3D0E35]/60">
+                                SENCILLO • REPRODUCIR ▶
+                            </p>
                         </div>
                     </div>
 
-                    <!-- CANCIÓN 9 -->
-                    <div class="bg-white rounded-2xl border border-[#E3D2EC] overflow-hidden shadow-sm hover:shadow-md transition group flex-shrink-0 w-[280px] sm:w-[340px] flex flex-col justify-between snap-start">
-                        <div>
-                            <div class="aspect-video w-full bg-[#3D0E35]/10 overflow-hidden relative cursor-pointer" onclick="playInlineVideo(this, 'eKykyNW2Njc')">
-                                <img src="https://img.youtube.com/vi/eKykyNW2Njc/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://img.youtube.com/vi/eKykyNW2Njc/mqdefault.jpg'" alt="NUNCA TE RINDAS" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
-                                <div class="absolute inset-0 bg-[#3D0E35]/25 group-hover:bg-[#3D0E35]/40 transition flex items-center justify-center">
-                                    <div class="w-11 h-11 sm:w-13 sm:h-13 bg-white/95 group-hover:bg-white text-[#D6248A] rounded-full flex items-center justify-center shadow-xl group-hover:scale-110 transition">
-                                        <i class="fa-solid fa-play ml-0.5 text-sm sm:text-base"></i>
-                                    </div>
+                    <div class="group cursor-pointer flex flex-col space-y-2 flex-shrink-0 w-[280px] sm:w-[320px] snap-start" onclick="playInlineVideo(this.querySelector('.aspect-video'), 'eKykyNW2Njc')">
+                        <div class="aspect-video w-full bg-[#3D0E35]/10 rounded-2xl sm:rounded-3xl overflow-hidden relative shadow-md group-hover:shadow-xl transition-all duration-300 border border-[#E3D2EC]">
+                            <img src="https://img.youtube.com/vi/eKykyNW2Njc/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://img.youtube.com/vi/eKykyNW2Njc/mqdefault.jpg'" alt="Nunca te rindas - Fari Alomia | Himno" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                            <div class="absolute inset-0 bg-[#3D0E35]/25 group-hover:bg-[#3D0E35]/40 transition flex items-center justify-center">
+                                <div class="w-10 h-10 sm:w-12 sm:h-12 bg-white/95 group-hover:bg-white text-[#D6248A] rounded-full flex items-center justify-center shadow-xl group-hover:scale-110 transition">
+                                    <i class="fa-solid fa-play ml-0.5 text-xs sm:text-base"></i>
                                 </div>
                             </div>
-                            <div class="p-4 sm:p-5">
-                                <h4 class="text-sm sm:text-base font-black text-[#3D0E35] line-clamp-2 leading-snug">Fari Alomia | Himno cristiano | Nunca te rindas</h4>
-                            </div>
                         </div>
-                        <div class="px-4 pb-4 sm:px-5 sm:pb-5">
-                            <button onclick="playInlineVideo(this.parentElement.parentElement.querySelector('.aspect-video'), 'eKykyNW2Njc')" class="text-xs sm:text-sm font-bold text-[#3D0E35] hover:text-[#D6248A] flex items-center gap-1.5 transition">
-                                <i class="fa-solid fa-circle-play text-[#3D0E35] text-sm"></i> <span data-es="Reproducir directamente aquí ▶" data-en="Play directly here ▶" data-nl="Speel hier af ▶">Reproducir directamente aquí ▶</span>
-                            </button>
+                        <div class="px-0.5">
+                            <h4 class="text-xs sm:text-sm font-black uppercase tracking-tight text-[#3D0E35] line-clamp-1 group-hover:text-[#D6248A] transition-colors">
+                                Nunca te rindas - Fari Alomia | Himno
+                            </h4>
+                            <p class="text-[10px] sm:text-xs font-bold uppercase tracking-wider text-[#3D0E35]/60">
+                                SENCILLO • REPRODUCIR ▶
+                            </p>
                         </div>
                     </div>
 
-                    <!-- CANCIÓN 10 -->
-                    <div class="bg-white rounded-2xl border border-[#E3D2EC] overflow-hidden shadow-sm hover:shadow-md transition group flex-shrink-0 w-[280px] sm:w-[340px] flex flex-col justify-between snap-start">
-                        <div>
-                            <div class="aspect-video w-full bg-[#3D0E35]/10 overflow-hidden relative cursor-pointer" onclick="playInlineVideo(this, '0D9oT3YQVpk')">
-                                <img src="https://img.youtube.com/vi/0D9oT3YQVpk/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://img.youtube.com/vi/0D9oT3YQVpk/mqdefault.jpg'" alt="LO HARÁS OTRA VEZ" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
-                                <div class="absolute inset-0 bg-[#3D0E35]/25 group-hover:bg-[#3D0E35]/40 transition flex items-center justify-center">
-                                    <div class="w-11 h-11 sm:w-13 sm:h-13 bg-white/95 group-hover:bg-white text-[#D6248A] rounded-full flex items-center justify-center shadow-xl group-hover:scale-110 transition">
-                                        <i class="fa-solid fa-play ml-0.5 text-sm sm:text-base"></i>
-                                    </div>
+                    <div class="group cursor-pointer flex flex-col space-y-2 flex-shrink-0 w-[280px] sm:w-[320px] snap-start" onclick="playInlineVideo(this.querySelector('.aspect-video'), '0D9oT3YQVpk')">
+                        <div class="aspect-video w-full bg-[#3D0E35]/10 rounded-2xl sm:rounded-3xl overflow-hidden relative shadow-md group-hover:shadow-xl transition-all duration-300 border border-[#E3D2EC]">
+                            <img src="https://img.youtube.com/vi/0D9oT3YQVpk/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://img.youtube.com/vi/0D9oT3YQVpk/mqdefault.jpg'" alt="Lo Harás Otra Vez - Fari Alomia | Adoración" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                            <div class="absolute inset-0 bg-[#3D0E35]/25 group-hover:bg-[#3D0E35]/40 transition flex items-center justify-center">
+                                <div class="w-10 h-10 sm:w-12 sm:h-12 bg-white/95 group-hover:bg-white text-[#D6248A] rounded-full flex items-center justify-center shadow-xl group-hover:scale-110 transition">
+                                    <i class="fa-solid fa-play ml-0.5 text-xs sm:text-base"></i>
                                 </div>
                             </div>
-                            <div class="p-4 sm:p-5">
-                                <h4 class="text-sm sm:text-base font-black text-[#3D0E35] line-clamp-2 leading-snug">Fari Alomia | Lo Harás Otra Vez | (Do It Again)</h4>
-                            </div>
                         </div>
-                        <div class="px-4 pb-4 sm:px-5 sm:pb-5">
-                            <button onclick="playInlineVideo(this.parentElement.parentElement.querySelector('.aspect-video'), '0D9oT3YQVpk')" class="text-xs sm:text-sm font-bold text-[#3D0E35] hover:text-[#D6248A] flex items-center gap-1.5 transition">
-                                <i class="fa-solid fa-circle-play text-[#3D0E35] text-sm"></i> <span data-es="Reproducir directamente aquí ▶" data-en="Play directly here ▶" data-nl="Speel hier af ▶">Reproducir directamente aquí ▶</span>
-                            </button>
+                        <div class="px-0.5">
+                            <h4 class="text-xs sm:text-sm font-black uppercase tracking-tight text-[#3D0E35] line-clamp-1 group-hover:text-[#D6248A] transition-colors">
+                                Lo Harás Otra Vez - Fari Alomia | Adoración
+                            </h4>
+                            <p class="text-[10px] sm:text-xs font-bold uppercase tracking-wider text-[#3D0E35]/60">
+                                SENCILLO • REPRODUCIR ▶
+                            </p>
                         </div>
                     </div>
 
-                    <!-- CANCIÓN 11 -->
-                    <div class="bg-white rounded-2xl border border-[#E3D2EC] overflow-hidden shadow-sm hover:shadow-md transition group flex-shrink-0 w-[280px] sm:w-[340px] flex flex-col justify-between snap-start">
-                        <div>
-                            <div class="aspect-video w-full bg-[#3D0E35]/10 overflow-hidden relative cursor-pointer" onclick="playInlineVideo(this, 'xg1e6uc0YlI')">
-                                <img src="https://img.youtube.com/vi/xg1e6uc0YlI/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://img.youtube.com/vi/xg1e6uc0YlI/mqdefault.jpg'" alt="PROMESAS DE DIOS" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
-                                <div class="absolute inset-0 bg-[#3D0E35]/25 group-hover:bg-[#3D0E35]/40 transition flex items-center justify-center">
-                                    <div class="w-11 h-11 sm:w-13 sm:h-13 bg-white/95 group-hover:bg-white text-[#D6248A] rounded-full flex items-center justify-center shadow-xl group-hover:scale-110 transition">
-                                        <i class="fa-solid fa-play ml-0.5 text-sm sm:text-base"></i>
-                                    </div>
+                    <div class="group cursor-pointer flex flex-col space-y-2 flex-shrink-0 w-[280px] sm:w-[320px] snap-start" onclick="playInlineVideo(this.querySelector('.aspect-video'), 'xg1e6uc0YlI')">
+                        <div class="aspect-video w-full bg-[#3D0E35]/10 rounded-2xl sm:rounded-3xl overflow-hidden relative shadow-md group-hover:shadow-xl transition-all duration-300 border border-[#E3D2EC]">
+                            <img src="https://img.youtube.com/vi/xg1e6uc0YlI/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://img.youtube.com/vi/xg1e6uc0YlI/mqdefault.jpg'" alt="Promesas de Dios - Fari Alomia | Himno" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                            <div class="absolute inset-0 bg-[#3D0E35]/25 group-hover:bg-[#3D0E35]/40 transition flex items-center justify-center">
+                                <div class="w-10 h-10 sm:w-12 sm:h-12 bg-white/95 group-hover:bg-white text-[#D6248A] rounded-full flex items-center justify-center shadow-xl group-hover:scale-110 transition">
+                                    <i class="fa-solid fa-play ml-0.5 text-xs sm:text-base"></i>
                                 </div>
                             </div>
-                            <div class="p-4 sm:p-5">
-                                <h4 class="text-sm sm:text-base font-black text-[#3D0E35] line-clamp-2 leading-snug">Promesas de Dios - Himno (Todas las promesas) - Fari Alomia</h4>
-                            </div>
                         </div>
-                        <div class="px-4 pb-4 sm:px-5 sm:pb-5">
-                            <button onclick="playInlineVideo(this.parentElement.parentElement.querySelector('.aspect-video'), 'xg1e6uc0YlI')" class="text-xs sm:text-sm font-bold text-[#3D0E35] hover:text-[#D6248A] flex items-center gap-1.5 transition">
-                                <i class="fa-solid fa-circle-play text-[#3D0E35] text-sm"></i> <span data-es="Reproducir directamente aquí ▶" data-en="Play directly here ▶" data-nl="Speel hier af ▶">Reproducir directamente aquí ▶</span>
-                            </button>
+                        <div class="px-0.5">
+                            <h4 class="text-xs sm:text-sm font-black uppercase tracking-tight text-[#3D0E35] line-clamp-1 group-hover:text-[#D6248A] transition-colors">
+                                Promesas de Dios - Fari Alomia | Himno
+                            </h4>
+                            <p class="text-[10px] sm:text-xs font-bold uppercase tracking-wider text-[#3D0E35]/60">
+                                SENCILLO • REPRODUCIR ▶
+                            </p>
                         </div>
                     </div>
 
-                    <!-- CANCIÓN 12 -->
-                    <div class="bg-white rounded-2xl border border-[#E3D2EC] overflow-hidden shadow-sm hover:shadow-md transition group flex-shrink-0 w-[280px] sm:w-[340px] flex flex-col justify-between snap-start">
-                        <div>
-                            <div class="aspect-video w-full bg-[#3D0E35]/10 overflow-hidden relative cursor-pointer" onclick="playInlineVideo(this, 'HcggrAgU9aQ')">
-                                <img src="https://img.youtube.com/vi/HcggrAgU9aQ/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://img.youtube.com/vi/HcggrAgU9aQ/mqdefault.jpg'" alt="NUNCA DESMAYES" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
-                                <div class="absolute inset-0 bg-[#3D0E35]/25 group-hover:bg-[#3D0E35]/40 transition flex items-center justify-center">
-                                    <div class="w-11 h-11 sm:w-13 sm:h-13 bg-white/95 group-hover:bg-white text-[#D6248A] rounded-full flex items-center justify-center shadow-xl group-hover:scale-110 transition">
-                                        <i class="fa-solid fa-play ml-0.5 text-sm sm:text-base"></i>
-                                    </div>
+                    <div class="group cursor-pointer flex flex-col space-y-2 flex-shrink-0 w-[280px] sm:w-[320px] snap-start" onclick="playInlineVideo(this.querySelector('.aspect-video'), 'HcggrAgU9aQ')">
+                        <div class="aspect-video w-full bg-[#3D0E35]/10 rounded-2xl sm:rounded-3xl overflow-hidden relative shadow-md group-hover:shadow-xl transition-all duration-300 border border-[#E3D2EC]">
+                            <img src="https://img.youtube.com/vi/HcggrAgU9aQ/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://img.youtube.com/vi/HcggrAgU9aQ/mqdefault.jpg'" alt="Nunca Desmayes - Fari Alomia | Himno" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                            <div class="absolute inset-0 bg-[#3D0E35]/25 group-hover:bg-[#3D0E35]/40 transition flex items-center justify-center">
+                                <div class="w-10 h-10 sm:w-12 sm:h-12 bg-white/95 group-hover:bg-white text-[#D6248A] rounded-full flex items-center justify-center shadow-xl group-hover:scale-110 transition">
+                                    <i class="fa-solid fa-play ml-0.5 text-xs sm:text-base"></i>
                                 </div>
                             </div>
-                            <div class="p-4 sm:p-5">
-                                <h4 class="text-sm sm:text-base font-black text-[#3D0E35] line-clamp-2 leading-snug">Nunca Desmayes - Himno Cristiano - Fari Alomia</h4>
-                            </div>
                         </div>
-                        <div class="px-4 pb-4 sm:px-5 sm:pb-5">
-                            <button onclick="playInlineVideo(this.parentElement.parentElement.querySelector('.aspect-video'), 'HcggrAgU9aQ')" class="text-xs sm:text-sm font-bold text-[#3D0E35] hover:text-[#D6248A] flex items-center gap-1.5 transition">
-                                <i class="fa-solid fa-circle-play text-[#3D0E35] text-sm"></i> <span data-es="Reproducir directamente aquí ▶" data-en="Play directly here ▶" data-nl="Speel hier af ▶">Reproducir directamente aquí ▶</span>
-                            </button>
+                        <div class="px-0.5">
+                            <h4 class="text-xs sm:text-sm font-black uppercase tracking-tight text-[#3D0E35] line-clamp-1 group-hover:text-[#D6248A] transition-colors">
+                                Nunca Desmayes - Fari Alomia | Himno
+                            </h4>
+                            <p class="text-[10px] sm:text-xs font-bold uppercase tracking-wider text-[#3D0E35]/60">
+                                SENCILLO • REPRODUCIR ▶
+                            </p>
                         </div>
                     </div>
-
                 </div>
-            </div>
-
             <!-- CANAL APLICA BIEN DESTACADO - DESLIZABLE HORIZONTAL (DISEÑO LIMPIO, ESPACIOSO Y UNBOXED) -->
             <div class="py-8 sm:py-12 px-4 sm:px-6 max-w-7xl mx-auto space-y-6">
                 
@@ -743,178 +703,63 @@
                 </div>
 
                 <!-- SLIDER HORIZONTAL DESLIZABLE APLICA BIEN -->
-                <div class="flex overflow-x-auto gap-6 sm:gap-8 no-scrollbar pb-4 snap-x snap-mandatory scroll-smooth">
-                    
-                    <!-- VIDEO 1 -->
-                    <div class="bg-white rounded-2xl border border-[#E3D2EC] overflow-hidden shadow-sm hover:shadow-md transition group flex-shrink-0 w-[280px] sm:w-[340px] flex flex-col justify-between snap-start">
-                        <div>
-                            <div class="aspect-video w-full bg-[#3D0E35]/10 overflow-hidden relative cursor-pointer" onclick="playInlineVideo(this, 'C457N_66WJk')">
-                                <img src="https://img.youtube.com/vi/C457N_66WJk/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://img.youtube.com/vi/C457N_66WJk/mqdefault.jpg'" alt="EL RETO DE EVANGELIZAR" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
-                                <div class="absolute inset-0 bg-[#3D0E35]/25 group-hover:bg-[#3D0E35]/40 transition flex items-center justify-center">
-                                    <div class="w-11 h-11 sm:w-13 sm:h-13 bg-white/95 group-hover:bg-white text-[#D6248A] rounded-full flex items-center justify-center shadow-xl group-hover:scale-110 transition">
-                                        <i class="fa-solid fa-play ml-0.5 text-sm sm:text-base"></i>
-                                    </div>
+                <div id="inicio-aplicabien-carousel" class="flex overflow-x-auto gap-6 sm:gap-8 no-scrollbar pt-6 pb-6 snap-x snap-mandatory scroll-smooth items-center">
+                    <div class="group cursor-pointer flex flex-col space-y-2 flex-shrink-0 w-[280px] sm:w-[320px] snap-start" onclick="playInlineVideo(this.querySelector('.aspect-video'), 'C457N_66WJk')">
+                        <div class="aspect-video w-full bg-[#3D0E35]/10 rounded-2xl sm:rounded-3xl overflow-hidden relative shadow-md group-hover:shadow-xl transition-all duration-300 border border-[#E3D2EC]">
+                            <img src="https://img.youtube.com/vi/C457N_66WJk/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://img.youtube.com/vi/C457N_66WJk/mqdefault.jpg'" alt="Identidad y Propósito: Por qué necesitas a Dios para avanzar" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                            <div class="absolute inset-0 bg-[#3D0E35]/25 group-hover:bg-[#3D0E35]/40 transition flex items-center justify-center">
+                                <div class="w-10 h-10 sm:w-12 sm:h-12 bg-white/95 group-hover:bg-white text-[#D6248A] rounded-full flex items-center justify-center shadow-xl group-hover:scale-110 transition">
+                                    <i class="fa-solid fa-play ml-0.5 text-xs sm:text-base"></i>
                                 </div>
                             </div>
-                            <div class="p-4 sm:p-5">
-                                <h4 class="text-sm sm:text-base font-black text-[#3D0E35] line-clamp-2 leading-snug">Identidad y Propósito: Por qué necesitas a Dios para avanzar</h4>
-                            </div>
                         </div>
-                        <div class="px-4 pb-4 sm:px-5 sm:pb-5">
-                            <button onclick="playInlineVideo(this.parentElement.parentElement.querySelector('.aspect-video'), 'C457N_66WJk')" class="text-xs sm:text-sm font-bold text-[#3D0E35] hover:text-[#D6248A] flex items-center gap-1.5 transition">
-                                <i class="fa-solid fa-circle-play text-[#3D0E35] text-sm"></i> <span data-es="Reproducir directamente aquí ▶" data-en="Play directly here ▶" data-nl="Speel hier af ▶">Reproducir directamente aquí ▶</span>
-                            </button>
+                        <div class="px-0.5">
+                            <h4 class="text-xs sm:text-sm font-black uppercase tracking-tight text-[#3D0E35] line-clamp-1 group-hover:text-[#D6248A] transition-colors">
+                                Identidad y Propósito: Por qué necesitas a Dios para avanzar
+                            </h4>
+                            <p class="text-[10px] sm:text-xs font-bold uppercase tracking-wider text-[#3D0E35]/60">
+                                APLICA BIEN • REPRODUCIR ▶
+                            </p>
                         </div>
                     </div>
 
-                    <!-- VIDEO 2 -->
-                    <div class="bg-white rounded-2xl border border-[#E3D2EC] overflow-hidden shadow-sm hover:shadow-md transition group flex-shrink-0 w-[280px] sm:w-[340px] flex flex-col justify-between snap-start">
-                        <div>
-                            <div class="aspect-video w-full bg-[#3D0E35]/10 overflow-hidden relative cursor-pointer" onclick="playInlineVideo(this, '_ubLq0uU4VE')">
-                                <img src="https://img.youtube.com/vi/_ubLq0uU4VE/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://img.youtube.com/vi/_ubLq0uU4VE/mqdefault.jpg'" alt="NO TE RINDAS" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
-                                <div class="absolute inset-0 bg-[#3D0E35]/25 group-hover:bg-[#3D0E35]/40 transition flex items-center justify-center">
-                                    <div class="w-11 h-11 sm:w-13 sm:h-13 bg-white/95 group-hover:bg-white text-[#D6248A] rounded-full flex items-center justify-center shadow-xl group-hover:scale-110 transition">
-                                        <i class="fa-solid fa-play ml-0.5 text-sm sm:text-base"></i>
-                                    </div>
+                    <div class="group cursor-pointer flex flex-col space-y-2 flex-shrink-0 w-[280px] sm:w-[320px] snap-start" onclick="playInlineVideo(this.querySelector('.aspect-video'), '_ubLq0uU4VE')">
+                        <div class="aspect-video w-full bg-[#3D0E35]/10 rounded-2xl sm:rounded-3xl overflow-hidden relative shadow-md group-hover:shadow-xl transition-all duration-300 border border-[#E3D2EC]">
+                            <img src="https://img.youtube.com/vi/_ubLq0uU4VE/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://img.youtube.com/vi/_ubLq0uU4VE/mqdefault.jpg'" alt="No Te Rindas Solo Cambia Esto y Serás Bendecido" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                            <div class="absolute inset-0 bg-[#3D0E35]/25 group-hover:bg-[#3D0E35]/40 transition flex items-center justify-center">
+                                <div class="w-10 h-10 sm:w-12 sm:h-12 bg-white/95 group-hover:bg-white text-[#D6248A] rounded-full flex items-center justify-center shadow-xl group-hover:scale-110 transition">
+                                    <i class="fa-solid fa-play ml-0.5 text-xs sm:text-base"></i>
                                 </div>
                             </div>
-                            <div class="p-4 sm:p-5">
-                                <h4 class="text-sm sm:text-base font-black text-[#3D0E35] line-clamp-2 leading-snug">No Te Rindas Solo Cambia Esto y Serás Bendecido</h4>
-                            </div>
                         </div>
-                        <div class="px-4 pb-4 sm:px-5 sm:pb-5">
-                            <button onclick="playInlineVideo(this.parentElement.parentElement.querySelector('.aspect-video'), '_ubLq0uU4VE')" class="text-xs sm:text-sm font-bold text-[#3D0E35] hover:text-[#D6248A] flex items-center gap-1.5 transition">
-                                <i class="fa-solid fa-circle-play text-[#3D0E35] text-sm"></i> <span data-es="Reproducir directamente aquí ▶" data-en="Play directly here ▶" data-nl="Speel hier af ▶">Reproducir directamente aquí ▶</span>
-                            </button>
+                        <div class="px-0.5">
+                            <h4 class="text-xs sm:text-sm font-black uppercase tracking-tight text-[#3D0E35] line-clamp-1 group-hover:text-[#D6248A] transition-colors">
+                                No Te Rindas Solo Cambia Esto y Serás Bendecido
+                            </h4>
+                            <p class="text-[10px] sm:text-xs font-bold uppercase tracking-wider text-[#3D0E35]/60">
+                                APLICA BIEN • REPRODUCIR ▶
+                            </p>
                         </div>
                     </div>
 
-                    <!-- VIDEO 3 -->
-                    <div class="bg-white rounded-2xl border border-[#E3D2EC] overflow-hidden shadow-sm hover:shadow-md transition group flex-shrink-0 w-[280px] sm:w-[340px] flex flex-col justify-between snap-start">
-                        <div>
-                            <div class="aspect-video w-full bg-[#3D0E35]/10 overflow-hidden relative cursor-pointer" onclick="playInlineVideo(this, 'C457N_66WJk')">
-                                <img src="https://img.youtube.com/vi/C457N_66WJk/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://img.youtube.com/vi/C457N_66WJk/mqdefault.jpg'" alt="EL RETO DE EVANGELIZAR" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
-                                <div class="absolute inset-0 bg-[#3D0E35]/25 group-hover:bg-[#3D0E35]/40 transition flex items-center justify-center">
-                                    <div class="w-11 h-11 sm:w-13 sm:h-13 bg-white/95 group-hover:bg-white text-[#D6248A] rounded-full flex items-center justify-center shadow-xl group-hover:scale-110 transition">
-                                        <i class="fa-solid fa-play ml-0.5 text-sm sm:text-base"></i>
-                                    </div>
+                    <div class="group cursor-pointer flex flex-col space-y-2 flex-shrink-0 w-[280px] sm:w-[320px] snap-start" onclick="playInlineVideo(this.querySelector('.aspect-video'), 'C457N_66WJk')">
+                        <div class="aspect-video w-full bg-[#3D0E35]/10 rounded-2xl sm:rounded-3xl overflow-hidden relative shadow-md group-hover:shadow-xl transition-all duration-300 border border-[#E3D2EC]">
+                            <img src="https://img.youtube.com/vi/C457N_66WJk/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://img.youtube.com/vi/C457N_66WJk/mqdefault.jpg'" alt="El RETO DE EVANGELIZAR correctamente| DEN HAGG | evangelismo 001" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                            <div class="absolute inset-0 bg-[#3D0E35]/25 group-hover:bg-[#3D0E35]/40 transition flex items-center justify-center">
+                                <div class="w-10 h-10 sm:w-12 sm:h-12 bg-white/95 group-hover:bg-white text-[#D6248A] rounded-full flex items-center justify-center shadow-xl group-hover:scale-110 transition">
+                                    <i class="fa-solid fa-play ml-0.5 text-xs sm:text-base"></i>
                                 </div>
                             </div>
-                            <div class="p-4 sm:p-5">
-                                <h4 class="text-sm sm:text-base font-black text-[#3D0E35] line-clamp-2 leading-snug">El RETO DE EVANGELIZAR correctamente| DEN HAGG | evangelismo 001</h4>
-                            </div>
                         </div>
-                        <div class="px-4 pb-4 sm:px-5 sm:pb-5">
-                            <button onclick="playInlineVideo(this.parentElement.parentElement.querySelector('.aspect-video'), 'C457N_66WJk')" class="text-xs sm:text-sm font-bold text-[#3D0E35] hover:text-[#D6248A] flex items-center gap-1.5 transition">
-                                <i class="fa-solid fa-circle-play text-[#3D0E35] text-sm"></i> <span data-es="Reproducir directamente aquí ▶" data-en="Play directly here ▶" data-nl="Speel hier af ▶">Reproducir directamente aquí ▶</span>
-                            </button>
-                        </div>
-                    </div>
-
-                </div>
-
-                <!-- LINK SUTIL A LA COMUNIDAD DE WHATSAPP -->
-                <div class="pt-4 border-t border-[#E3D2EC]/80 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs sm:text-sm mt-2">
-                    <div class="flex items-center gap-2.5 text-[#3D0E35]/80 font-semibold text-center sm:text-left">
-                        <i class="fa-brands fa-whatsapp text-[#25D366] text-lg shrink-0"></i>
-                        <span data-es="¿Quieres reflexiones y novedades exclusivas de Aplica Bien?" data-en="Want exclusive reflections and updates from Aplica Bien?" data-nl="Wilt u exclusieve overdenkingen en updates van Aplica Bien?">¿Quieres reflexiones y novedades exclusivas de Aplica Bien?</span>
-                    </div>
-                    <a href="https://chat.whatsapp.com/D4bowLZaroVEwFvg049ZGv" target="_blank" class="inline-flex items-center gap-2 px-5 py-2 bg-[#25D366]/15 hover:bg-[#25D366] text-[#128C7E] hover:text-white font-extrabold rounded-full transition shadow-sm shrink-0">
-                        <span data-es="Comunidad WhatsApp →" data-en="WhatsApp Community →" data-nl="WhatsApp Community →">Comunidad WhatsApp →</span>
-                    </a>
-                </div>
-
-            </div>
-
-                        <!-- FOTOGRAFÍA, VIDEO & MARCAS - SECCIÓN IMPACTANTE A ANCHO COMPLETO (FULL-BLEED) -->
-            <div class="w-full py-2 sm:py-4 my-6 bg-[#3D0E35] border-y-2 border-[#E3D2EC]/30 shadow-2xl overflow-hidden relative">
-                <div id="featured-photo-frame" class="relative w-full h-[70vh] min-h-[520px] max-h-[720px] sm:h-[600px] md:h-[680px] overflow-hidden group bg-[#3D0E35]" onmouseenter="pauseFeaturedSlider()" onmouseleave="startFeaturedSlider()">
-                    
-                    <!-- ETIQUETA SUPERIOR Y BOTÓN DE ÁLBUMES INTEGRADOS EN LA FOTO -->
-                    <div class="absolute top-4 inset-x-4 sm:top-6 sm:inset-x-8 z-20 flex items-center justify-between gap-2">
-                        <span class="inline-flex items-center gap-1.5 sm:gap-2 bg-black/40 text-white font-black text-[11px] sm:text-sm px-3.5 sm:px-4 py-2 rounded-2xl backdrop-blur-md border border-white/20 shadow-lg shrink min-w-0">
-                            <i class="fa-solid fa-camera text-xs text-[#D6248A]"></i>
-                            <span class="truncate" data-es="Fotografía & Video" data-en="Photo & Video" data-nl="Fotografie & Video">Fotografía & Video</span>
-                        </span>
-
-                        <button onclick="openAlbumCategory('main')" class="bg-white/20 hover:bg-white text-white hover:text-[#3D0E35] font-extrabold px-4 sm:px-6 py-2 rounded-full text-[11px] sm:text-xs backdrop-blur-md transition-all border border-white/30 shadow-lg flex items-center gap-1.5 shrink-0">
-                            <span data-es="Ver Álbumes" data-en="View Albums" data-nl="Bekijk Albums">Ver Álbumes</span>
-                            <i class="fa-solid fa-arrow-right text-xs"></i>
-                        </button>
-                    </div>
-
-                    <!-- SLIDE 1: BODAS -->
-                    <div class="featured-slide absolute inset-0 transition-opacity duration-700 ease-in-out opacity-100 z-10" data-slide="0">
-                        <div class="grid grid-cols-1 sm:grid-cols-3 w-full h-full gap-1 bg-[#3D0E35]">
-                            <img src="assets/portfolio/bodas/bodas_01.jpg" alt="Bodas 1" class="w-full h-full object-cover object-[center_25%] group-hover:scale-105 transition duration-1000">
-                            <img src="assets/portfolio/bodas/bodas_03.jpg" alt="Bodas 3" class="hidden sm:block w-full h-full object-cover object-[center_25%] group-hover:scale-105 transition duration-1000">
-                            <img src="assets/portfolio/bodas/bodas_02.jpg" alt="Bodas 2" class="hidden sm:block w-full h-full object-cover object-[center_25%] group-hover:scale-105 transition duration-1000">
-                        </div>
-                        <div class="absolute inset-0 bg-gradient-to-t from-[#3D0E35]/90 via-[#3D0E35]/35 to-black/30 flex flex-col items-center justify-center p-6 text-center">
-                            <h3 class="text-4xl sm:text-6xl md:text-7xl font-serif font-black text-white drop-shadow-2xl tracking-tight mb-4" data-es="Bodas" data-en="Weddings" data-nl="Bruiloften">Bodas</h3>
-                            <button onclick="openAlbumCategory('bodas', 'Sesiones de Boda & Parejas')" class="bg-[#F38333] hover:bg-[#E07224] text-[#3D0E35] font-extrabold px-8 py-3.5 rounded-full text-xs sm:text-sm shadow-2xl shadow-[#F38333]/50 transition transform hover:scale-105 inline-flex items-center gap-2 border border-white/20">
-                                <span data-es="Ver Álbum" data-en="View Album" data-nl="Bekijk Album">Ver Álbum</span>
-                                <i class="fa-solid fa-arrow-right text-xs"></i>
-                            </button>
+                        <div class="px-0.5">
+                            <h4 class="text-xs sm:text-sm font-black uppercase tracking-tight text-[#3D0E35] line-clamp-1 group-hover:text-[#D6248A] transition-colors">
+                                El RETO DE EVANGELIZAR correctamente| DEN HAGG | evangelismo 001
+                            </h4>
+                            <p class="text-[10px] sm:text-xs font-bold uppercase tracking-wider text-[#3D0E35]/60">
+                                APLICA BIEN • REPRODUCIR ▶
+                            </p>
                         </div>
                     </div>
-
-                    <!-- SLIDE 2: FAMILIA -->
-                    <div class="featured-slide absolute inset-0 transition-opacity duration-700 ease-in-out opacity-0 z-0" data-slide="1">
-                        <div class="grid grid-cols-1 sm:grid-cols-3 w-full h-full gap-1 bg-[#3D0E35]">
-                            <img src="assets/portfolio/familia/exterior/familia_01.jpg" alt="Familia 1" class="w-full h-full object-cover object-[center_25%] group-hover:scale-105 transition duration-1000">
-                            <img src="assets/portfolio/familia/exterior/familia_02.jpg" alt="Familia 2" class="hidden sm:block w-full h-full object-cover object-[center_25%] group-hover:scale-105 transition duration-1000">
-                            <img src="assets/portfolio/familia/exterior/familia_03.jpg" alt="Familia 3" class="hidden sm:block w-full h-full object-cover object-[center_25%] group-hover:scale-105 transition duration-1000">
-                        </div>
-                        <div class="absolute inset-0 bg-gradient-to-t from-[#3D0E35]/90 via-[#3D0E35]/35 to-black/30 flex flex-col items-center justify-center p-6 text-center">
-                            <h3 class="text-4xl sm:text-6xl md:text-7xl font-serif font-black text-white drop-shadow-2xl tracking-tight mb-4" data-es="Familia" data-en="Family" data-nl="Familie">Familia</h3>
-                            <button onclick="openAlbumCategory('familia', 'Sesiones Familiares & Maternidad')" class="bg-[#F38333] hover:bg-[#E07224] text-[#3D0E35] font-extrabold px-8 py-3.5 rounded-full text-xs sm:text-sm shadow-2xl shadow-[#F38333]/50 transition transform hover:scale-105 inline-flex items-center gap-2 border border-white/20">
-                                <span data-es="Ver Álbum" data-en="View Album" data-nl="Bekijk Album">Ver Álbum</span>
-                                <i class="fa-solid fa-arrow-right text-xs"></i>
-                            </button>
-                        </div>
-                    </div>
-
-                    <!-- SLIDE 3: EVENTOS -->
-                    <div class="featured-slide absolute inset-0 transition-opacity duration-700 ease-in-out opacity-0 z-0" data-slide="2">
-                        <div class="grid grid-cols-1 sm:grid-cols-3 w-full h-full gap-1 bg-[#3D0E35]">
-                            <img src="assets/portfolio/eventos/eventos_01.jpg" alt="Eventos 1" class="w-full h-full object-cover object-[center_25%] group-hover:scale-105 transition duration-1000">
-                            <img src="assets/portfolio/eventos/eventos_02.jpg" alt="Eventos 2" class="hidden sm:block w-full h-full object-cover object-[center_25%] group-hover:scale-105 transition duration-1000">
-                            <img src="assets/portfolio/eventos/eventos_03.jpg" alt="Eventos 3" class="hidden sm:block w-full h-full object-cover object-[center_25%] group-hover:scale-105 transition duration-1000">
-                        </div>
-                        <div class="absolute inset-0 bg-gradient-to-t from-[#3D0E35]/90 via-[#3D0E35]/35 to-black/30 flex flex-col items-center justify-center p-6 text-center">
-                            <h3 class="text-4xl sm:text-6xl md:text-7xl font-serif font-black text-white drop-shadow-2xl tracking-tight mb-4" data-es="Eventos" data-en="Events" data-nl="Evenementen">Eventos</h3>
-                            <button onclick="openAlbumCategory('eventos', 'Cobertura de Eventos Especiales')" class="bg-[#F38333] hover:bg-[#E07224] text-[#3D0E35] font-extrabold px-8 py-3.5 rounded-full text-xs sm:text-sm shadow-2xl shadow-[#F38333]/50 transition transform hover:scale-105 inline-flex items-center gap-2 border border-white/20">
-                                <span data-es="Ver Álbum" data-en="View Album" data-nl="Bekijk Album">Ver Álbum</span>
-                                <i class="fa-solid fa-arrow-right text-xs"></i>
-                            </button>
-                        </div>
-                    </div>
-
-                    <!-- SLIDE 4: VIDEOS PARA MARCAS -->
-                    <div class="featured-slide absolute inset-0 transition-opacity duration-700 ease-in-out opacity-0 z-0" data-slide="3">
-                        <div class="grid grid-cols-1 sm:grid-cols-3 w-full h-full gap-1 bg-[#3D0E35]">
-                            <img src="assets/portfolio/retratos/retratos_01.jpg" alt="Videos para Marcas 1" class="w-full h-full object-cover object-[center_25%] group-hover:scale-105 transition duration-1000">
-                            <img src="assets/portfolio/retratos/retratos_02.jpg" alt="Videos para Marcas 2" class="hidden sm:block w-full h-full object-cover object-[center_25%] group-hover:scale-105 transition duration-1000">
-                            <img src="assets/portfolio/retratos/retratos_03.jpg" alt="Videos para Marcas 3" class="hidden sm:block w-full h-full object-cover object-[center_25%] group-hover:scale-105 transition duration-1000">
-                        </div>
-                        <div class="absolute inset-0 bg-gradient-to-t from-[#3D0E35]/90 via-[#3D0E35]/35 to-black/30 flex flex-col items-center justify-center p-6 text-center">
-                            <h3 class="text-3xl sm:text-5xl md:text-6xl font-serif font-black text-white drop-shadow-2xl tracking-tight mb-4" data-es="Videos para Marcas" data-en="Videos for Brands" data-nl="Video's voor Merken">Videos para Marcas</h3>
-                            <button onclick="openAlbumCategory('main', 'Producción Audiovisual & Marcas')" class="bg-[#F38333] hover:bg-[#E07224] text-[#3D0E35] font-extrabold px-8 py-3.5 rounded-full text-xs sm:text-sm shadow-2xl shadow-[#F38333]/50 transition transform hover:scale-105 inline-flex items-center gap-2 border border-white/20">
-                                <span data-es="Ver Álbum" data-en="View Album" data-nl="Bekijk Album">Ver Álbum</span>
-                                <i class="fa-solid fa-arrow-right text-xs"></i>
-                            </button>
-                        </div>
-                    </div>
-
-                    <!-- BOTONES FLECHAS IZQUIERDA / DERECHA -->
-                    <button onclick="prevFeaturedSlide()" aria-label="Anterior" class="absolute left-4 sm:left-8 top-1/2 -translate-y-1/2 z-20 w-11 h-11 sm:w-12 sm:h-12 rounded-full bg-black/40 hover:bg-white text-white hover:text-[#3D0E35] backdrop-blur-md transition-all flex items-center justify-center shadow-xl border border-white/20">
-                        <i class="fa-solid fa-chevron-left text-base sm:text-lg"></i>
-                    </button>
-                    <button onclick="nextFeaturedSlide()" aria-label="Siguiente" class="absolute right-4 sm:right-8 top-1/2 -translate-y-1/2 z-20 w-11 h-11 sm:w-12 sm:h-12 rounded-full bg-black/40 hover:bg-white text-white hover:text-[#3D0E35] backdrop-blur-md transition-all flex items-center justify-center shadow-xl border border-white/20">
-                        <i class="fa-solid fa-chevron-right text-base sm:text-lg"></i>
-                    </button>
-
                 </div>
             </div>
 
@@ -2783,24 +2628,22 @@
                 const videoId = item.id;
                 const decodedTitle = item.title;
                 return `
-        <div class="bg-white rounded-2xl border border-[#E3D2EC] overflow-hidden shadow-sm hover:shadow-md transition group flex-shrink-0 w-[280px] sm:w-[340px] flex flex-col justify-between snap-start">
-            <div>
-                <div class="aspect-video w-full bg-[#3D0E35]/10 overflow-hidden relative cursor-pointer" onclick="playInlineVideo(this, '${videoId}')">
-                    <img src="https://img.youtube.com/vi/${videoId}/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://img.youtube.com/vi/${videoId}/mqdefault.jpg'" alt="${escapeHtml(decodedTitle)}" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
-                    <div class="absolute inset-0 bg-[#3D0E35]/25 group-hover:bg-[#3D0E35]/40 transition flex items-center justify-center">
-                        <div class="w-11 h-11 sm:w-13 sm:h-13 bg-white/95 group-hover:bg-white text-[#D6248A] rounded-full flex items-center justify-center shadow-xl group-hover:scale-110 transition">
-                            <i class="fa-solid fa-play ml-0.5 text-sm sm:text-base"></i>
-                        </div>
+        <div class="group cursor-pointer flex flex-col space-y-2 flex-shrink-0 w-[280px] sm:w-[320px] snap-start" onclick="playInlineVideo(this.querySelector('.aspect-video'), '${videoId}')">
+            <div class="aspect-video w-full bg-[#3D0E35]/10 rounded-2xl sm:rounded-3xl overflow-hidden relative shadow-md group-hover:shadow-xl transition-all duration-300 border border-[#E3D2EC]">
+                <img src="https://img.youtube.com/vi/${videoId}/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://img.youtube.com/vi/${videoId}/mqdefault.jpg'" alt="${escapeHtml(decodedTitle)}" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                <div class="absolute inset-0 bg-[#3D0E35]/25 group-hover:bg-[#3D0E35]/40 transition flex items-center justify-center">
+                    <div class="w-10 h-10 sm:w-12 sm:h-12 bg-white/95 group-hover:bg-white text-[#D6248A] rounded-full flex items-center justify-center shadow-xl group-hover:scale-110 transition">
+                        <i class="fa-solid fa-play ml-0.5 text-xs sm:text-base"></i>
                     </div>
                 </div>
-                <div class="p-4 sm:p-5">
-                    <h4 class="text-sm sm:text-base font-black text-[#3D0E35] line-clamp-2 leading-snug">${escapeHtml(decodedTitle)}</h4>
-                </div>
             </div>
-            <div class="px-4 pb-4 sm:px-5 sm:pb-5">
-                <button onclick="playInlineVideo(this.parentElement.parentElement.querySelector('.aspect-video'), '${videoId}')" class="text-xs sm:text-sm font-bold text-[#3D0E35] hover:text-[#D6248A] flex items-center gap-1.5 transition">
-                    <i class="fa-solid fa-circle-play text-[#3D0E35] text-sm"></i> <span>Reproducir directamente aquí ▶</span>
-                </button>
+            <div class="px-0.5">
+                <h4 class="text-xs sm:text-sm font-black uppercase tracking-tight text-[#3D0E35] line-clamp-1 group-hover:text-[#D6248A] transition-colors">
+                    ${escapeHtml(decodedTitle)}
+                </h4>
+                <p class="text-[10px] sm:text-xs font-bold uppercase tracking-wider text-[#3D0E35]/60">
+                    SENCILLO • REPRODUCIR ▶
+                </p>
             </div>
         </div>`;
             }).join('');
