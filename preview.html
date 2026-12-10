@@ -456,158 +456,189 @@
             <!-- FRANJA DE AUTORIDAD LUMINOSA Y ELEGANTE (SIN FONDOS OSCUROS) -->
             
 
-            <!-- ÚLTIMAS CANCIONES COMPACTO CON CARRUSEL SLIDER (BLOQUE MARFIL / BLANCO) -->
-            <div class="pt-1 pb-4 md:pt-2 md:pb-5 px-4 max-w-7xl mx-auto space-y-3">
-                <div class="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 border-b border-[#D6248A]/15 pb-2">
-                    <div>
-                        <span class="inline-flex items-center gap-2 bg-[#D6248A]/10 text-[#3D0E35] font-black text-xs sm:text-sm px-4 py-1.5 rounded-2xl shadow-sm">
-                            <i class="fa-solid fa-music text-xs text-[#3D0E35]"></i>
-                            <span data-es="Música" data-en="Music" data-nl="Muziek">Música</span>
-                        </span>
+            <!-- SECCIÓN MÚSICA DESTAQUED - CONTENEDOR GRANDE EXPANSIVO -->
+            <div class="py-4 px-2 sm:px-4 max-w-7xl mx-auto">
+                <div class="p-5 sm:p-7 md:p-8 rounded-3xl border-2 border-[#E3D2EC] shadow-xl bg-white/80 backdrop-blur-md space-y-6">
+                    <div class="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 border-b border-[#E3D2EC] pb-4">
+                        <div class="flex items-center gap-3">
+                            <span class="inline-flex items-center gap-2 bg-[#F38333] text-[#3D0E35] font-black text-xs sm:text-sm px-4 py-2 rounded-2xl shadow-md">
+                                <i class="fa-solid fa-music text-xs"></i>
+                                <span data-es="Música" data-en="Music" data-nl="Muziek">Música</span>
+                            </span>
+                            <h3 class="text-lg sm:text-xl font-serif font-black text-[#3D0E35]" data-es="Canciones & Adoración" data-en="Songs & Worship" data-nl="Liederen & Aanbidding">Canciones & Adoración</h3>
+                        </div>
+                        <div class="flex items-center gap-3 w-full sm:w-auto justify-between sm:justify-end">
+                            <a href="https://www.youtube.com/@farialomia?sub_confirmation=1" target="_blank" class="bg-[#F38333] hover:bg-[#E07224] text-[#3D0E35] font-extrabold px-4 sm:px-5 py-2 rounded-full text-xs shadow-md transition flex items-center gap-1.5 border border-white/20">
+                                <i class="fa-brands fa-youtube text-xs"></i> <span data-es="¡Suscríbete!" data-en="¡Subscribe!" data-nl="Abonneer!">¡Suscríbete!</span>
+                            </a>
+                            <button onclick="showSection('musica')" class="bg-[#3D0E35] hover:bg-[#2A0825] text-white font-extrabold px-4 sm:px-5 py-2 rounded-full text-xs transition shadow-md flex items-center gap-1.5">
+                                <span data-es="Ver Toda la Música" data-en="Go to Music" data-nl="Naar Muziek">Ver Toda la Música</span>
+                                <i class="fa-solid fa-arrow-right text-xs"></i>
+                            </button>
+                        </div>
                     </div>
-                    <div class="flex items-center gap-3 w-full sm:w-auto justify-end">
-                        <a href="https://www.youtube.com/@farialomia?sub_confirmation=1" target="_blank" class="btn-gradient-cta hover:opacity-90 font-extrabold px-4 py-1.5 rounded-full text-xs shadow-sm transition flex items-center gap-1.5">
-                            <i class="fa-brands fa-youtube text-[#3D0E35]"></i> <span data-es="¡Suscríbete!" data-en="¡Subscribe!" data-nl="Abonneer!">¡Suscríbete!</span>
-                        </a>
-                        <button onclick="showSection('musica')" class="text-xs font-bold text-[#3D0E35] hover:underline hidden md:inline-block" data-es="Ver Música →" data-en="Go to Music →" data-nl="Naar Muziek →">Ver Música →</button>
+
+                    <!-- GRID RESPONSIVO COMPLETO -->
+                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                        <!-- CANCIÓN 1 -->
+                        <div class="bg-white rounded-2xl border border-[#E3D2EC] overflow-hidden shadow-md hover:shadow-xl transition group flex flex-col justify-between">
+                            <div>
+                                <div class="aspect-video w-full bg-[#E3D2EC]/30 relative overflow-hidden flex items-center justify-center cursor-pointer" onclick="playInlineVideo(this, '4MRwwUbAGSU')">
+                                    <img src="https://img.youtube.com/vi/4MRwwUbAGSU/hqdefault.jpg" alt="TAN TRISTE Y TAN LEJOS - Fari Alomia" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                                    <div class="absolute inset-0 bg-[#3D0E35]/35 flex items-center justify-center">
+                                        <div class="w-12 h-12 bg-white text-[#D6248A] rounded-full flex items-center justify-center text-lg shadow-xl group-hover:scale-110 transition">
+                                            <i class="fa-solid fa-play ml-0.5"></i>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="p-4">
+                                    <h4 class="text-sm font-bold text-[#3D0E35] line-clamp-2">TAN TRISTE Y TAN LEJOS - Fari Alomia (Himno)</h4>
+                                </div>
+                            </div>
+                            <div class="px-4 pb-4">
+                                <button onclick="playInlineVideo(this.parentElement.parentElement.querySelector('.aspect-video'), '4MRwwUbAGSU')" class="text-xs font-bold text-[#3D0E35] hover:text-[#D6248A] flex items-center gap-1">
+                                    <i class="fa-solid fa-circle-play text-[#3D0E35]"></i> <span data-es="Reproducir directamente aquí ▶" data-en="Play directly here ▶" data-nl="Speel hier af ▶">Reproducir directamente aquí ▶</span>
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- CANCIÓN 2 -->
+                        <div class="bg-white rounded-2xl border border-[#E3D2EC] overflow-hidden shadow-md hover:shadow-xl transition group flex flex-col justify-between">
+                            <div>
+                                <div class="aspect-video w-full bg-[#E3D2EC]/30 relative overflow-hidden flex items-center justify-center cursor-pointer" onclick="playInlineVideo(this, 'ARbhi5qttgY')">
+                                    <img src="https://img.youtube.com/vi/ARbhi5qttgY/hqdefault.jpg" alt="¿Qué sería de mí? - Fari Alomia" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                                    <div class="absolute inset-0 bg-[#3D0E35]/35 flex items-center justify-center">
+                                        <div class="w-12 h-12 bg-white text-[#D6248A] rounded-full flex items-center justify-center text-lg shadow-xl group-hover:scale-110 transition">
+                                            <i class="fa-solid fa-play ml-0.5"></i>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="p-4">
+                                    <h4 class="text-sm font-bold text-[#3D0E35] line-clamp-2">¿Qué sería de mí? | Fari Alomia | Adoración Profunda</h4>
+                                </div>
+                            </div>
+                            <div class="px-4 pb-4">
+                                <button onclick="playInlineVideo(this.parentElement.parentElement.querySelector('.aspect-video'), 'ARbhi5qttgY')" class="text-xs font-bold text-[#3D0E35] hover:text-[#D6248A] flex items-center gap-1">
+                                    <i class="fa-solid fa-circle-play text-[#3D0E35]"></i> <span data-es="Reproducir directamente aquí ▶" data-en="Play directly here ▶" data-nl="Speel hier af ▶">Reproducir directamente aquí ▶</span>
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- CANCIÓN 3 -->
+                        <div class="bg-white rounded-2xl border border-[#E3D2EC] overflow-hidden shadow-md hover:shadow-xl transition group flex flex-col justify-between">
+                            <div>
+                                <div class="aspect-video w-full bg-[#E3D2EC]/30 relative overflow-hidden flex items-center justify-center cursor-pointer" onclick="playInlineVideo(this, 'STs7UQf0NL8')">
+                                    <img src="https://img.youtube.com/vi/STs7UQf0NL8/hqdefault.jpg" alt="Te Clamé - Fari Alomia" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                                    <div class="absolute inset-0 bg-[#3D0E35]/35 flex items-center justify-center">
+                                        <div class="w-12 h-12 bg-white text-[#D6248A] rounded-full flex items-center justify-center text-lg shadow-xl group-hover:scale-110 transition">
+                                            <i class="fa-solid fa-play ml-0.5"></i>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="p-4">
+                                    <h4 class="text-sm font-bold text-[#3D0E35] line-clamp-2">Te Clamé - Fari Alomia | Fuerza en el dolor</h4>
+                                </div>
+                            </div>
+                            <div class="px-4 pb-4">
+                                <button onclick="playInlineVideo(this.parentElement.parentElement.querySelector('.aspect-video'), 'STs7UQf0NL8')" class="text-xs font-bold text-[#3D0E35] hover:text-[#D6248A] flex items-center gap-1">
+                                    <i class="fa-solid fa-circle-play text-[#3D0E35]"></i> <span data-es="Reproducir directamente aquí ▶" data-en="Play directly here ▶" data-nl="Speel hier af ▶">Reproducir directamente aquí ▶</span>
+                                </button>
+                            </div>
+                        </div>
                     </div>
                 </div>
-
-                <!-- CARRUSEL SLIDER -->
-                <div id="inicio-musica-carousel" class="flex flex-nowrap gap-5 overflow-x-auto scroll-smooth py-2 px-1 no-scrollbar">
-                    <!-- CANCIÓN 1 -->
-                    <div class="bg-white rounded-2xl border border-[#E3D2EC] overflow-hidden shadow-sm hover:shadow-md transition group flex-shrink-0 w-[280px] sm:w-[330px] flex flex-col justify-between">
-                        <div>
-                            <div class="aspect-video w-full bg-[#E3D2EC]/30 relative overflow-hidden flex items-center justify-center cursor-pointer" onclick="playInlineVideo(this, '4MRwwUbAGSU')">
-                                <img src="https://img.youtube.com/vi/4MRwwUbAGSU/hqdefault.jpg" alt="TAN TRISTE Y TAN LEJOS - Fari Alomia" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
-                                <div class="absolute inset-0 bg-[#3D0E35]/35 flex items-center justify-center">
-                                    <div class="w-12 h-12 bg-white text-[#D6248A] rounded-full flex items-center justify-center text-lg shadow-xl group-hover:scale-110 transition">
-                                        <i class="fa-solid fa-play ml-0.5"></i>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="p-4">
-                                <h4 class="text-sm font-bold text-[#3D0E35] line-clamp-2">TAN TRISTE Y TAN LEJOS - Fari Alomia (Himno)</h4>
-                            </div>
-                        </div>
-                        <div class="px-4 pb-4">
-                            <button onclick="playInlineVideo(this.parentElement.parentElement.querySelector('.aspect-video'), '4MRwwUbAGSU')" class="text-xs font-bold text-[#3D0E35] hover:text-[#3D0E35] flex items-center gap-1">
-                                <i class="fa-solid fa-circle-play text-[#3D0E35]"></i> <span data-es="Reproducir directamente aquí ▶" data-en="Play directly here ▶" data-nl="Speel hier af ▶">Reproducir directamente aquí ▶</span>
-                            </button>
-                        </div>
-                    </div>
-
-                    <!-- CANCIÓN 2 -->
-                    <div class="bg-white rounded-2xl border border-[#E3D2EC] overflow-hidden shadow-sm hover:shadow-md transition group flex-shrink-0 w-[280px] sm:w-[330px] flex flex-col justify-between">
-                        <div>
-                            <div class="aspect-video w-full bg-[#E3D2EC]/30 relative overflow-hidden flex items-center justify-center cursor-pointer" onclick="playInlineVideo(this, 'ARbhi5qttgY')">
-                                <img src="https://img.youtube.com/vi/ARbhi5qttgY/hqdefault.jpg" alt="¿Qué sería de mí? - Fari Alomia" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
-                                <div class="absolute inset-0 bg-[#3D0E35]/35 flex items-center justify-center">
-                                    <div class="w-12 h-12 bg-white text-[#D6248A] rounded-full flex items-center justify-center text-lg shadow-xl group-hover:scale-110 transition">
-                                        <i class="fa-solid fa-play ml-0.5"></i>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="p-4">
-                                <h4 class="text-sm font-bold text-[#3D0E35] line-clamp-2">¿Qué sería de mí? | Fari Alomia | Adoración</h4>
-                            </div>
-                        </div>
-                        <div class="px-4 pb-4">
-                            <button onclick="playInlineVideo(this.parentElement.parentElement.querySelector('.aspect-video'), 'ARbhi5qttgY')" class="text-xs font-bold text-[#3D0E35] hover:text-[#3D0E35] flex items-center gap-1">
-                                <i class="fa-solid fa-circle-play text-[#3D0E35]"></i> <span data-es="Reproducir directamente aquí ▶" data-en="Play directly here ▶" data-nl="Speel hier af ▶">Reproducir directamente aquí ▶</span>
-                            </button>
-                        </div>
-                    </div>
-
-                    <!-- CANCIÓN 3 -->
-                    <div class="bg-white rounded-2xl border border-[#E3D2EC] overflow-hidden shadow-sm hover:shadow-md transition group flex-shrink-0 w-[280px] sm:w-[330px] flex flex-col justify-between">
-                        <div>
-                            <div class="aspect-video w-full bg-[#E3D2EC]/30 relative overflow-hidden flex items-center justify-center cursor-pointer" onclick="playInlineVideo(this, 'STs7UQf0NL8')">
-                                <img src="https://img.youtube.com/vi/STs7UQf0NL8/hqdefault.jpg" alt="Te Clamé - Fari Alomia" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
-                                <div class="absolute inset-0 bg-[#3D0E35]/35 flex items-center justify-center">
-                                    <div class="w-12 h-12 bg-white text-[#D6248A] rounded-full flex items-center justify-center text-lg shadow-xl group-hover:scale-110 transition">
-                                        <i class="fa-solid fa-play ml-0.5"></i>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="p-4">
-                                <h4 class="text-sm font-bold text-[#3D0E35] line-clamp-2">Te Clamé - Fari Alomia | Fuerza en el dolor</h4>
-                            </div>
-                        </div>
-                        <div class="px-4 pb-4">
-                            <button onclick="playInlineVideo(this.parentElement.parentElement.querySelector('.aspect-video'), 'STs7UQf0NL8')" class="text-xs font-bold text-[#3D0E35] hover:text-[#3D0E35] flex items-center gap-1">
-                                <i class="fa-solid fa-circle-play text-[#3D0E35]"></i> <span data-es="Reproducir directamente aquí ▶" data-en="Play directly here ▶" data-nl="Speel hier af ▶">Reproducir directamente aquí ▶</span>
-                            </button>
-                        </div>
-                    </div>
-                </div>
-
-
             </div>
 
-            <!-- CANAL APLICA BIEN EN LA PÁGINA PRINCIPAL -->
-            <div class="pt-1 pb-4 md:pt-2 md:pb-5 px-4 max-w-7xl mx-auto space-y-3">
-                <div class="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 border-b border-[#D6248A]/15 pb-2">
-                    <div>
-                        <span class="inline-flex items-center gap-2 bg-[#D6248A]/10 text-[#3D0E35] font-black text-xs sm:text-sm px-4 py-1.5 rounded-2xl shadow-sm">
-                            <i class="fa-solid fa-seedling text-xs text-[#3D0E35]"></i>
-                            <span data-es="Aplica Bien - Vida en orden" data-en="Aplica Bien - Life in Order" data-nl="Aplica Bien - Leven op Orde">Aplica Bien - Vida en orden</span>
-                        </span>
-                    </div>
-                    <div class="flex items-center gap-3 w-full sm:w-auto justify-end">
-                        <a href="https://www.youtube.com/@AplicaBien?sub_confirmation=1" target="_blank" class="btn-gradient-cta hover:opacity-90 font-extrabold px-4 py-1.5 rounded-full text-xs shadow-sm transition flex items-center gap-1.5">
-                            <i class="fa-brands fa-youtube text-[#3D0E35]"></i> <span data-es="¡Suscribirme!" data-en="¡Subscribe!" data-nl="Abonneren!">¡Suscribirme!</span>
-                        </a>
-                        <button onclick="showSection('mentoring')" class="text-xs font-bold text-[#3D0E35] hover:text-[#D6248A] hover:underline flex items-center gap-1" data-es="Ver Mentorías →" data-en="Go to Mentoring →" data-nl="Naar Mentoring →">Ver Mentorías →</button>
-                    </div>
-                </div>
-
-                <!-- CARRUSEL SLIDER APLICA BIEN -->
-                <div id="inicio-aplicabien-carousel" class="flex flex-nowrap gap-5 overflow-x-auto scroll-smooth py-2 px-1 no-scrollbar">
-                    <!-- VIDEO REAL 1 -->
-                    <div class="bg-white rounded-2xl border border-[#E3D2EC] hover:border-[#D6248A] hover:-translate-y-1.5 shadow-lg transition-all duration-300 overflow-hidden shadow-sm hover:shadow-md transition group flex-shrink-0 w-[280px] sm:w-[330px] flex flex-col justify-between">
-                        <div>
-                            <div class="aspect-video w-full bg-[#E3D2EC]/30 relative overflow-hidden flex items-center justify-center cursor-pointer" onclick="playInlineVideo(this, 'C457N_66WJk')">
-                                <img src="https://img.youtube.com/vi/C457N_66WJk/hqdefault.jpg" alt="El RETO DE EVANGELIZAR correctamente| DEN HAGG | evangelismo 001" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
-                                <div class="absolute inset-0 bg-[#3D0E35]/35 flex items-center justify-center">
-                                    <div class="w-12 h-12 bg-white text-[#D6248A] rounded-full flex items-center justify-center text-lg shadow-xl group-hover:scale-110 transition">
-                                        <i class="fa-solid fa-play ml-0.5"></i>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="p-4">
-                                <h4 class="text-sm font-bold text-[#3D0E35] line-clamp-2">El RETO DE EVANGELIZAR correctamente| DEN HAGG | evangelismo 001</h4>
-                            </div>
+            <!-- CANAL APLICA BIEN DESTAQUED - CONTENEDOR GRANDE EXPANSIVO -->
+            <div class="py-4 px-2 sm:px-4 max-w-7xl mx-auto">
+                <div class="p-5 sm:p-7 md:p-8 rounded-3xl border-2 border-[#E3D2EC] shadow-xl bg-white/80 backdrop-blur-md space-y-6">
+                    <div class="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 border-b border-[#E3D2EC] pb-4">
+                        <div class="flex items-center gap-3">
+                            <span class="inline-flex items-center gap-2 bg-[#D6248A] text-white font-black text-xs sm:text-sm px-4 py-2 rounded-2xl shadow-md">
+                                <i class="fa-solid fa-seedling text-xs"></i>
+                                <span data-es="Aplica Bien" data-en="Aplica Bien" data-nl="Aplica Bien">Aplica Bien</span>
+                            </span>
+                            <h3 class="text-lg sm:text-xl font-serif font-black text-[#3D0E35]" data-es="Vida en Orden & Mentorías" data-en="Life in Order & Mentoring" data-nl="Leven op Orde & Mentoring">Vida en Orden & Mentorías</h3>
                         </div>
-                        <div class="px-4 pb-4">
-                            <button onclick="playInlineVideo(this.parentElement.parentElement.querySelector('.aspect-video'), 'C457N_66WJk')" class="text-xs font-bold text-[#3D0E35] hover:text-[#D6248A] flex items-center gap-1">
-                                <i class="fa-solid fa-circle-play text-[#3D0E35]"></i> <span data-es="Reproducir directamente aquí ▶" data-en="Play directly here ▶" data-nl="Speel hier af ▶">Reproducir directamente aquí ▶</span>
+                        <div class="flex items-center gap-3 w-full sm:w-auto justify-between sm:justify-end">
+                            <a href="https://www.youtube.com/@AplicaBien?sub_confirmation=1" target="_blank" class="bg-[#F38333] hover:bg-[#E07224] text-[#3D0E35] font-extrabold px-4 sm:px-5 py-2 rounded-full text-xs shadow-md transition flex items-center gap-1.5 border border-white/20">
+                                <i class="fa-brands fa-youtube text-xs"></i> <span data-es="¡Suscribirme!" data-en="¡Subscribe!" data-nl="Abonneer!">¡Suscribirme!</span>
+                            </a>
+                            <button onclick="showSection('mentoring')" class="bg-[#3D0E35] hover:bg-[#2A0825] text-white font-extrabold px-4 sm:px-5 py-2 rounded-full text-xs transition shadow-md flex items-center gap-1.5">
+                                <span data-es="Ver Mentorías" data-en="Go to Mentoring" data-nl="Naar Mentoring">Ver Mentorías</span>
+                                <i class="fa-solid fa-arrow-right text-xs"></i>
                             </button>
                         </div>
                     </div>
 
-                    <!-- VIDEO REAL 2 -->
-                    <div class="bg-white rounded-2xl border border-[#E3D2EC] hover:border-[#D6248A] hover:-translate-y-1.5 shadow-lg transition-all duration-300 overflow-hidden shadow-sm hover:shadow-md transition group flex-shrink-0 w-[280px] sm:w-[330px] flex flex-col justify-between">
-                        <div>
-                            <div class="aspect-video w-full bg-[#E3D2EC]/30 relative overflow-hidden flex items-center justify-center cursor-pointer" onclick="playInlineVideo(this, '_ubLq0uU4VE')">
-                                <img src="https://img.youtube.com/vi/_ubLq0uU4VE/hqdefault.jpg" alt="Aplica Estos 3 Pasos y tus Hábitos Cambiarán" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
-                                <div class="absolute inset-0 bg-[#3D0E35]/35 flex items-center justify-center">
-                                    <div class="w-12 h-12 bg-white text-[#D6248A] rounded-full flex items-center justify-center text-lg shadow-xl group-hover:scale-110 transition">
-                                        <i class="fa-solid fa-play ml-0.5"></i>
+                    <!-- GRID RESPONSIVO COMPLETO -->
+                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                        <!-- VIDEO 1 -->
+                        <div class="bg-white rounded-2xl border border-[#E3D2EC] overflow-hidden shadow-md hover:shadow-xl transition group flex flex-col justify-between">
+                            <div>
+                                <div class="aspect-video w-full bg-[#E3D2EC]/30 relative overflow-hidden flex items-center justify-center cursor-pointer" onclick="playInlineVideo(this, 'C457N_66WJk')">
+                                    <img src="https://img.youtube.com/vi/C457N_66WJk/hqdefault.jpg" alt="El RETO DE EVANGELIZAR correctamente" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                                    <div class="absolute inset-0 bg-[#3D0E35]/35 flex items-center justify-center">
+                                        <div class="w-12 h-12 bg-white text-[#D6248A] rounded-full flex items-center justify-center text-lg shadow-xl group-hover:scale-110 transition">
+                                            <i class="fa-solid fa-play ml-0.5"></i>
+                                        </div>
                                     </div>
                                 </div>
+                                <div class="p-4">
+                                    <h4 class="text-sm font-bold text-[#3D0E35] line-clamp-2">El RETO DE EVANGELIZAR correctamente | DEN HAAG | evangelismo 001</h4>
+                                </div>
                             </div>
-                            <div class="p-4">
-                                <h4 class="text-sm font-bold text-[#3D0E35] line-clamp-2">Aplica Estos 3 Pasos y tus Hábitos Cambiarán | Reflexión 001</h4>
+                            <div class="px-4 pb-4">
+                                <button onclick="playInlineVideo(this.parentElement.parentElement.querySelector('.aspect-video'), 'C457N_66WJk')" class="text-xs font-bold text-[#3D0E35] hover:text-[#D6248A] flex items-center gap-1">
+                                    <i class="fa-solid fa-circle-play text-[#3D0E35]"></i> <span data-es="Reproducir directamente aquí ▶" data-en="Play directly here ▶" data-nl="Speel hier af ▶">Reproducir directamente aquí ▶</span>
+                                </button>
                             </div>
                         </div>
-                        <div class="px-4 pb-4">
-                            <button onclick="playInlineVideo(this.parentElement.parentElement.querySelector('.aspect-video'), '_ubLq0uU4VE')" class="text-xs font-bold text-[#3D0E35] hover:text-[#D6248A] flex items-center gap-1">
-                                <i class="fa-solid fa-circle-play text-[#3D0E35]"></i> <span data-es="Reproducir directamente aquí ▶" data-en="Play directly here ▶" data-nl="Speel hier af ▶">Reproducir directamente aquí ▶</span>
-                            </button>
+
+                        <!-- VIDEO 2 -->
+                        <div class="bg-white rounded-2xl border border-[#E3D2EC] overflow-hidden shadow-md hover:shadow-xl transition group flex flex-col justify-between">
+                            <div>
+                                <div class="aspect-video w-full bg-[#E3D2EC]/30 relative overflow-hidden flex items-center justify-center cursor-pointer" onclick="playInlineVideo(this, '_ubLq0uU4VE')">
+                                    <img src="https://img.youtube.com/vi/_ubLq0uU4VE/hqdefault.jpg" alt="Aplica Estos 3 Pasos y tus Hábitos Cambiarán" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                                    <div class="absolute inset-0 bg-[#3D0E35]/35 flex items-center justify-center">
+                                        <div class="w-12 h-12 bg-white text-[#D6248A] rounded-full flex items-center justify-center text-lg shadow-xl group-hover:scale-110 transition">
+                                            <i class="fa-solid fa-play ml-0.5"></i>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="p-4">
+                                    <h4 class="text-sm font-bold text-[#3D0E35] line-clamp-2">No Te Rindas Solo Cambia Esto | 3 Pasos para tus Hábitos</h4>
+                                </div>
+                            </div>
+                            <div class="px-4 pb-4">
+                                <button onclick="playInlineVideo(this.parentElement.parentElement.querySelector('.aspect-video'), '_ubLq0uU4VE')" class="text-xs font-bold text-[#3D0E35] hover:text-[#D6248A] flex items-center gap-1">
+                                    <i class="fa-solid fa-circle-play text-[#3D0E35]"></i> <span data-es="Reproducir directamente aquí ▶" data-en="Play directly here ▶" data-nl="Speel hier af ▶">Reproducir directamente aquí ▶</span>
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- VIDEO 3 -->
+                        <div class="bg-white rounded-2xl border border-[#E3D2EC] overflow-hidden shadow-md hover:shadow-xl transition group flex flex-col justify-between">
+                            <div>
+                                <div class="aspect-video w-full bg-[#E3D2EC]/30 relative overflow-hidden flex items-center justify-center cursor-pointer" onclick="playInlineVideo(this, 'C457N_66WJk')">
+                                    <img src="https://img.youtube.com/vi/C457N_66WJk/hqdefault.jpg" alt="Identidad y Propósito" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                                    <div class="absolute inset-0 bg-[#3D0E35]/35 flex items-center justify-center">
+                                        <div class="w-12 h-12 bg-white text-[#D6248A] rounded-full flex items-center justify-center text-lg shadow-xl group-hover:scale-110 transition">
+                                            <i class="fa-solid fa-play ml-0.5"></i>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="p-4">
+                                    <h4 class="text-sm font-bold text-[#3D0E35] line-clamp-2">Identidad y Propósito: Por qué necesitas a Dios para avanzar</h4>
+                                </div>
+                            </div>
+                            <div class="px-4 pb-4">
+                                <button onclick="playInlineVideo(this.parentElement.parentElement.querySelector('.aspect-video'), 'C457N_66WJk')" class="text-xs font-bold text-[#3D0E35] hover:text-[#D6248A] flex items-center gap-1">
+                                    <i class="fa-solid fa-circle-play text-[#3D0E35]"></i> <span data-es="Reproducir directamente aquí ▶" data-en="Play directly here ▶" data-nl="Speel hier af ▶">Reproducir directamente aquí ▶</span>
+                                </button>
+                            </div>
                         </div>
                     </div>
-
                 </div>
             </div>
 
