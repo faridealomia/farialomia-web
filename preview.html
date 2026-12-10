@@ -442,7 +442,7 @@
                             La alabanza nos lleva a rendirnos a Dios y a entregarle cada etapa de nuestra vida. Así como Israel se regocijaba en las buenas, la verdadera prueba llega cuando nada parece acompañar el canto; por eso Pablo y Silas nos enseñaron que incluso en la cárcel se debe adorar.
                         </p>
                         <div class="pt-2 flex flex-wrap items-center justify-start gap-3">
-                            <a href="https://www.youtube.com/@farialomia?sub_confirmation=1" target="_blank" class="inline-flex bg-white hover:bg-[#D6248A] text-[#3D0E35] hover:text-white font-extrabold px-5 py-2.5 rounded-full text-xs transition items-center gap-2 shadow-sm border border-[#E3D2EC]">
+                            <a href="https://www.youtube.com/@farialomia" target="_blank" class="inline-flex bg-white hover:bg-[#D6248A] text-[#3D0E35] hover:text-white font-extrabold px-5 py-2.5 rounded-full text-xs transition items-center gap-2 shadow-sm border border-[#E3D2EC]">
                                 <i class="fa-brands fa-youtube text-sm text-[#D6248A]"></i> <span data-es="¡Suscríbete en YouTube!" data-en="¡Subscribe on YouTube!" data-nl="Abonneer op YouTube!">¡Suscríbete en YouTube!</span>
                             </a>
                             <button onclick="showSection('musica')" class="inline-flex bg-[#3D0E35] hover:bg-[#D6248A] text-white font-extrabold px-5 py-2.5 rounded-full text-xs transition items-center gap-2 shadow-sm">
@@ -696,7 +696,7 @@
                             Gestiona tus hábitos, tu tiempo, tus finanzas y tus emprendimientos.
                         </p>
                         <div class="flex flex-wrap items-center justify-start gap-3 pt-1">
-                            <a href="https://www.youtube.com/@AplicaBien?sub_confirmation=1" target="_blank" class="inline-flex bg-white hover:bg-[#F38333] text-[#3D0E35] hover:text-[#3D0E35] font-extrabold px-5 py-2.5 rounded-full text-xs transition items-center gap-2 shadow-md">
+                            <a href="https://www.youtube.com/@AplicaBien" target="_blank" class="inline-flex bg-white hover:bg-[#F38333] text-[#3D0E35] hover:text-[#3D0E35] font-extrabold px-5 py-2.5 rounded-full text-xs transition items-center gap-2 shadow-md">
                                 <i class="fa-brands fa-youtube text-sm text-[#D6248A]"></i> <span>Canal @AplicaBien</span>
                             </a>
                             <button onclick="showSection('mentoring')" class="inline-flex bg-[#F38333] hover:bg-[#E07224] text-[#3D0E35] font-extrabold px-5 py-2.5 rounded-full text-xs transition items-center gap-2 shadow-md">
@@ -1112,7 +1112,7 @@
                     </div>
 
                     <div class="flex items-center gap-2 flex-wrap">
-                        <a href="https://www.youtube.com/@farialomia?sub_confirmation=1" target="_blank" class="bg-[#D6248A]/10 hover:bg-[#E3D2EC] text-[#3D0E35] font-extrabold px-4 py-2 rounded-full text-xs transition flex items-center gap-1.5">
+                        <a href="https://www.youtube.com/@farialomia" target="_blank" class="bg-[#D6248A]/10 hover:bg-[#E3D2EC] text-[#3D0E35] font-extrabold px-4 py-2 rounded-full text-xs transition flex items-center gap-1.5">
                             <i class="fa-brands fa-youtube text-[#D6248A]"></i> <span data-es="¡Suscríbete!" data-en="¡Subscribe!" data-nl="Abonneer!">¡Suscríbete!</span>
                         </a>
                         <a href="https://www.youtube.com/@farialomia" target="_blank" class="bg-[#D6248A] hover:bg-[#E3D2EC] text-white hover:text-[#3D0E35] font-extrabold px-4 py-2 rounded-full text-xs transition flex items-center gap-1.5">
@@ -2655,7 +2655,8 @@
         // REPRODUCTOR DE VIDEO EN VIVO
         function playInlineVideo(container, videoId) {
             if (!container) return;
-            container.innerHTML = `<iframe class="w-full h-full rounded-2xl shadow-lg" src="https://www.youtube.com/embed/${videoId}?autoplay=1&rel=0&enablejsapi=1" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>`;
+            const origin = encodeURIComponent(window.location.origin || '');
+            container.innerHTML = `<iframe class="w-full h-full rounded-2xl shadow-lg" src="https://www.youtube-nocookie.com/embed/${videoId}?autoplay=1&rel=0&enablejsapi=1&origin=${origin}" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>`;
         }
 
         function escapeHtml(str) {
@@ -2701,13 +2702,18 @@
                         </div>
                     </div>
                 </div>
-                <div class="px-0.5">
-                    <h4 class="text-xs sm:text-sm font-black uppercase tracking-tight text-[#3D0E35] line-clamp-1 group-hover:text-[#D6248A] transition-colors">
-                        ${escapeHtml(title)}
-                    </h4>
-                    <p class="text-[10px] sm:text-xs font-bold uppercase tracking-wider text-[#3D0E35]/60">
-                        Reproducir directamente aquí ▶
-                    </p>
+                <div class="px-0.5 flex items-center justify-between gap-1">
+                    <div class="min-w-0 flex-1">
+                        <h4 class="text-xs sm:text-sm font-black uppercase tracking-tight text-[#3D0E35] line-clamp-1 group-hover:text-[#D6248A] transition-colors">
+                            ${escapeHtml(title)}
+                        </h4>
+                        <p class="text-[10px] sm:text-xs font-bold uppercase tracking-wider text-[#3D0E35]/60">
+                            REPRODUCIR ▶
+                        </p>
+                    </div>
+                    <a href="https://www.youtube.com/watch?v=${videoId}" target="_blank" onclick="event.stopPropagation();" class="shrink-0 text-[10px] font-bold text-[#D6248A] hover:underline flex items-center gap-1 bg-[#D6248A]/10 px-2 py-1 rounded-full" title="Ver en YouTube">
+                        <i class="fa-brands fa-youtube text-xs"></i> ↗
+                    </a>
                 </div>
             </div>
             `;
@@ -2824,13 +2830,18 @@
                     </div>
                 </div>
             </div>
-            <div class="px-0.5">
-                <h4 class="text-xs sm:text-sm font-black uppercase tracking-tight text-[#3D0E35] line-clamp-1 group-hover:text-[#D6248A] transition-colors">
-                    ${escapeHtml(decodedTitle)}
-                </h4>
-                <p class="text-[10px] sm:text-xs font-bold uppercase tracking-wider text-[#3D0E35]/60">
-                    SENCILLO • REPRODUCIR ▶
-                </p>
+            <div class="px-0.5 flex items-center justify-between gap-1">
+                <div class="min-w-0 flex-1">
+                    <h4 class="text-xs sm:text-sm font-black uppercase tracking-tight text-[#3D0E35] line-clamp-1 group-hover:text-[#D6248A] transition-colors">
+                        ${escapeHtml(decodedTitle)}
+                    </h4>
+                    <p class="text-[10px] sm:text-xs font-bold uppercase tracking-wider text-[#3D0E35]/60">
+                        SENCILLO • REPRODUCIR ▶
+                    </p>
+                </div>
+                <a href="https://www.youtube.com/watch?v=${videoId}" target="_blank" onclick="event.stopPropagation();" class="shrink-0 text-[10px] font-bold text-[#D6248A] hover:underline flex items-center gap-1 bg-[#D6248A]/10 px-2 py-1 rounded-full" title="Ver en YouTube">
+                    <i class="fa-brands fa-youtube text-xs"></i> ↗
+                </a>
             </div>
         </div>`;
             }).join('');
@@ -2848,13 +2859,18 @@
                     </div>
                 </div>
             </div>
-            <div class="px-0.5">
-                <h4 class="text-xs sm:text-sm font-black uppercase tracking-tight text-[#3D0E35] line-clamp-1 group-hover:text-[#D6248A] transition-colors">
-                    ${escapeHtml(decodedTitle)}
-                </h4>
-                <p class="text-[10px] sm:text-xs font-bold uppercase tracking-wider text-[#3D0E35]/60">
-                    SENCILLO • REPRODUCIR ▶
-                </p>
+            <div class="px-0.5 flex items-center justify-between gap-1">
+                <div class="min-w-0 flex-1">
+                    <h4 class="text-xs sm:text-sm font-black uppercase tracking-tight text-[#3D0E35] line-clamp-1 group-hover:text-[#D6248A] transition-colors">
+                        ${escapeHtml(decodedTitle)}
+                    </h4>
+                    <p class="text-[10px] sm:text-xs font-bold uppercase tracking-wider text-[#3D0E35]/60">
+                        SENCILLO • REPRODUCIR ▶
+                    </p>
+                </div>
+                <a href="https://www.youtube.com/watch?v=${videoId}" target="_blank" onclick="event.stopPropagation();" class="shrink-0 text-[10px] font-bold text-[#D6248A] hover:underline flex items-center gap-1 bg-[#D6248A]/10 px-2 py-1 rounded-full" title="Ver en YouTube">
+                    <i class="fa-brands fa-youtube text-xs"></i> ↗
+                </a>
             </div>
         </div>`;
             }).join('');
@@ -2865,32 +2881,43 @@
             if (c2 && gridCardsHTML) c2.innerHTML = gridCardsHTML;
         }
 
-        async function loadAplicaBienVideos(channelId) {
-            if (!channelId) return;
-            try {
-                const rssUrl = `https://www.youtube.com/feeds/videos.xml?channel_id=${channelId}`;
-                const apiUrl = `https://api.rss2json.com/v1/api.json?rss_url=${encodeURIComponent(rssUrl)}`;
-                const response = await fetch(apiUrl);
-                const data = await response.json();
-                
-                if (data.status === 'ok' && data.items && data.items.length > 0) {
-                    const normalVideos = data.items.filter(item => isNormalHorizontalVideo(item)).slice(0, 3);
-                    if (normalVideos.length > 0) {
-                        const cardsHTML = normalVideos.map(item => {
-                            const videoId = item.link.split('v=')[1]?.split('&')[0] || item.guid.split(':')[2];
-                            const decodedTitle = decodeHTMLEntities(item.title);
-                            return renderVideoCardHTML(videoId, decodedTitle, '', '', '#3D0E35');
-                        }).join('');
+        const CURATED_APLICA_BIEN_VIDEOS = [
+            { id: 'C457N_66WJk', title: 'Identidad y Propósito: Por qué necesitas a Dios para avanzar' },
+            { id: '_ubLq0uU4VE', title: 'No Te Rindas Solo Cambia Esto y Serás Bendecido' },
+            { id: 'C457N_66WJk', title: 'El RETO DE EVANGELIZAR correctamente | DEN HAAG | evangelismo 001' }
+        ];
 
-                        const c1 = document.getElementById('inicio-aplicabien-carousel');
-                        const c2 = document.getElementById('mentoring-ab-carousel');
-                        if (c1) c1.innerHTML = cardsHTML;
-                        if (c2) c2.innerHTML = cardsHTML;
+        async function loadAplicaBienVideos(channelId) {
+            let abVideos = [...CURATED_APLICA_BIEN_VIDEOS];
+            if (channelId) {
+                try {
+                    const rssUrl = `https://www.youtube.com/feeds/videos.xml?channel_id=${channelId}`;
+                    const apiUrl = `https://api.rss2json.com/v1/api.json?rss_url=${encodeURIComponent(rssUrl)}`;
+                    const response = await fetch(apiUrl);
+                    const data = await response.json();
+                    
+                    if (data.status === 'ok' && data.items && data.items.length > 0) {
+                        const normalVideos = data.items
+                            .filter(item => isNormalHorizontalVideo(item))
+                            .map(item => ({
+                                id: item.link.split('v=')[1]?.split('&')[0] || item.guid.split(':')[2],
+                                title: decodeHTMLEntities(item.title)
+                            }))
+                            .filter(v => v.id);
+                        if (normalVideos.length > 0) {
+                            abVideos = normalVideos.slice(0, 4);
+                        }
                     }
+                } catch (err) {
+                    console.log("Feed Aplica Bien:", err);
                 }
-            } catch (err) {
-                console.log("Feed Aplica Bien:", err);
             }
+
+            const cardsHTML = abVideos.map(item => renderVideoCardHTML(item.id, item.title, '', '', '#3D0E35')).join('');
+            const c1 = document.getElementById('inicio-aplicabien-carousel');
+            const c2 = document.getElementById('mentoring-ab-carousel');
+            if (c1 && cardsHTML) c1.innerHTML = cardsHTML;
+            if (c2 && cardsHTML) c2.innerHTML = cardsHTML;
         }
 
         function openPhotoModal(imgSrc, caption) {
