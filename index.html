@@ -451,7 +451,7 @@
             <!-- FRANJA DE AUTORIDAD LUMINOSA Y ELEGANTE (SIN FONDOS OSCUROS) -->
             
 
-            <!-- SECCIÓN MÚSICA DESTACADA - ESTILO GRID ÁLBUMES (2 COLS MÓVIL / 4 COLS DESKTOP) -->
+            <!-- SECCIÓN MÚSICA DESTACADA - DESLIZABLE HORIZONTAL -->
             <div class="py-4 px-2 sm:px-4 max-w-7xl mx-auto">
                 <div class="p-4 sm:p-7 md:p-8 rounded-3xl border-2 border-[#E3D2EC] shadow-xl bg-white/80 backdrop-blur-md space-y-5">
                     
@@ -475,12 +475,12 @@
                         </div>
                     </div>
 
-                    <!-- GRID RESPONSIVO: 2 COLUMNAS EN MÓVIL, 4 COLUMNAS EN COMPUTADOR -->
-                    <div class="grid grid-cols-2 sm:grid-cols-2 lg:grid-cols-4 gap-3.5 sm:gap-6">
+                    <!-- SLIDER HORIZONTAL DESLIZABLE -->
+                    <div class="flex overflow-x-auto gap-4 no-scrollbar pb-2 snap-x snap-mandatory scroll-smooth">
                         
                         <!-- CANCIÓN 1 -->
-                        <div class="group cursor-pointer flex flex-col space-y-2" onclick="playInlineVideo(this.querySelector('.aspect-video'), '4MRwwUbAGSU')">
-                            <div class="aspect-video w-full bg-[#3D0E35]/10 rounded-2xl sm:rounded-3xl overflow-hidden relative shadow-md group-hover:shadow-xl transition-all duration-300 border border-[#E3D2EC]">
+                        <div class="flex-shrink-0 w-[260px] sm:w-[300px] snap-start group cursor-pointer flex flex-col space-y-2" onclick="playInlineVideo(this.querySelector('.aspect-video'), '4MRwwUbAGSU')">
+                            <div class="aspect-video w-full bg-[#3D0E35]/10 rounded-2xl overflow-hidden relative shadow-md group-hover:shadow-xl transition-all duration-300 border border-[#E3D2EC]">
                                 <img src="https://img.youtube.com/vi/4MRwwUbAGSU/hqdefault.jpg" alt="TAN TRISTE Y TAN LEJOS" class="w-full h-full object-cover scale-[1.35] group-hover:scale-[1.42] transition duration-500">
                                 <div class="absolute inset-0 bg-[#3D0E35]/25 group-hover:bg-[#3D0E35]/40 transition flex items-center justify-center">
                                     <div class="w-10 h-10 sm:w-12 sm:h-12 bg-white/95 group-hover:bg-white text-[#D6248A] rounded-full flex items-center justify-center shadow-xl group-hover:scale-110 transition">
@@ -502,8 +502,8 @@
                         </div>
 
                         <!-- CANCIÓN 2 -->
-                        <div class="group cursor-pointer flex flex-col space-y-2" onclick="playInlineVideo(this.querySelector('.aspect-video'), 'ARbhi5qttgY')">
-                            <div class="aspect-video w-full bg-[#3D0E35]/10 rounded-2xl sm:rounded-3xl overflow-hidden relative shadow-md group-hover:shadow-xl transition-all duration-300 border border-[#E3D2EC]">
+                        <div class="flex-shrink-0 w-[260px] sm:w-[300px] snap-start group cursor-pointer flex flex-col space-y-2" onclick="playInlineVideo(this.querySelector('.aspect-video'), 'ARbhi5qttgY')">
+                            <div class="aspect-video w-full bg-[#3D0E35]/10 rounded-2xl overflow-hidden relative shadow-md group-hover:shadow-xl transition-all duration-300 border border-[#E3D2EC]">
                                 <img src="https://img.youtube.com/vi/ARbhi5qttgY/hqdefault.jpg" alt="¿QUÉ SERÍA DE MÍ?" class="w-full h-full object-cover scale-[1.35] group-hover:scale-[1.42] transition duration-500">
                                 <div class="absolute inset-0 bg-[#3D0E35]/25 group-hover:bg-[#3D0E35]/40 transition flex items-center justify-center">
                                     <div class="w-10 h-10 sm:w-12 sm:h-12 bg-white/95 group-hover:bg-white text-[#D6248A] rounded-full flex items-center justify-center shadow-xl group-hover:scale-110 transition">
@@ -525,8 +525,8 @@
                         </div>
 
                         <!-- CANCIÓN 3 -->
-                        <div class="group cursor-pointer flex flex-col space-y-2" onclick="playInlineVideo(this.querySelector('.aspect-video'), 'STs7UQf0NL8')">
-                            <div class="aspect-video w-full bg-[#3D0E35]/10 rounded-2xl sm:rounded-3xl overflow-hidden relative shadow-md group-hover:shadow-xl transition-all duration-300 border border-[#E3D2EC]">
+                        <div class="flex-shrink-0 w-[260px] sm:w-[300px] snap-start group cursor-pointer flex flex-col space-y-2" onclick="playInlineVideo(this.querySelector('.aspect-video'), 'STs7UQf0NL8')">
+                            <div class="aspect-video w-full bg-[#3D0E35]/10 rounded-2xl overflow-hidden relative shadow-md group-hover:shadow-xl transition-all duration-300 border border-[#E3D2EC]">
                                 <img src="https://img.youtube.com/vi/STs7UQf0NL8/hqdefault.jpg" alt="TE CLAMÉ" class="w-full h-full object-cover scale-[1.35] group-hover:scale-[1.42] transition duration-500">
                                 <div class="absolute inset-0 bg-[#3D0E35]/25 group-hover:bg-[#3D0E35]/40 transition flex items-center justify-center">
                                     <div class="w-10 h-10 sm:w-12 sm:h-12 bg-white/95 group-hover:bg-white text-[#D6248A] rounded-full flex items-center justify-center shadow-xl group-hover:scale-110 transition">
@@ -548,8 +548,8 @@
                         </div>
 
                         <!-- CANCIÓN 4 -->
-                        <div class="group cursor-pointer flex flex-col space-y-2" onclick="playInlineVideo(this.querySelector('.aspect-video'), '_ubLq0uU4VE')">
-                            <div class="aspect-video w-full bg-[#3D0E35]/10 rounded-2xl sm:rounded-3xl overflow-hidden relative shadow-md group-hover:shadow-xl transition-all duration-300 border border-[#E3D2EC]">
+                        <div class="flex-shrink-0 w-[260px] sm:w-[300px] snap-start group cursor-pointer flex flex-col space-y-2" onclick="playInlineVideo(this.querySelector('.aspect-video'), '_ubLq0uU4VE')">
+                            <div class="aspect-video w-full bg-[#3D0E35]/10 rounded-2xl overflow-hidden relative shadow-md group-hover:shadow-xl transition-all duration-300 border border-[#E3D2EC]">
                                 <img src="https://img.youtube.com/vi/_ubLq0uU4VE/hqdefault.jpg" alt="ALABARÉ A MI SEÑOR" class="w-full h-full object-cover scale-[1.35] group-hover:scale-[1.42] transition duration-500">
                                 <div class="absolute inset-0 bg-[#3D0E35]/25 group-hover:bg-[#3D0E35]/40 transition flex items-center justify-center">
                                     <div class="w-10 h-10 sm:w-12 sm:h-12 bg-white/95 group-hover:bg-white text-[#D6248A] rounded-full flex items-center justify-center shadow-xl group-hover:scale-110 transition">
@@ -574,11 +574,11 @@
                 </div>
             </div>
 
-            <!-- CANAL APLICA BIEN DESTACADO - ESTILO GRID ÁLBUMES (2 COLS MÓVIL / 4 COLS DESKTOP) -->
+            <!-- CANAL APLICA BIEN DESTACADO - DESLIZABLE HORIZONTAL -->
             <div class="py-4 px-2 sm:px-4 max-w-7xl mx-auto">
                 <div class="p-4 sm:p-7 md:p-8 rounded-3xl border-2 border-[#E3D2EC] shadow-xl bg-white/80 backdrop-blur-md space-y-5">
                     
-                    <!-- ENCABEZADO ESTILO EVAN CRAFT -->
+                    <!-- ENCABEZADO APLICA BIEN -->
                     <div class="flex items-center justify-between border-b border-[#E3D2EC] pb-3">
                         <div class="flex items-center gap-2.5">
                             <span class="inline-flex items-center gap-1.5 bg-[#D6248A] text-white font-black text-xs sm:text-sm px-3.5 py-1.5 rounded-2xl shadow-sm">
@@ -588,22 +588,22 @@
                             <h3 class="text-xl sm:text-2xl font-black uppercase tracking-tight text-[#3D0E35]" data-es="APLICA BIEN" data-en="APLICA BIEN" data-nl="APLICA BIEN">APLICA BIEN</h3>
                         </div>
                         <div class="flex items-center gap-2">
-                            <a href="https://www.youtube.com/@AplicaBien?sub_confirmation=1" target="_blank" class="hidden sm:inline-flex bg-[#F38333] hover:bg-[#E07224] text-[#3D0E35] font-extrabold px-4 py-1.5 rounded-full text-xs shadow-sm transition items-center gap-1">
-                                <i class="fa-brands fa-youtube text-xs"></i> <span data-es="¡Suscríbete!" data-en="¡Subscribe!" data-nl="Abonneer!">¡Suscríbete!</span>
+                            <a href="https://www.youtube.com/@AplicaBien" target="_blank" class="hidden sm:inline-flex bg-[#F38333] hover:bg-[#E07224] text-[#3D0E35] font-extrabold px-3.5 py-1.5 rounded-full text-xs shadow-sm transition items-center gap-1.5">
+                                <i class="fa-brands fa-youtube text-xs"></i> <span data-es="Ver Canal" data-en="View Channel" data-nl="Bekijk Kanaal">Ver Canal</span>
                             </a>
                             <button onclick="showSection('mentoring')" class="text-xs sm:text-sm font-extrabold uppercase tracking-wider text-[#3D0E35] hover:text-[#D6248A] transition flex items-center gap-1">
-                                <span data-es="VER CANAL" data-en="VIEW CHANNEL" data-nl="BEKIJK KANAAL">VER CANAL</span>
+                                <span data-es="ASESORÍAS" data-en="MENTORING" data-nl="MENTORING">ASESORÍAS</span>
                                 <i class="fa-solid fa-chevron-right text-xs"></i>
                             </button>
                         </div>
                     </div>
 
-                    <!-- GRID RESPONSIVO: 2 COLUMNAS EN MÓVIL, 4 COLUMNAS EN COMPUTADOR -->
-                    <div class="grid grid-cols-2 sm:grid-cols-2 lg:grid-cols-4 gap-3.5 sm:gap-6">
+                    <!-- SLIDER HORIZONTAL DESLIZABLE -->
+                    <div class="flex overflow-x-auto gap-4 no-scrollbar pb-2 snap-x snap-mandatory scroll-smooth">
                         
                         <!-- VIDEO 1 -->
-                        <div class="group cursor-pointer flex flex-col space-y-2" onclick="playInlineVideo(this.querySelector('.aspect-video'), 'C457N_66WJk')">
-                            <div class="aspect-video w-full bg-[#3D0E35]/10 rounded-2xl sm:rounded-3xl overflow-hidden relative shadow-md group-hover:shadow-xl transition-all duration-300 border border-[#E3D2EC]">
+                        <div class="flex-shrink-0 w-[260px] sm:w-[300px] snap-start group cursor-pointer flex flex-col space-y-2" onclick="playInlineVideo(this.querySelector('.aspect-video'), 'C457N_66WJk')">
+                            <div class="aspect-video w-full bg-[#3D0E35]/10 rounded-2xl overflow-hidden relative shadow-md group-hover:shadow-xl transition-all duration-300 border border-[#E3D2EC]">
                                 <img src="https://img.youtube.com/vi/C457N_66WJk/hqdefault.jpg" alt="EL RETO DE EVANGELIZAR" class="w-full h-full object-cover scale-[1.35] group-hover:scale-[1.42] transition duration-500">
                                 <div class="absolute inset-0 bg-[#3D0E35]/25 group-hover:bg-[#3D0E35]/40 transition flex items-center justify-center">
                                     <div class="w-10 h-10 sm:w-12 sm:h-12 bg-white/95 group-hover:bg-white text-[#D6248A] rounded-full flex items-center justify-center shadow-xl group-hover:scale-110 transition">
@@ -625,8 +625,8 @@
                         </div>
 
                         <!-- VIDEO 2 -->
-                        <div class="group cursor-pointer flex flex-col space-y-2" onclick="playInlineVideo(this.querySelector('.aspect-video'), '_ubLq0uU4VE')">
-                            <div class="aspect-video w-full bg-[#3D0E35]/10 rounded-2xl sm:rounded-3xl overflow-hidden relative shadow-md group-hover:shadow-xl transition-all duration-300 border border-[#E3D2EC]">
+                        <div class="flex-shrink-0 w-[260px] sm:w-[300px] snap-start group cursor-pointer flex flex-col space-y-2" onclick="playInlineVideo(this.querySelector('.aspect-video'), '_ubLq0uU4VE')">
+                            <div class="aspect-video w-full bg-[#3D0E35]/10 rounded-2xl overflow-hidden relative shadow-md group-hover:shadow-xl transition-all duration-300 border border-[#E3D2EC]">
                                 <img src="https://img.youtube.com/vi/_ubLq0uU4VE/hqdefault.jpg" alt="NO TE RINDAS: 3 PASOS" class="w-full h-full object-cover scale-[1.35] group-hover:scale-[1.42] transition duration-500">
                                 <div class="absolute inset-0 bg-[#3D0E35]/25 group-hover:bg-[#3D0E35]/40 transition flex items-center justify-center">
                                     <div class="w-10 h-10 sm:w-12 sm:h-12 bg-white/95 group-hover:bg-white text-[#D6248A] rounded-full flex items-center justify-center shadow-xl group-hover:scale-110 transition">
@@ -648,8 +648,8 @@
                         </div>
 
                         <!-- VIDEO 3 -->
-                        <div class="group cursor-pointer flex flex-col space-y-2" onclick="playInlineVideo(this.querySelector('.aspect-video'), 'C457N_66WJk')">
-                            <div class="aspect-video w-full bg-[#3D0E35]/10 rounded-2xl sm:rounded-3xl overflow-hidden relative shadow-md group-hover:shadow-xl transition-all duration-300 border border-[#E3D2EC]">
+                        <div class="flex-shrink-0 w-[260px] sm:w-[300px] snap-start group cursor-pointer flex flex-col space-y-2" onclick="playInlineVideo(this.querySelector('.aspect-video'), 'C457N_66WJk')">
+                            <div class="aspect-video w-full bg-[#3D0E35]/10 rounded-2xl overflow-hidden relative shadow-md group-hover:shadow-xl transition-all duration-300 border border-[#E3D2EC]">
                                 <img src="https://img.youtube.com/vi/C457N_66WJk/hqdefault.jpg" alt="IDENTIDAD Y PROPÓSITO" class="w-full h-full object-cover scale-[1.35] group-hover:scale-[1.42] transition duration-500">
                                 <div class="absolute inset-0 bg-[#3D0E35]/25 group-hover:bg-[#3D0E35]/40 transition flex items-center justify-center">
                                     <div class="w-10 h-10 sm:w-12 sm:h-12 bg-white/95 group-hover:bg-white text-[#D6248A] rounded-full flex items-center justify-center shadow-xl group-hover:scale-110 transition">
@@ -671,8 +671,8 @@
                         </div>
 
                         <!-- VIDEO 4 -->
-                        <div class="group cursor-pointer flex flex-col space-y-2" onclick="playInlineVideo(this.querySelector('.aspect-video'), '_ubLq0uU4VE')">
-                            <div class="aspect-video w-full bg-[#3D0E35]/10 rounded-2xl sm:rounded-3xl overflow-hidden relative shadow-md group-hover:shadow-xl transition-all duration-300 border border-[#E3D2EC]">
+                        <div class="flex-shrink-0 w-[260px] sm:w-[300px] snap-start group cursor-pointer flex flex-col space-y-2" onclick="playInlineVideo(this.querySelector('.aspect-video'), '_ubLq0uU4VE')">
+                            <div class="aspect-video w-full bg-[#3D0E35]/10 rounded-2xl overflow-hidden relative shadow-md group-hover:shadow-xl transition-all duration-300 border border-[#E3D2EC]">
                                 <img src="https://img.youtube.com/vi/_ubLq0uU4VE/hqdefault.jpg" alt="SABIDURÍA PARA AVANZAR" class="w-full h-full object-cover scale-[1.35] group-hover:scale-[1.42] transition duration-500">
                                 <div class="absolute inset-0 bg-[#3D0E35]/25 group-hover:bg-[#3D0E35]/40 transition flex items-center justify-center">
                                     <div class="w-10 h-10 sm:w-12 sm:h-12 bg-white/95 group-hover:bg-white text-[#D6248A] rounded-full flex items-center justify-center shadow-xl group-hover:scale-110 transition">
@@ -694,6 +694,18 @@
                         </div>
 
                     </div>
+
+                    <!-- LINK SUTIL A LA COMUNIDAD DE WHATSAPP -->
+                    <div class="pt-3 border-t border-[#E3D2EC]/80 flex flex-col sm:flex-row items-center justify-between gap-2.5 text-xs">
+                        <div class="flex items-center gap-2 text-[#3D0E35]/80 font-semibold text-center sm:text-left">
+                            <i class="fa-brands fa-whatsapp text-[#25D366] text-base shrink-0"></i>
+                            <span data-es="¿Quieres reflexiones y novedades exclusivas de Aplica Bien?" data-en="Want exclusive reflections and updates from Aplica Bien?" data-nl="Wilt u exclusieve overdenkingen en updates van Aplica Bien?">¿Quieres reflexiones y novedades exclusivas de Aplica Bien?</span>
+                        </div>
+                        <a href="https://chat.whatsapp.com/D4bowLZaroVEwFvg049ZGv" target="_blank" class="inline-flex items-center gap-1.5 px-4 py-1.5 bg-[#25D366]/15 hover:bg-[#25D366] text-[#128C7E] hover:text-white font-extrabold rounded-full transition shadow-sm shrink-0">
+                            <span data-es="Comunidad WhatsApp →" data-en="WhatsApp Community →" data-nl="WhatsApp Community →">Comunidad WhatsApp →</span>
+                        </a>
+                    </div>
+
                 </div>
             </div>
 
