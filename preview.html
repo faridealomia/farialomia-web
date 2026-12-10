@@ -1610,64 +1610,103 @@
                 </div>
 
                 <!-- VISTA MAIN: BODA, FAMILIA, EVENTOS -->
-                <div id="subsec-portfolio-main" class="portfolio-subview space-y-6">
-                    <p class="text-xs sm:text-sm text-[#3D0E35] font-medium" data-es="Selecciona una sesión para explorar las galerías de fotos:" data-en="Select a session to explore photo galleries:" data-nl="Kies een sessie om de fotogalerijen te bekijken:">Selecciona una sesión para explorar las galerías de fotos:</p>
+                <div id="subsec-portfolio-main" class="portfolio-subview space-y-8">
+                    <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-[#E3D2EC] pb-4">
+                        <div>
+                            <span class="inline-block px-3 py-1 bg-[#F38333] text-[#3D0E35] font-extrabold text-xs uppercase tracking-wider rounded-full mb-1">CATEGORÍAS DE FOTOGRAFÍA</span>
+                            <h3 class="text-2xl sm:text-3xl font-serif font-black text-[#3D0E35]" data-es="Explora las Galerías por Sesión" data-en="Explore Galleries by Session" data-nl="Bekijk Galerijen per Sessie">Explora las Galerías por Sesión</h3>
+                        </div>
+                        <p class="text-xs sm:text-sm text-[#3D0E35]/80 font-medium" data-es="Selecciona una categoría para ver el trabajo completo:" data-en="Select a category to view full work:" data-nl="Kies een categorie om het werk te bekijken:">Selecciona una categoría para ver el trabajo completo:</p>
+                    </div>
                     
-                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                    <!-- GRID DE TARJETAS GRANDES Y CINEMÁTICAS (2x2 MOSTRANDO IMÁGENES AMPLIAS Y DESTACADAS) -->
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-8 sm:gap-10">
                         
                         <!-- TARJETA 1: BODAS -->
-                        <div onclick="showPortfolioSubView('bodas')" class="bg-white rounded-3xl overflow-hidden border-2 border-[#E3D2EC] hover:border-[#0F172A] cursor-pointer transition transform hover:-translate-y-1 group shadow-sm hover:shadow-xl">
-                            <div class="aspect-[4/3] bg-[#E3D2EC]/30 overflow-hidden relative">
-                                <img src="assets/portfolio/bodas/pareja1/pareja1_01.jpg" alt="Bodas" class="w-full h-auto object-cover rounded-2xl group-hover:scale-105 transition duration-500 block">
-                                <div class="absolute inset-0 bg-gradient-to-t from-[#3D0E35]/80 via-transparent to-transparent flex items-end p-5">
-                                    <h3 class="text-xl font-serif font-bold text-white" data-es="Bodas" data-en="Weddings" data-nl="Bruiloften">Bodas</h3>
+                        <div onclick="showPortfolioSubView('bodas')" class="bg-white rounded-[32px] overflow-hidden border-2 border-[#E3D2EC] hover:border-[#D6248A] cursor-pointer transition-all duration-500 transform hover:-translate-y-1.5 group shadow-md hover:shadow-2xl relative">
+                            <div class="w-full h-[360px] sm:h-[420px] overflow-hidden relative bg-[#3D0E35]">
+                                <img src="assets/portfolio/bodas/pareja1/pareja1_01.jpg" alt="Bodas" class="w-full h-full object-cover group-hover:scale-105 transition duration-700 block">
+                                <div class="absolute inset-0 bg-gradient-to-t from-[#3D0E35] via-[#3D0E35]/40 to-transparent flex flex-col justify-between p-6 sm:p-8">
+                                    <span class="self-start bg-[#F38333] text-[#3D0E35] font-black text-xs px-4 py-2 rounded-full shadow-lg border border-white/40 uppercase tracking-wider" data-es="💍 BODAS &amp; PAREJAS" data-en="💍 WEDDINGS &amp; COUPLES" data-nl="💍 BRUILOFTEN &amp; KOPPELS">💍 BODAS &amp; PAREJAS</span>
+                                    
+                                    <div class="space-y-3">
+                                        <h3 class="text-2xl sm:text-4xl font-serif font-black text-white tracking-tight leading-tight" data-es="Bodas &amp; Celebraciones Reales" data-en="Weddings &amp; Real Celebrations" data-nl="Bruiloften &amp; Echte Feesten">Bodas &amp; Celebraciones Reales</h3>
+                                        <p class="text-xs sm:text-sm text-white/80 font-medium leading-relaxed line-clamp-2" data-es="Capturando la emoción, el amor y cada detalle inolvidable de tu día especial." data-en="Capturing emotion, love, and every unforgettable detail of your special day." data-nl="De emotie, liefde en elk onvergetelijk detail van je speciale dag vastleggen.">Capturando la emoción, el amor y cada detalle inolvidable de tu día especial.</p>
+                                        
+                                        <div class="pt-2">
+                                            <div class="bg-white/20 backdrop-blur-md group-hover:bg-[#F38333] text-white group-hover:text-[#3D0E35] font-extrabold px-5 py-3 rounded-2xl flex items-center justify-between transition-all duration-300 border border-white/30 shadow-md">
+                                                <span class="text-xs sm:text-sm" data-es="Explorar Sesiones de Boda →" data-en="Explore Wedding Sessions →" data-nl="Ontdek Bruiloft Sessies →">Explorar Sesiones de Boda →</span>
+                                                <i class="fa-solid fa-arrow-right text-sm"></i>
+                                            </div>
+                                        </div>
+                                    </div>
                                 </div>
-                            </div>
-                            <div class="p-5 flex items-center justify-between">
-                                <span class="text-xs font-bold text-[#3D0E35] group-hover:translate-x-1 transition" data-es="Explorar Sesiones de Boda →" data-en="Explore Wedding Sessions →" data-nl="Ontdek Bruiloft Sessies →">Explorar Sesiones de Boda →</span>
-                                <i class="fa-solid fa-arrow-right text-[#3D0E35]"></i>
                             </div>
                         </div>
 
                         <!-- TARJETA 2: FAMILIA -->
-                        <div onclick="showPortfolioSubView('familia')" class="bg-white rounded-3xl overflow-hidden border-2 border-[#E3D2EC] hover:border-[#0F172A] cursor-pointer transition transform hover:-translate-y-1 group shadow-sm hover:shadow-xl">
-                            <div class="aspect-[4/3] bg-[#E3D2EC]/30 overflow-hidden relative">
-                                <img src="assets/portfolio/familia/exterior/familia_01.jpg" alt="Familia" class="w-full h-auto object-cover rounded-2xl group-hover:scale-105 transition duration-500 block">
-                                <div class="absolute inset-0 bg-gradient-to-t from-[#3D0E35]/80 via-transparent to-transparent flex items-end p-5">
-                                    <h3 class="text-xl font-serif font-bold text-white" data-es="Familia" data-en="Family" data-nl="Familie">Familia</h3>
+                        <div onclick="showPortfolioSubView('familia')" class="bg-white rounded-[32px] overflow-hidden border-2 border-[#E3D2EC] hover:border-[#D6248A] cursor-pointer transition-all duration-500 transform hover:-translate-y-1.5 group shadow-md hover:shadow-2xl relative">
+                            <div class="w-full h-[360px] sm:h-[420px] overflow-hidden relative bg-[#3D0E35]">
+                                <img src="assets/portfolio/familia/exterior/familia_01.jpg" alt="Familia" class="w-full h-full object-cover group-hover:scale-105 transition duration-700 block">
+                                <div class="absolute inset-0 bg-gradient-to-t from-[#3D0E35] via-[#3D0E35]/40 to-transparent flex flex-col justify-between p-6 sm:p-8">
+                                    <span class="self-start bg-[#F38333] text-[#3D0E35] font-black text-xs px-4 py-2 rounded-full shadow-lg border border-white/40 uppercase tracking-wider" data-es="👨‍👩‍👧‍👦 FAMILIA &amp; MATERNIDAD" data-en="👨‍👩‍👧‍👦 FAMILY &amp; MATERNITY" data-nl="👨‍👩‍👧‍👦 FAMILIE &amp; ZWANGERSCHAP">👨‍👩‍👧‍👦 FAMILIA &amp; MATERNIDAD</span>
+                                    
+                                    <div class="space-y-3">
+                                        <h3 class="text-2xl sm:text-4xl font-serif font-black text-white tracking-tight leading-tight" data-es="Familia, Revelación &amp; Propuestas" data-en="Family, Gender Reveal &amp; Proposals" data-nl="Familie, Onthulling &amp; Aanzoeken">Familia, Revelación &amp; Propuestas</h3>
+                                        <p class="text-xs sm:text-sm text-white/80 font-medium leading-relaxed line-clamp-2" data-es="Momentos cercanos y verdaderos en exterior, estudio y sesiones familiares especiales." data-en="Warm, real moments outdoors, in-studio, and special family sessions." data-nl="Warme, echte momenten buiten, in de studio en speciale familiesessies.">Momentos cercanos y verdaderos en exterior, estudio y sesiones familiares especiales.</p>
+                                        
+                                        <div class="pt-2">
+                                            <div class="bg-white/20 backdrop-blur-md group-hover:bg-[#F38333] text-white group-hover:text-[#3D0E35] font-extrabold px-5 py-3 rounded-2xl flex items-center justify-between transition-all duration-300 border border-white/30 shadow-md">
+                                                <span class="text-xs sm:text-sm" data-es="Explorar Sesiones de Familia →" data-en="Explore Family Sessions →" data-nl="Ontdek Familie Sessies →">Explorar Sesiones de Familia →</span>
+                                                <i class="fa-solid fa-arrow-right text-sm"></i>
+                                            </div>
+                                        </div>
+                                    </div>
                                 </div>
-                            </div>
-                            <div class="p-5 flex items-center justify-between">
-                                <span class="text-xs font-bold text-[#3D0E35] group-hover:translate-x-1 transition" data-es="Explorar Sesiones de Familia →" data-en="Explore Family Sessions →" data-nl="Ontdek Familie Sessies →">Explorar Sesiones de Familia →</span>
-                                <i class="fa-solid fa-arrow-right text-[#3D0E35]"></i>
                             </div>
                         </div>
 
                         <!-- TARJETA 3: EVENTOS -->
-                        <div onclick="showPortfolioSubView('eventos')" class="bg-white rounded-3xl overflow-hidden border-2 border-[#E3D2EC] hover:border-[#0F172A] cursor-pointer transition transform hover:-translate-y-1 group shadow-sm hover:shadow-xl">
-                            <div class="aspect-[4/3] bg-[#E3D2EC]/30 overflow-hidden relative">
-                                <img src="assets/portfolio/eventos/eventos_01.jpg" alt="Eventos" class="w-full h-auto object-cover rounded-2xl group-hover:scale-105 transition duration-500 block">
-                                <div class="absolute inset-0 bg-gradient-to-t from-[#3D0E35]/80 via-transparent to-transparent flex items-end p-5">
-                                    <h3 class="text-xl font-serif font-bold text-white" data-es="Eventos" data-en="Events" data-nl="Evenementen">Eventos</h3>
+                        <div onclick="showPortfolioSubView('eventos')" class="bg-white rounded-[32px] overflow-hidden border-2 border-[#E3D2EC] hover:border-[#D6248A] cursor-pointer transition-all duration-500 transform hover:-translate-y-1.5 group shadow-md hover:shadow-2xl relative">
+                            <div class="w-full h-[360px] sm:h-[420px] overflow-hidden relative bg-[#3D0E35]">
+                                <img src="assets/portfolio/eventos/eventos_01.jpg" onerror="this.onerror=null;this.src='assets/portfolio/eventos/gardening/gardening_01.jpg'" alt="Eventos" class="w-full h-full object-cover group-hover:scale-105 transition duration-700 block">
+                                <div class="absolute inset-0 bg-gradient-to-t from-[#3D0E35] via-[#3D0E35]/40 to-transparent flex flex-col justify-between p-6 sm:p-8">
+                                    <span class="self-start bg-[#F38333] text-[#3D0E35] font-black text-xs px-4 py-2 rounded-full shadow-lg border border-white/40 uppercase tracking-wider" data-es="🌿 EVENTOS &amp; GARDENING" data-en="🌿 EVENTS &amp; GARDENING" data-nl="🌿 EVENEMENTEN &amp; TUINIEREN">🌿 EVENTOS &amp; GARDENING</span>
+                                    
+                                    <div class="space-y-3">
+                                        <h3 class="text-2xl sm:text-4xl font-serif font-black text-white tracking-tight leading-tight" data-es="Eventos Especiales &amp; Encuentros" data-en="Special Events &amp; Gatherings" data-nl="Speciale Evenementen &amp; Bijeenkomsten">Eventos Especiales &amp; Encuentros</h3>
+                                        <p class="text-xs sm:text-sm text-white/80 font-medium leading-relaxed line-clamp-2" data-es="Registrando conferencias, eventos al aire libre y encuentros comunitarios con alma." data-en="Capturing conferences, outdoor events, and community gatherings with soul." data-nl="Conferenties, buitenevenementen en gemeenschapsbijeenkomsten met ziel vastleggen.">Registrando conferencias, eventos al aire libre y encuentros comunitarios con alma.</p>
+                                        
+                                        <div class="pt-2">
+                                            <div class="bg-white/20 backdrop-blur-md group-hover:bg-[#F38333] text-white group-hover:text-[#3D0E35] font-extrabold px-5 py-3 rounded-2xl flex items-center justify-between transition-all duration-300 border border-white/30 shadow-md">
+                                                <span class="text-xs sm:text-sm" data-es="Explorar Eventos →" data-en="Explore Events →" data-nl="Ontdek Evenementen →">Explorar Eventos →</span>
+                                                <i class="fa-solid fa-arrow-right text-sm"></i>
+                                            </div>
+                                        </div>
+                                    </div>
                                 </div>
-                            </div>
-                            <div class="p-5 flex items-center justify-between">
-                                <span class="text-xs font-bold text-[#3D0E35] group-hover:translate-x-1 transition" data-es="Explorar Eventos →" data-en="Explore Events →" data-nl="Ontdek Evenementen →">Explorar Eventos →</span>
-                                <i class="fa-solid fa-arrow-right text-[#3D0E35]"></i>
                             </div>
                         </div>
 
                         <!-- TARJETA 4: PRODUCCIÓN AUDIOVISUAL & MARCAS -->
-                        <div onclick="selectPhotoService('Producción Audiovisual & Marcas')" class="bg-white rounded-3xl overflow-hidden border-2 border-[#E3D2EC] hover:border-[#0F172A] cursor-pointer transition transform hover:-translate-y-1 group shadow-sm hover:shadow-xl">
-                            <div class="aspect-[4/3] bg-[#E3D2EC]/30 overflow-hidden relative">
-                                <img src="assets/portfolio/retratos/retratos_01.jpg" alt="Producción Audiovisual & Marcas" class="w-full h-auto object-cover rounded-2xl group-hover:scale-105 transition duration-500 block">
-                                <div class="absolute inset-0 bg-gradient-to-t from-[#3D0E35]/80 via-transparent to-transparent flex items-end p-5">
-                                    <h3 class="text-xl font-serif font-bold text-white" data-es="Producción Audiovisual & Marcas" data-en="Audiovisual Production & Brands" data-nl="Audiovisuele Productie & Merken">Producción Audiovisual & Marcas</h3>
+                        <div onclick="selectPhotoService('Producción Audiovisual & Marcas')" class="bg-white rounded-[32px] overflow-hidden border-2 border-[#E3D2EC] hover:border-[#D6248A] cursor-pointer transition-all duration-500 transform hover:-translate-y-1.5 group shadow-md hover:shadow-2xl relative">
+                            <div class="w-full h-[360px] sm:h-[420px] overflow-hidden relative bg-[#3D0E35]">
+                                <img src="assets/portfolio/retratos/retratos_01.jpg" onerror="this.onerror=null;this.src='assets/portfolio/eventos/prooffuture/prooffuture_01.jpg'" alt="Producción Audiovisual &amp; Marcas" class="w-full h-full object-cover group-hover:scale-105 transition duration-700 block">
+                                <div class="absolute inset-0 bg-gradient-to-t from-[#3D0E35] via-[#3D0E35]/40 to-transparent flex flex-col justify-between p-6 sm:p-8">
+                                    <span class="self-start bg-[#F38333] text-[#3D0E35] font-black text-xs px-4 py-2 rounded-full shadow-lg border border-white/40 uppercase tracking-wider" data-es="🎥 PRODUCCIÓN &amp; MARCAS" data-en="🎥 PRODUCTION &amp; BRANDS" data-nl="🎥 PRODUCTIE &amp; MERKEN">🎥 PRODUCCIÓN &amp; MARCAS</span>
+                                    
+                                    <div class="space-y-3">
+                                        <h3 class="text-2xl sm:text-4xl font-serif font-black text-white tracking-tight leading-tight" data-es="Producción Audiovisual &amp; Marcas" data-en="Audiovisual Production &amp; Brands" data-nl="Audiovisuele Productie &amp; Merken">Producción Audiovisual &amp; Marcas</h3>
+                                        <p class="text-xs sm:text-sm text-white/80 font-medium leading-relaxed line-clamp-2" data-es="Fotografía comercial, contenido visual de marca y proyectos audiovisuales con propósito." data-en="Commercial photography, brand visual content, and purposeful media projects." data-nl="Commerciële fotografie, merkvisuele inhoud en doelgerichte mediaprojecten.">Fotografía comercial, contenido visual de marca y proyectos audiovisuales con propósito.</p>
+                                        
+                                        <div class="pt-2">
+                                            <div class="bg-white/20 backdrop-blur-md group-hover:bg-[#F38333] text-white group-hover:text-[#3D0E35] font-extrabold px-5 py-3 rounded-2xl flex items-center justify-between transition-all duration-300 border border-white/30 shadow-md">
+                                                <span class="text-xs sm:text-sm" data-es="Cotizar Producción de Marca →" data-en="Inquire About Production →" data-nl="Offerte Aanvragen →">Cotizar Producción de Marca →</span>
+                                                <i class="fa-solid fa-arrow-right text-sm"></i>
+                                            </div>
+                                        </div>
+                                    </div>
                                 </div>
-                            </div>
-                            <div class="p-5 flex items-center justify-between">
-                                <span class="text-xs font-bold text-[#3D0E35] group-hover:translate-x-1 transition" data-es="Cotizar Producción →" data-en="Inquire About Production →" data-nl="Offerte Aanvragen →">Cotizar Producción →</span>
-                                <i class="fa-solid fa-arrow-right text-[#3D0E35]"></i>
                             </div>
                         </div>
 
