@@ -880,97 +880,64 @@
                 </div>
             </div>
 
-<!-- EXPLORA LAS SECCIONES CON DEGRADADO -->
-            <div class="py-10 px-4 max-w-7xl mx-auto my-6 rounded-3xl border border-[#E3D2EC]/80 shadow-sm" style="background-image: radial-gradient(circle at 50% 50%, #E3D2EC 0%, #F6F2F9 75%);">
+<!-- EXPLORA LAS SECCIONES CON DEGRADADO SUTIL -->
+            <div class="py-6 px-4 max-w-7xl mx-auto my-4 rounded-2xl border border-[#E3D2EC]/80 bg-white/60 shadow-sm" style="background-image: radial-gradient(circle at 50% 50%, #E3D2EC 0%, #F6F2F9 85%);">
                 <div class="max-w-7xl mx-auto">
-                    <div class="text-center max-w-2xl mx-auto mb-6 space-y-1">
-                        <span class="px-3.5 py-1 rounded-full bg-[#F38333] text-[#3D0E35] text-[10px] font-black uppercase tracking-wider inline-block shadow-sm" data-es="Navegación Rápida" data-en="Quick Navigation" data-nl="Snelle Navigatie">Navegación Rápida</span>
-                        <h2 class="text-2xl sm:text-3xl font-serif font-black text-[#3D0E35]" data-es="Explora las Secciones" data-en="Explore Sections" data-nl="Ontdek de Secties">Explora las Secciones</h2>
-                        <p class="text-xs sm:text-sm text-[#3D0E35] font-medium" data-es="Haz clic en cualquiera de estas tarjetas para acceder directamente a su contenido:" data-en="Click any card below to navigate directly to its content:" data-nl="Klik op een van de kaarten om direct naar de inhoud te navigeren:">Haz clic en cualquiera de estas tarjetas para acceder directamente a su contenido:</p>
+                    <div class="flex flex-col sm:flex-row items-center justify-between mb-4 gap-1 text-center sm:text-left">
+                        <div>
+                            <h2 class="text-lg sm:text-xl font-serif font-black text-[#3D0E35]" data-es="Explora las Secciones" data-en="Explore Sections" data-nl="Ontdek de Secties">Explora las Secciones</h2>
+                            <p class="text-[11px] sm:text-xs text-[#3D0E35]/70 font-medium" data-es="Acceso directo a cada espacio de contenido" data-en="Direct access to every content space" data-nl="Directe toegang tot elke inhoudsruimte">Acceso directo a cada espacio de contenido</p>
+                        </div>
                     </div>
 
-                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
-                        <!-- TARJETA MÚSICA -->
-                        <div onclick="showSection('musica')" class="bg-white border border-[#E3D2EC] shadow-sm p-6 rounded-2xl border-white/10 shadow-lg hover:border-[#D6248A] cursor-pointer transition-all duration-300 transform hover:-translate-y-1.5 group hover:shadow-2xl flex flex-col justify-between relative overflow-hidden">
-                            <div class="absolute top-0 left-0 right-0 h-1.5 bg-[#F1F5F9]"></div>
-                            <div>
-                                <div class="flex items-center justify-between mb-3 pt-1">
-                                    <div class="w-11 h-11 bg-[#D6248A]/10 text-[#3D0E35] rounded-xl flex items-center justify-center text-xl group-hover:bg-[#D6248A] group-hover:text-[#3D0E35] transition-colors shadow-md">
-                                        <i class="fa-solid fa-music"></i>
-                                    </div>
-                                    <span class="text-[10px] font-black uppercase tracking-wider px-2.5 py-1 rounded-md bg-[#D6248A]/15 text-[#D6248A]" data-es="Música" data-en="Music" data-nl="Muziek">Música</span>
-                                </div>
-                                <h3 class="text-base font-bold text-[#3D0E35] font-extrabold mb-1.5 group-hover:text-[#3D0E35] transition-colors" data-es="Canal de Música (@farialomia)" data-en="Music Channel (@farialomia)" data-nl="Muziekkanaal (@farialomia)">Canal de Música (@farialomia)</h3>
-                                <p class="text-[11px] sm:text-xs text-[#3D0E35]/80 font-medium leading-snug" data-es="Canciones de fe y esperanza." data-en="Songs of faith and hope." data-nl="Liedjes van geloof en hoop.">Canciones de fe y esperanza.</p>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3">
+                        <!-- MÚSICA -->
+                        <div onclick="showSection('musica')" class="group flex items-center gap-3 p-2.5 sm:p-3 bg-white hover:bg-[#F6F2F9] border border-[#E3D2EC] hover:border-[#D6248A] rounded-xl shadow-sm hover:shadow-md cursor-pointer transition-all duration-300">
+                            <img src="https://img.youtube.com/vi/4MRwwUbAGSU/mqdefault.jpg" alt="Música" class="w-11 h-11 sm:w-12 sm:h-12 rounded-lg object-cover shrink-0 border border-[#E3D2EC]">
+                            <div class="flex-1 min-w-0">
+                                <span class="block text-[9px] font-black uppercase text-[#D6248A] tracking-wider" data-es="Música" data-en="Music" data-nl="Muziek">Música</span>
+                                <span class="block text-xs sm:text-sm font-black text-[#3D0E35] truncate group-hover:text-[#D6248A] transition-colors" data-es="Explorar Canciones" data-en="Explore Songs" data-nl="Ontdek Liedjes">Explorar Canciones</span>
                             </div>
-                            <div class="mt-4 pt-3 border-t border-[#3D0E35] flex items-center justify-between text-xs font-extrabold text-[#3D0E35]">
-                                <span data-es="Explorar Canciones" data-en="Explore Songs" data-nl="Ontdek Liedjes">Explorar Canciones</span>
-                                <div class="w-7 h-7 rounded-full bg-[#F1F5F9] group-hover:bg-[#D6248A] group-hover:text-[#3D0E35] flex items-center justify-center transition-all group-hover:translate-x-1">
-                                    <i class="fa-solid fa-arrow-right text-xs"></i>
-                                </div>
+                            <div class="w-7 h-7 rounded-full bg-[#F6F2F9] text-[#3D0E35] flex items-center justify-center text-xs group-hover:bg-[#D6248A] group-hover:text-white transition-all shrink-0">
+                                <i class="fa-solid fa-arrow-right text-[10px]"></i>
                             </div>
                         </div>
 
-                        <!-- TARJETA MENTORING -->
-                        <div onclick="showSection('mentoring')" class="bg-white border border-[#E3D2EC] shadow-sm p-6 rounded-2xl border-white/10 shadow-lg hover:border-[#D6248A] cursor-pointer transition-all duration-300 transform hover:-translate-y-1.5 group hover:shadow-2xl flex flex-col justify-between relative overflow-hidden">
-                            <div class="absolute top-0 left-0 right-0 h-1.5 bg-[#D6248A]/10"></div>
-                            <div>
-                                <div class="flex items-center justify-between mb-3 pt-1">
-                                    <div class="w-11 h-11 bg-[#D6248A]/10 text-[#3D0E35] rounded-xl flex items-center justify-center text-xl group-hover:bg-[#D6248A] group-hover:text-[#3D0E35] transition-colors shadow-md">
-                                        <i class="fa-solid fa-compass"></i>
-                                    </div>
-                                    <span class="text-[10px] font-black uppercase tracking-wider px-2.5 py-1 rounded-md bg-[#D6248A]/15 text-[#D6248A]" data-es="Mentoría" data-en="Mentoring" data-nl="Mentoring">Mentoría</span>
-                                </div>
-                                <h3 class="text-base font-bold text-[#3D0E35] font-extrabold mb-1.5 group-hover:text-[#3D0E35] transition-colors" data-es="Mentoring Aplica Bien" data-en="Aplica Bien Mentoring" data-nl="Aplica Bien Mentoring">Mentoring Aplica Bien</h3>
-                                <p class="text-[11px] sm:text-xs text-[#3D0E35]/80 font-medium leading-snug" data-es="De la intención a la acción." data-en="From intention to action." data-nl="Van intentie naar actie.">De la intención a la acción.</p>
+                        <!-- MENTORÍA -->
+                        <div onclick="showSection('mentoring')" class="group flex items-center gap-3 p-2.5 sm:p-3 bg-white hover:bg-[#F6F2F9] border border-[#E3D2EC] hover:border-[#D6248A] rounded-xl shadow-sm hover:shadow-md cursor-pointer transition-all duration-300">
+                            <img src="https://img.youtube.com/vi/3m7aBv62O2Q/mqdefault.jpg" alt="Mentoría" class="w-11 h-11 sm:w-12 sm:h-12 rounded-lg object-cover shrink-0 border border-[#E3D2EC]">
+                            <div class="flex-1 min-w-0">
+                                <span class="block text-[9px] font-black uppercase text-[#D6248A] tracking-wider" data-es="Mentoría" data-en="Mentoring" data-nl="Mentoring">Mentoría</span>
+                                <span class="block text-xs sm:text-sm font-black text-[#3D0E35] truncate group-hover:text-[#D6248A] transition-colors" data-es="Ver Mentorías" data-en="View Mentoring" data-nl="Bekijk Mentoring">Ver Mentorías</span>
                             </div>
-                            <div class="mt-4 pt-3 border-t border-[#3D0E35] flex items-center justify-between text-xs font-extrabold text-[#3D0E35]">
-                                <span data-es="Ver Mentorías" data-en="View Mentoring" data-nl="Bekijk Mentoring">Ver Mentorías</span>
-                                <div class="w-7 h-7 rounded-full bg-[#D6248A]/10 group-hover:bg-[#D6248A] group-hover:text-[#3D0E35] flex items-center justify-center transition-all group-hover:translate-x-1">
-                                    <i class="fa-solid fa-arrow-right text-xs"></i>
-                                </div>
+                            <div class="w-7 h-7 rounded-full bg-[#F6F2F9] text-[#3D0E35] flex items-center justify-center text-xs group-hover:bg-[#D6248A] group-hover:text-white transition-all shrink-0">
+                                <i class="fa-solid fa-arrow-right text-[10px]"></i>
                             </div>
                         </div>
 
-                        <!-- TARJETA PORTAFOLIO -->
-                        <div onclick="showSection('portafolio')" class="bg-white border border-[#E3D2EC] shadow-sm p-6 rounded-2xl border-white/10 shadow-lg hover:border-[#D6248A] cursor-pointer transition-all duration-300 transform hover:-translate-y-1.5 group hover:shadow-2xl flex flex-col justify-between relative overflow-hidden">
-                            <div class="absolute top-0 left-0 right-0 h-1.5 bg-[#F1F5F9]"></div>
-                            <div>
-                                <div class="flex items-center justify-between mb-3 pt-1">
-                                    <div class="w-11 h-11 bg-[#F1F5F9] rounded-xl flex items-center justify-center text-xl group-hover:bg-[#D6248A] group-hover:text-[#3D0E35] transition-colors shadow-md">
-                                        <i class="fa-solid fa-camera"></i>
-                                    </div>
-                                    <span class="text-[10px] font-black uppercase tracking-wider px-2.5 py-1 rounded-md bg-[#D6248A]/15 text-[#D6248A]" data-es="Foto, Video & Marcas" data-en="Photo, Video & Brands" data-nl="Foto, Video & Merken">Foto, Video & Marcas</span>
-                                </div>
-                                <h3 class="text-base font-bold text-[#3D0E35] font-extrabold mb-1.5 group-hover:text-[#3D0E35] transition-colors" data-es="Fotografía, Video & Contenido" data-en="Photography, Video & Content" data-nl="Fotografie, Video & Content">Fotografía, Video & Contenido</h3>
-                                <p class="text-[11px] sm:text-xs text-[#3D0E35]/80 font-medium leading-snug" data-es="Fotografía y video profesional." data-en="Professional photo and video." data-nl="Professionele fotografie en video.">Fotografía y video profesional.</p>
+                        <!-- FOTOGRAFÍA & VIDEO -->
+                        <div onclick="showSection('portafolio')" class="group flex items-center gap-3 p-2.5 sm:p-3 bg-white hover:bg-[#F6F2F9] border border-[#E3D2EC] hover:border-[#D6248A] rounded-xl shadow-sm hover:shadow-md cursor-pointer transition-all duration-300">
+                            <img src="assets/portfolio/bodas/bodas_01.jpg" alt="Fotografía" class="w-11 h-11 sm:w-12 sm:h-12 rounded-lg object-cover shrink-0 border border-[#E3D2EC]">
+                            <div class="flex-1 min-w-0">
+                                <span class="block text-[9px] font-black uppercase text-[#D6248A] tracking-wider" data-es="Fotografía" data-en="Photography" data-nl="Fotografie">Fotografía</span>
+                                <span class="block text-xs sm:text-sm font-black text-[#3D0E35] truncate group-hover:text-[#D6248A] transition-colors" data-es="Ver Álbumes" data-en="View Albums" data-nl="Bekijk Albums">Ver Álbumes</span>
                             </div>
-                            <div class="mt-4 pt-3 border-t border-[#3D0E35] flex items-center justify-between text-xs font-extrabold text-[#3D0E35]">
-                                <span data-es="Ver Álbumes" data-en="View Albums" data-nl="Bekijk Albums">Ver Álbumes</span>
-                                <div class="w-7 h-7 rounded-full bg-[#F1F5F9] group-hover:bg-[#D6248A] group-hover:text-[#3D0E35] flex items-center justify-center transition-all group-hover:translate-x-1">
-                                    <i class="fa-solid fa-arrow-right text-xs"></i>
-                                </div>
+                            <div class="w-7 h-7 rounded-full bg-[#F6F2F9] text-[#3D0E35] flex items-center justify-center text-xs group-hover:bg-[#D6248A] group-hover:text-white transition-all shrink-0">
+                                <i class="fa-solid fa-arrow-right text-[10px]"></i>
                             </div>
                         </div>
 
-                        <!-- TARJETA RECURSOS -->
-                        <div onclick="showSection('recursos')" class="bg-white border border-[#E3D2EC] shadow-sm p-6 rounded-2xl border-white/10 shadow-lg hover:border-[#D6248A] cursor-pointer transition-all duration-300 transform hover:-translate-y-1.5 group hover:shadow-2xl flex flex-col justify-between relative overflow-hidden">
-                            <div class="absolute top-0 left-0 right-0 h-1.5 bg-[#D6248A]"></div>
-                            <div>
-                                <div class="flex items-center justify-between mb-3 pt-1">
-                                    <div class="w-11 h-11 bg-[#D6248A]/10 text-[#3D0E35] rounded-xl flex items-center justify-center text-xl group-hover:bg-[#D6248A] group-hover:text-[#3D0E35] transition-colors shadow-md">
-                                        <i class="fa-solid fa-file-pdf"></i>
-                                    </div>
-                                    <span class="text-[10px] font-black uppercase tracking-wider px-2.5 py-1 rounded-md bg-[#D6248A]/15 text-[#D6248A]" data-es="Recursos" data-en="Resources" data-nl="Bronnen">Recursos</span>
-                                </div>
-                                <h3 class="text-base font-bold text-[#3D0E35] font-extrabold mb-1.5 group-hover:text-[#3D0E35] transition-colors" data-es="Recursos Gratis (PDF)" data-en="Free Resources (PDF)" data-nl="Gratis Bronnen (PDF)">Recursos Gratis (PDF)</h3>
-                                <p class="text-[11px] sm:text-xs text-[#3D0E35]/80 font-medium leading-snug" data-es="Guías, planificadores y recursos gratis." data-en="Free guides, planners and resources." data-nl="Gratis gidsen, planners en bronnen.">Guías, planificadores y recursos gratis.</p>
+                        <!-- RECURSOS -->
+                        <div onclick="showSection('recursos')" class="group flex items-center gap-3 p-2.5 sm:p-3 bg-white hover:bg-[#F6F2F9] border border-[#E3D2EC] hover:border-[#D6248A] rounded-xl shadow-sm hover:shadow-md cursor-pointer transition-all duration-300">
+                            <div class="w-11 h-11 sm:w-12 sm:h-12 rounded-lg bg-[#D6248A]/10 text-[#D6248A] flex items-center justify-center text-base shrink-0 border border-[#E3D2EC]">
+                                <i class="fa-solid fa-file-pdf"></i>
                             </div>
-                            <div class="mt-4 pt-3 border-t border-[#3D0E35] flex items-center justify-between text-xs font-extrabold text-[#3D0E35]">
-                                <span data-es="Descargar PDFs" data-en="Download PDFs" data-nl="Download PDF's">Descargar PDFs</span>
-                                <div class="w-7 h-7 rounded-full bg-[#F1F5F9] group-hover:bg-[#D6248A] group-hover:text-[#3D0E35] flex items-center justify-center transition-all group-hover:translate-x-1">
-                                    <i class="fa-solid fa-arrow-right text-xs"></i>
-                                </div>
+                            <div class="flex-1 min-w-0">
+                                <span class="block text-[9px] font-black uppercase text-[#D6248A] tracking-wider" data-es="Recursos" data-en="Resources" data-nl="Bronnen">Recursos</span>
+                                <span class="block text-xs sm:text-sm font-black text-[#3D0E35] truncate group-hover:text-[#D6248A] transition-colors" data-es="Descargar PDFs" data-en="Download PDFs" data-nl="Download PDF's">Descargar PDFs</span>
+                            </div>
+                            <div class="w-7 h-7 rounded-full bg-[#F6F2F9] text-[#3D0E35] flex items-center justify-center text-xs group-hover:bg-[#D6248A] group-hover:text-white transition-all shrink-0">
+                                <i class="fa-solid fa-arrow-right text-[10px]"></i>
                             </div>
                         </div>
                     </div>
