@@ -2413,17 +2413,89 @@
     </main>
 
     <!-- FOOTER -->
-    <footer class="bg-[#F6F2F9] border-t border-[#E3D2EC] py-8 px-4 text-center text-[#3D0E35] font-semibold text-sm mt-auto">
-        <div class="max-w-7xl mx-auto space-y-4">
-            <div class="flex items-center justify-center space-x-6 text-xl text-[#3D0E35]">
-                <a href="https://www.youtube.com/@farialomia" target="_blank" class="hover:text-[#3D0E35] transition" title="YouTube"><i class="fa-brands fa-youtube"></i></a>
-                <a href="https://www.instagram.com/farialomia/" target="_blank" class="hover:text-[#3D0E35] transition" title="Instagram"><i class="fa-brands fa-instagram"></i></a>
-                <a href="https://www.tiktok.com/@faridealomia" target="_blank" class="hover:text-[#3D0E35] transition" title="TikTok"><i class="fa-brands fa-tiktok"></i></a>
-                <a href="https://spotify.com" target="_blank" class="hover:text-[#3D0E35] transition" title="Spotify"><i class="fa-brands fa-spotify"></i></a>
-                <a href="https://www.paypal.biz/FarideAlomia" target="_blank" rel="noopener" class="hover:text-[#3D0E35] transition text-[#F38333]" title="Apóyame en PayPal"><i class="fa-brands fa-paypal"></i></a>
+        <footer class="bg-[#F6F2F9] border-t border-[#E3D2EC] py-12 px-6 text-[#3D0E35] font-sans mt-auto">
+        <div class="max-w-6xl mx-auto space-y-8">
+            
+            <!-- TOP 3-COLUMN GRID -->
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-8 md:gap-12 items-start">
+                
+                <!-- COLUMNA 1: MARCA, DESCRIPCIÓN Y REDES EN CÍRCULOS -->
+                <div class="md:col-span-5 space-y-4">
+                    <a href="#" onclick="showSection('inicio')" class="inline-flex items-center gap-2 text-xl font-serif font-black text-[#3D0E35]">
+                        <span class="text-xl text-[#D6248A]">✳</span>
+                        <span>Fari Alomia</span>
+                    </a>
+                    <p class="text-xs sm:text-sm text-[#3D0E35]/80 leading-relaxed max-w-sm" data-es="Fe, creatividad y propósito — uniendo la música, la fotografía, la administración y la vida espiritual para inspirar y transformar el día a día." data-en="Faith, creativity, and purpose — uniting music, photography, management, and spiritual life to inspire and transform daily life." data-nl="Geloof, creativiteit en doel — het samenbrengen van muziek, fotografie, beheer en spiritueel leven om het dagelijks leven te inspireren en te transformeren.">
+                        Fe, creatividad y propósito — uniendo la música, la fotografía, la administración y la vida espiritual para inspirar y transformar el día a día.
+                    </p>
+                    
+                    <!-- BOTONES CIRCULARES DE REDES SOCIALES -->
+                    <div class="flex items-center gap-2.5 pt-1">
+                        <a href="https://www.youtube.com/@farialomia" target="_blank" class="w-9 h-9 rounded-full border border-[#3D0E35]/30 hover:border-[#D6248A] hover:bg-[#D6248A] hover:text-white transition flex items-center justify-center text-sm shadow-sm" title="YouTube">
+                            <i class="fa-brands fa-youtube"></i>
+                        </a>
+                        <a href="https://www.instagram.com/farialomia/" target="_blank" class="w-9 h-9 rounded-full border border-[#3D0E35]/30 hover:border-[#D6248A] hover:bg-[#D6248A] hover:text-white transition flex items-center justify-center text-sm shadow-sm" title="Instagram">
+                            <i class="fa-brands fa-instagram"></i>
+                        </a>
+                        <a href="https://www.tiktok.com/@faridealomia" target="_blank" class="w-9 h-9 rounded-full border border-[#3D0E35]/30 hover:border-[#D6248A] hover:bg-[#D6248A] hover:text-white transition flex items-center justify-center text-sm shadow-sm" title="TikTok">
+                            <i class="fa-brands fa-tiktok"></i>
+                        </a>
+                        <a href="https://spotify.com" target="_blank" class="w-9 h-9 rounded-full border border-[#3D0E35]/30 hover:border-[#D6248A] hover:bg-[#D6248A] hover:text-white transition flex items-center justify-center text-sm shadow-sm" title="Spotify">
+                            <i class="fa-brands fa-spotify"></i>
+                        </a>
+                        <a href="https://chat.whatsapp.com/D4bowLZaroVEwFvg049ZGv" target="_blank" class="w-9 h-9 rounded-full border border-[#3D0E35]/30 hover:border-[#25D366] hover:bg-[#25D366] hover:text-white transition flex items-center justify-center text-sm shadow-sm" title="WhatsApp">
+                            <i class="fa-brands fa-whatsapp"></i>
+                        </a>
+                        <a href="https://www.paypal.biz/FarideAlomia" target="_blank" rel="noopener" class="w-9 h-9 rounded-full border border-[#F38333]/40 hover:bg-[#F38333] hover:text-white text-[#F38333] transition flex items-center justify-center text-sm shadow-sm" title="PayPal">
+                            <i class="fa-brands fa-paypal"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- COLUMNA 2: EXPLORA -->
+                <div class="md:col-span-3 space-y-3">
+                    <h4 class="text-xs font-extrabold uppercase tracking-wider text-[#3D0E35]/60" data-es="EXPLORA" data-en="EXPLORE" data-nl="ONTDEK">EXPLORA</h4>
+                    <ul class="space-y-2 text-xs sm:text-sm font-medium text-[#3D0E35]/90">
+                        <li><button onclick="showSection('inicio')" class="hover:text-[#F38333] transition" data-es="Inicio" data-en="Home" data-nl="Home">Inicio</button></li>
+                        <li><button onclick="showSection('acerca')" class="hover:text-[#F38333] transition" data-es="Acerca" data-en="About" data-nl="Over">Acerca</button></li>
+                        <li><button onclick="showSection('musica')" class="hover:text-[#F38333] transition" data-es="Música" data-en="Music" data-nl="Muziek">Música</button></li>
+                        <li><button onclick="showSection('mentoring')" class="hover:text-[#F38333] transition" data-es="Mentoría" data-en="Mentoring" data-nl="Mentoring">Mentoría</button></li>
+                        <li><button onclick="showSection('portafolio')" class="hover:text-[#F38333] transition" data-es="Fotografía" data-en="Photography" data-nl="Fotografie">Fotografía</button></li>
+                        <li><button onclick="showSection('recursos')" class="hover:text-[#F38333] transition" data-es="Recursos Gratis" data-en="Free Resources" data-nl="Gratis Bronnen">Recursos Gratis</button></li>
+                    </ul>
+                </div>
+
+                <!-- COLUMNA 3: CONTACTO -->
+                <div class="md:col-span-4 space-y-3">
+                    <h4 class="text-xs font-extrabold uppercase tracking-wider text-[#3D0E35]/60" data-es="CONTACTO &amp; COMUNIDAD" data-en="CONTACT &amp; COMMUNITY" data-nl="CONTACT &amp; COMMUNITY">CONTACTO &amp; COMUNIDAD</h4>
+                    <ul class="space-y-2.5 text-xs sm:text-sm text-[#3D0E35]/90 font-medium">
+                        <li class="flex items-center gap-2">
+                            <i class="fa-solid fa-envelope text-[#D6248A]"></i>
+                            <button onclick="showSection('contacto')" class="hover:text-[#F38333] transition">Agendar Consulta / Asesoría</button>
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <i class="fa-brands fa-instagram text-[#D6248A]"></i>
+                            <a href="https://www.instagram.com/farialomia/" target="_blank" class="hover:text-[#F38333] transition">@farialomia</a>
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <i class="fa-brands fa-youtube text-[#D6248A]"></i>
+                            <a href="https://www.youtube.com/@AplicaBien" target="_blank" class="hover:text-[#F38333] transition">Canal @AplicaBien</a>
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <i class="fa-brands fa-whatsapp text-[#25D366]"></i>
+                            <a href="https://chat.whatsapp.com/D4bowLZaroVEwFvg049ZGv" target="_blank" class="hover:text-[#F38333] transition">Comunidad WhatsApp Aplica Bien</a>
+                        </li>
+                    </ul>
+                </div>
+
             </div>
-            <p class="font-script text-xl text-[#3D0E35]">Crea • Inspira • Transforma <span class="text-[#3D0E35]">♡</span></p>
-            <p class="text-xs text-[#3D0E35]/80" data-es="© 2026 Fari Alomia | Cantautora, Administradora de Empresas, Fotógrafa, Mentora &amp; Creadora de Aplica Bien." data-en="© 2026 Fari Alomia | Singer-Songwriter, Business Administrator, Photographer, Mentor &amp; Creator of Aplica Bien." data-nl="© 2026 Fari Alomia | Singer-songwriter, Bedrijfskundige, Fotograaf, Mentor &amp; Oprichtster van Aplica Bien.">© 2026 Fari Alomia | Cantautora, Administradora de Empresas, Fotógrafa, Mentora & Creadora de Aplica Bien.</p>
+
+            <!-- DIVIDER & BOTTOM COPYRIGHT LINE -->
+            <div class="pt-6 border-t border-[#E3D2EC] flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-[#3D0E35]/70">
+                <p data-es="© 2026 Fari Alomia. Todos los derechos reservados." data-en="© 2026 Fari Alomia. All rights reserved." data-nl="© 2026 Fari Alomia. Alle rechten voorbehouden.">© 2026 Fari Alomia. Todos los derechos reservados.</p>
+                <p class="font-semibold text-[#3D0E35]" data-es="Fe, Creatividad y Propósito ♡" data-en="Faith, Creativity &amp; Purpose ♡" data-nl="Geloof, Creativiteit &amp; Doel ♡">Fe, Creatividad y Propósito ♡</p>
+            </div>
+
         </div>
     </footer>
 
