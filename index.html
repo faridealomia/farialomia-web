@@ -433,26 +433,33 @@
             <!-- FRANJA DE AUTORIDAD LUMINOSA Y ELEGANTE (SIN FONDOS OSCUROS) -->
             
 
-            <!-- SECCIÓN MÚSICA DESTACADA - DESLIZABLE HORIZONTAL (DISEÑO LIMPIO, ESPACIOSO Y UNBOXED) -->
-            <div class="py-8 sm:py-12 px-4 sm:px-6 max-w-7xl mx-auto space-y-6">
-                
-                <!-- ENCABEZADO ESTILO EVAN CRAFT: MÚSICA (IZQ) Y VER TODA LA MÚSICA (DER) -->
-                <div class="flex items-center justify-between border-b border-[#E3D2EC] pb-4 mb-2">
-                    <div class="flex items-center gap-3">
-                        <span class="inline-flex items-center gap-2 bg-[#E3D2EC] text-[#3D0E35] font-black text-xs sm:text-sm px-4 py-2 rounded-2xl">
-                            <i class="fa-solid fa-music text-xs"></i>
-                            <span data-es="Música" data-en="Music" data-nl="Muziek">Música</span>
-                        </span>
+            <!-- SECCIÓN MÚSICA DESTACADA - COMPONENTE COMPLETO A PANTALLA CON FONDOS DE LA MARCA (ESTILO REFERENCIA) -->
+            <div class="w-full my-10 px-2 sm:px-6">
+                <div class="max-w-7xl mx-auto py-12 sm:py-20 px-6 sm:px-12 rounded-3xl sm:rounded-[40px] border border-[#E3D2EC] shadow-sm flex flex-col justify-center space-y-8" style="background-image: linear-gradient(180deg, #F6F2F9 0%, #E3D2EC/30 50%, #F6F2F9 100%); background-color: #F6F2F9;">
+                    
+                    <!-- ENCABEZADO CENTRADO CON BADGE, TÍTULO Y DESCRIPCIÓN -->
+                    <div class="text-center max-w-3xl mx-auto space-y-3">
+                        <div class="flex items-center justify-center gap-2">
+                            <span class="px-4 py-1.5 rounded-full bg-[#E3D2EC] text-[#3D0E35] text-[11px] sm:text-xs font-black uppercase tracking-wider inline-flex items-center gap-2 shadow-sm border border-[#3D0E35]/10">
+                                <i class="fa-solid fa-music text-xs text-[#D6248A]"></i>
+                                <span data-es="Canal de Música" data-en="Music Channel" data-nl="Muziekkanaal">Canal de Música</span>
+                            </span>
+                        </div>
+                        <h2 class="text-3xl sm:text-5xl font-serif font-black text-[#3D0E35] tracking-tight" data-es="Música que Transmite Fe y Paz" data-en="Music that Conveys Faith & Peace" data-nl="Muziek die Geloof & Vrede Brengt">
+                            Música que Transmite Fe y Paz
+                        </h2>
+                        <p class="text-xs sm:text-base text-[#3D0E35]/80 font-medium leading-relaxed max-w-2xl mx-auto" data-es="Escucha los últimos sencillos, himnos y adoraciones originales de Fari Alomía. Disponibles para ti en cualquier momento." data-en="Listen to the latest singles, hymns, and worship songs by Fari Alomia. Available for you anytime." data-nl="Luister naar de nieuwste singles, hymnen en aanbiddingsliederen van Fari Alomia.">
+                            Escucha los últimos sencillos, himnos y adoraciones originales de Fari Alomía. Disponibles para ti en cualquier momento.
+                        </p>
+                        <div class="pt-2 flex flex-wrap items-center justify-center gap-3">
+                            <a href="https://www.youtube.com/@farialomia?sub_confirmation=1" target="_blank" class="inline-flex bg-white hover:bg-[#D6248A] text-[#3D0E35] hover:text-white font-extrabold px-5 py-2.5 rounded-full text-xs transition items-center gap-2 shadow-sm border border-[#E3D2EC]">
+                                <i class="fa-brands fa-youtube text-sm text-[#D6248A]"></i> <span data-es="¡Suscríbete en YouTube!" data-en="¡Subscribe on YouTube!" data-nl="Abonneer op YouTube!">¡Suscríbete en YouTube!</span>
+                            </a>
+                            <button onclick="showSection('musica')" class="inline-flex bg-[#3D0E35] hover:bg-[#D6248A] text-white font-extrabold px-5 py-2.5 rounded-full text-xs transition items-center gap-2 shadow-sm">
+                                <span data-es="Ver Toda la Música →" data-en="View All Music →" data-nl="Bekijk Alle Muziek →">Ver Toda la Música →</span>
+                            </button>
+                        </div>
                     </div>
-                    <div class="flex items-center gap-3">
-                        <a href="https://www.youtube.com/@farialomia?sub_confirmation=1" target="_blank" class="hidden sm:inline-flex bg-[#D6248A]/10 hover:bg-[#E3D2EC] text-[#3D0E35] font-extrabold px-4 py-2 rounded-full text-xs transition items-center gap-1.5">
-                            <i class="fa-brands fa-youtube text-xs text-[#D6248A]"></i> <span data-es="¡Suscríbete!" data-en="¡Subscribe!" data-nl="Abonneer!">¡Suscríbete!</span>
-                        </a>
-                        <button onclick="showSection('musica')" class="text-xs sm:text-sm font-extrabold uppercase tracking-wider text-[#3D0E35] hover:text-[#D6248A] transition flex items-center gap-1">
-                            <span data-es="TODA LA MÚSICA >" data-en="ALL MUSIC >" data-nl="ALLE MUZIEK >">TODA LA MÚSICA &gt;</span>
-                        </button>
-                    </div>
-                </div>
 
                 <!-- SLIDER HORIZONTAL DESLIZABLE DE MÚSICA (ESPACIOSO) -->
                 <div id="inicio-musica-carousel" class="flex overflow-x-auto gap-6 sm:gap-8 no-scrollbar pt-6 pb-6 snap-x snap-mandatory scroll-smooth items-center">
@@ -684,6 +691,8 @@
                         </div>
                     </div>
                 </div>
+            </div>
+            </div>
             <!-- CANAL APLICA BIEN DESTACADO - DESLIZABLE HORIZONTAL (DISEÑO LIMPIO, ESPACIOSO Y UNBOXED) -->
             <div class="py-8 sm:py-12 px-4 sm:px-6 max-w-7xl mx-auto space-y-6">
                 
