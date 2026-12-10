@@ -687,29 +687,32 @@
                 </div>
             </div>
             </div>
-            <!-- CANAL APLICA BIEN DESTACADO - DESLIZABLE HORIZONTAL (DISEÑO LIMPIO, ESPACIOSO Y UNBOXED) -->
-            <div class="py-8 sm:py-12 px-4 sm:px-6 max-w-7xl mx-auto space-y-6">
-                
-                <!-- ENCABEZADO APLICA BIEN -->
-                <div class="flex items-center justify-between border-b border-[#E3D2EC] pb-4 mb-2">
-                    <div class="flex items-center gap-3">
-                        <span class="inline-flex items-center gap-2 bg-[#E3D2EC] text-[#3D0E35] font-black text-xs sm:text-sm px-4 py-2 rounded-2xl">
-                            <i class="fa-solid fa-seedling text-xs"></i>
-                            <span data-es="Aplica Bien - Vida en orden" data-en="Aplica Bien - Life in Order" data-nl="Aplica Bien - Leven op Orde">Aplica Bien - Vida en orden</span>
-                        </span>
+            <!-- SECCIÓN APLICA BIEN / VIDA EN ORDEN - BANDA A PANTALLA COMPLETA CON BORDES HORIZONTALES -->
+            <div class="w-full my-12 py-12 sm:py-16 border-y border-[#E3D2EC] shadow-sm" style="background: linear-gradient(135deg, rgba(214, 36, 138, 0.03) 0%, rgba(61, 14, 53, 0.04) 50%, rgba(243, 131, 51, 0.04) 100%);">
+                <div class="max-w-7xl mx-auto px-4 sm:px-8 space-y-6">
+                    
+                    <!-- ENCABEZADO ALINEADO A LA IZQUIERDA -->
+                    <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 border-b border-[#E3D2EC]/80 pb-5">
+                        <div class="space-y-2 max-w-2xl">
+                            <h2 class="text-3xl sm:text-5xl font-serif font-black text-[#3D0E35] tracking-tight" data-es="Vida en Orden" data-en="Life in Order" data-nl="Leven op Orde">
+                                Vida en Orden
+                            </h2>
+                            <p class="text-xs sm:text-base text-[#3D0E35]/90 font-medium leading-relaxed" data-es="Gestiona tus hábitos, tu tiempo, tus finanzas y tus emprendimientos." data-en="Manage your habits, your time, your finances, and your ventures." data-nl="Beheer je gewoontes, je tijd, je financiën en je ondernemingen.">
+                                Gestiona tus hábitos, tu tiempo, tus finanzas y tus emprendimientos.
+                            </p>
+                        </div>
+                        <div class="flex items-center gap-3 shrink-0 pt-2 sm:pt-0">
+                            <a href="https://www.youtube.com/@AplicaBien?sub_confirmation=1" target="_blank" class="inline-flex bg-white hover:bg-[#D6248A] text-[#3D0E35] hover:text-white font-extrabold px-5 py-2.5 rounded-full text-xs transition items-center gap-2 shadow-sm border border-[#E3D2EC]">
+                                <i class="fa-brands fa-youtube text-sm text-[#D6248A]"></i> <span>Canal @AplicaBien</span>
+                            </a>
+                            <button onclick="showSection('mentoring')" class="inline-flex bg-[#3D0E35] hover:bg-[#D6248A] text-white font-extrabold px-5 py-2.5 rounded-full text-xs transition items-center gap-2 shadow-sm">
+                                <span data-es="ASESORÍAS >" data-en="MENTORING >" data-nl="MENTORING >">ASESORÍAS &gt;</span>
+                            </button>
+                        </div>
                     </div>
-                    <div class="flex items-center gap-3">
-                        <a href="https://www.youtube.com/@AplicaBien" target="_blank" class="hidden sm:inline-flex bg-[#D6248A]/10 hover:bg-[#E3D2EC] text-[#3D0E35] font-extrabold px-4 py-2 rounded-full text-xs transition items-center gap-1.5">
-                            <i class="fa-brands fa-youtube text-xs text-[#D6248A]"></i> <span>Canal @AplicaBien</span>
-                        </a>
-                        <button onclick="showSection('mentoring')" class="text-xs sm:text-sm font-extrabold uppercase tracking-wider text-[#3D0E35] hover:text-[#D6248A] transition flex items-center gap-1">
-                            <span data-es="ASESORÍAS >" data-en="MENTORING >" data-nl="MENTORING >">ASESORÍAS &gt;</span>
-                        </button>
-                    </div>
-                </div>
 
                 <!-- SLIDER HORIZONTAL DESLIZABLE APLICA BIEN -->
-                <div id="inicio-aplicabien-carousel" class="flex overflow-x-auto gap-6 sm:gap-8 no-scrollbar pt-6 pb-6 snap-x snap-mandatory scroll-smooth items-center">
+                <div id="inicio-aplicabien-carousel" class="flex overflow-x-auto gap-6 sm:gap-8 no-scrollbar pt-4 pb-4 snap-x snap-mandatory scroll-smooth items-center">
                     <div class="group cursor-pointer flex flex-col space-y-2 flex-shrink-0 w-[280px] sm:w-[320px] snap-start" onclick="playInlineVideo(this.querySelector('.aspect-video'), 'C457N_66WJk')">
                         <div class="aspect-video w-full bg-[#3D0E35]/10 rounded-2xl sm:rounded-3xl overflow-hidden relative shadow-md group-hover:shadow-xl transition-all duration-300 border border-[#E3D2EC]">
                             <img src="https://img.youtube.com/vi/C457N_66WJk/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://img.youtube.com/vi/C457N_66WJk/mqdefault.jpg'" alt="Identidad y Propósito: Por qué necesitas a Dios para avanzar" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
@@ -768,16 +771,17 @@
                     </div>
                 </div>
 
-                <!-- LINK SUTIL A LA COMUNIDAD DE WHATSAPP -->
-                <div class="pt-5 border-t-2 border-[#E3D2EC] flex flex-col sm:flex-row items-center justify-between gap-3 text-xs sm:text-sm mt-6">
-                    <div class="flex items-center gap-2.5 text-[#3D0E35]/80 font-semibold text-center sm:text-left">
-                        <i class="fa-brands fa-whatsapp text-[#25D366] text-lg shrink-0"></i>
+                <!-- LINK A LA COMUNIDAD DE WHATSAPP INTEGRADO DENTRO DE LA BANDA -->
+                <div class="pt-5 border-t border-[#E3D2EC]/80 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs sm:text-sm mt-4">
+                    <div class="flex items-center gap-2.5 text-[#3D0E35]/90 font-semibold text-center sm:text-left">
+                        <i class="fa-brands fa-whatsapp text-[#25D366] text-xl shrink-0"></i>
                         <span data-es="¿Quieres reflexiones y novedades exclusivas de Aplica Bien?" data-en="Want exclusive reflections and updates from Aplica Bien?" data-nl="Wilt u exclusieve overdenkingen en updates van Aplica Bien?">¿Quieres reflexiones y novedades exclusivas de Aplica Bien?</span>
                     </div>
-                    <a href="https://chat.whatsapp.com/D4bowLZaroVEwFvg049ZGv" target="_blank" class="inline-flex items-center gap-2 px-5 py-2 bg-[#25D366]/15 hover:bg-[#25D366] text-[#128C7E] hover:text-white font-extrabold rounded-full transition shadow-sm shrink-0">
+                    <a href="https://chat.whatsapp.com/D4bowLZaroVEwFvg049ZGv" target="_blank" class="inline-flex items-center gap-2 px-5 py-2.5 bg-[#25D366]/15 hover:bg-[#25D366] text-[#128C7E] hover:text-white font-extrabold rounded-full transition shadow-sm shrink-0">
                         <span data-es="Comunidad WhatsApp →" data-en="WhatsApp Community →" data-nl="WhatsApp Community →">Comunidad WhatsApp →</span>
                     </a>
                 </div>
+            </div>
             </div>
 
             <!-- FOTOGRAFÍA, VIDEO & MARCAS - MARCO GRANDE CON MOVIMIENTO Y SLIDER AUTOMÁTICO -->
