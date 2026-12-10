@@ -147,7 +147,7 @@
 <body class="font-sans antialiased text-[#343036] bg-[#F5F0E9] selection:bg-[#FFE180] selection:text-[#41245C] min-h-screen flex flex-col">
 
         <!-- HEADER / NAVIGATION (DARK PREMIUM MORADO PROFUNDO) -->
-    <header class="fixed top-0 left-0 right-0 z-50 bg-[#F5F0E9]/95 backdrop-blur-md border-b border-[#D8C3B5]/60 shadow-sm text-[#41245C]">
+    <header class="fixed top-0 left-0 right-0 z-50 bg-[#F5F0E9]/95 backdrop-blur-md border-b border-[#D8C3B5]/40 shadow-sm text-[#41245C]">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
             
             <!-- LOGO CON TIPOGRAFÍA ELEGANTE -->
@@ -210,7 +210,7 @@
                 
                 <div class="max-w-6xl mx-auto text-center relative z-10 space-y-6">
                     <!-- BADGE SUPERIOR -->
-                    <div class="inline-flex items-center gap-2 px-5 py-1.5 rounded-full bg-[#A4B3A1] text-white text-xs font-black uppercase tracking-widest shadow-sm">
+                    <div class="inline-flex items-center gap-2 px-5 py-1.5 rounded-full bg-[#A4B3A1]/90 text-white text-[11px] font-bold uppercase tracking-widest px-4 py-1 rounded-full shadow-xs">
                         <i class="fa-solid fa-heart text-[#FFE180]"></i> <span data-es="CREA • INSPIRA • TRANSFORMA" data-en="CREATE • INSPIRE • TRANSFORM" data-nl="CREËER • INSPIREER • TRANSFORMEER">CREA • INSPIRA • TRANSFORMA</span>
                     </div>
 
@@ -224,7 +224,7 @@
                         <h1 class="text-4xl sm:text-6xl md:text-7xl font-serif font-black tracking-tight text-[#41245C]">
                             FARI ALOMIA
                         </h1>
-                        <p class="text-xl sm:text-2xl font-script italic text-[#41245C] text-2xl sm:text-3xl tracking-wide" data-es="&quot;Uniendo el arte, la administración y la fe para crecer con propósito.&quot;" data-en="&quot;Uniting art, management, and faith to grow with purpose.&quot;" data-nl="&quot;Kunst, beheer en geloof verenigen om te gegroeien met een doel.&quot;">
+                        <p class="text-xl sm:text-3xl font-script italic text-[#41245C] tracking-wide relative inline-block pb-1 border-b-2 border-[#FFE180]" data-es="&quot;Uniendo el arte, la administración y la fe para crecer con propósito.&quot;" data-en="&quot;Uniting art, management, and faith to grow with purpose.&quot;" data-nl="&quot;Kunst, beheer en geloof verenigen om te gegroeien met een doel.&quot;">
                             "Uniendo el arte, la administración y la fe para crecer con propósito."
                         </p>
                         <p class="text-xs sm:text-sm font-bold uppercase tracking-wider text-[#343036]/80 pt-1" data-es="Cantautora • Administradora • Fotógrafa" data-en="Singer-Songwriter • Business Admin • Photographer" data-nl="Singer-Songwriter • Bedrijfskundige • Fotograaf">
@@ -234,10 +234,10 @@
 
                     <!-- BOTONES DE ACCIÓN DIRECTOS EN HERO -->
                     <div class="flex flex-wrap items-center justify-center gap-4 pt-4">
-                        <button onclick="showSection('musica')" class="bg-[#41245C] hover:bg-[#343036] text-[#FFE180] font-black px-8 py-3.5 rounded-full shadow-xl text-sm transition transform hover:-translate-y-0.5 flex items-center gap-2">
+                        <button onclick="showSection('musica')" class="bg-[#41245C] hover:bg-[#343036] text-[#FFE180] font-black px-7 py-3 rounded-full shadow-md text-xs sm:text-sm transition transform hover:-translate-y-0.5 flex items-center gap-2">
                             <i class="fa-solid fa-play"></i> <span data-es="Escuchar Canciones ▶" data-en="Listen to Songs ▶" data-nl="Beluister Liedjes ▶">Escuchar Canciones ▶</span>
                         </button>
-                        <button onclick="showSection('acerca')" class="bg-[#41245C]/10 hover:bg-[#41245C]/20 border-2 border-[#41245C]/30 text-[#41245C] font-extrabold px-8 py-3.5 rounded-full shadow-lg text-sm transition transform hover:-translate-y-0.5 flex items-center gap-2 backdrop-blur-sm">
+                        <button onclick="showSection('acerca')" class="bg-[#D8C3B5]/30 hover:bg-[#D8C3B5]/60 text-[#41245C] font-bold px-6 py-3 rounded-full text-xs sm:text-sm transition font-extrabold px-8 py-3.5 rounded-full shadow-lg text-sm transition transform hover:-translate-y-0.5 flex items-center gap-2 backdrop-blur-sm">
                             <i class="fa-solid fa-heart text-[#FFE180]"></i> <span data-es="Conóceme (Acerca de Mí)" data-en="About Me" data-nl="Over Mij">Conóceme (Acerca de Mí)</span>
                         </button>
                                     </div>
@@ -252,7 +252,7 @@
                         </span>
                     </div>
                     <div class="flex items-center gap-3 w-full sm:w-auto justify-end">
-                        <a href="https://www.youtube.com/@farialomia?sub_confirmation=1" target="_blank" class="bg-[#41245C] hover:bg-[#41245C] text-white font-extrabold px-4 py-1.5 rounded-full text-xs shadow-sm transition flex items-center gap-1.5">
+                        <a href="https://www.youtube.com/@farialomia?sub_confirmation=1" target="_blank" class="bg-[#41245C] hover:bg-[#41245C] hover:bg-[#343036] text-[#FFE180] font-bold px-4 py-1.5 rounded-full text-xs transition shadow-xs transition flex items-center gap-1.5">
                             <i class="fa-brands fa-youtube text-[#FFE180]"></i> <span data-es="¡Suscríbete!" data-en="¡Subscribe!" data-nl="Abonneer!">¡Suscríbete!</span>
                         </a>
                         <button onclick="showSection('musica')" class="text-xs font-bold text-[#FFE180] hover:underline hidden md:inline-block" data-es="Ver Música →" data-en="Go to Music →" data-nl="Naar Muziek →">Ver Música →</button>
