@@ -327,31 +327,33 @@
 <body class="font-sans antialiased text-[#3D0E35] selection:bg-[#D6248A] selection:text-[#3D0E35] min-h-screen flex flex-col">
 
         <!-- HEADER / NAVIGATION (DARK PREMIUM MORADO PROFUNDO) -->
-    <header class="fixed top-0 left-0 right-0 z-50 bg-white/80 backdrop-blur-md border-b border-[#E3D2EC] shadow-sm text-[#3D0E35]">
+    <!-- HEADER / NAVIGATION (CIRUELA OSCURO #3D0E35) -->
+    <header class="fixed top-0 left-0 right-0 z-50 bg-[#3D0E35] border-b border-[#3D0E35] shadow-lg text-white">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
             
-            <!-- LOGO -->
-            <a href="#" onclick="showSection('inicio')" class="flex items-center gap-2 text-2xl font-extrabold tracking-tight text-[#3D0E35] hover:text-[#3D0E35] transition flex-shrink-0">
-                Fari Alomia <span class="text-xs font-black text-[#3D0E35]">♡</span>
+            <!-- LOGO WITH MAGENTA ASTERISK -->
+            <a href="#" onclick="showSection('inicio')" class="flex items-center gap-2 text-xl sm:text-2xl font-extrabold tracking-tight text-white hover:text-white/90 transition flex-shrink-0">
+                <span class="text-2xl text-[#D6248A] font-black">✳</span>
+                <span>Fari Alomia</span>
             </a>
             
-            <!-- DESKTOP NAV -->
-            <nav class="hidden lg:flex items-center space-x-6 text-xs xl:text-sm font-semibold text-[#3D0E35]">
-                <button onclick="showSection('inicio')" id="nav-inicio" class="nav-link py-1 hover:text-[#3D0E35] transition active" data-es="Inicio" data-en="Home" data-nl="Home">Inicio</button>
-                <button onclick="showSection('acerca')" id="nav-acerca" class="nav-link py-1 hover:text-[#3D0E35] transition" data-es="Acerca de Mí" data-en="About Me" data-nl="Over Mij">Acerca de Mí</button>
-                <button onclick="showSection('musica')" id="nav-musica" class="nav-link py-1 hover:text-[#3D0E35] transition" data-es="Música" data-en="Music" data-nl="Muziek">Música</button>
-                <button onclick="showSection('mentoring')" id="nav-mentoring" class="nav-link py-1 hover:text-[#3D0E35] transition" data-es="Mentoría" data-en="Mentoring" data-nl="Mentoring">Mentoría</button>
-                <button onclick="showSection('portafolio')" id="nav-portafolio" class="nav-link py-1 hover:text-[#3D0E35] transition" data-es="Fotografía" data-en="Photography" data-nl="Fotografie">Fotografía</button>
-                <button onclick="showSection('recursos')" id="nav-recursos" class="nav-link py-1 hover:text-[#3D0E35] transition" data-es="Recursos" data-en="Resources" data-nl="Bronnen">Recursos</button>
+            <!-- DESKTOP NAV LINKS -->
+            <nav class="hidden lg:flex items-center space-x-6 text-xs xl:text-sm font-semibold">
+                <button onclick="showSection('inicio')" id="nav-inicio" class="nav-link py-1 active" data-es="Inicio" data-en="Home" data-nl="Home">Inicio</button>
+                <button onclick="showSection('acerca')" id="nav-acerca" class="nav-link py-1" data-es="Acerca de Mí" data-en="About Me" data-nl="Over Mij">Acerca de Mí</button>
+                <button onclick="showSection('musica')" id="nav-musica" class="nav-link py-1" data-es="Música" data-en="Music" data-nl="Muziek">Música</button>
+                <button onclick="showSection('mentoring')" id="nav-mentoring" class="nav-link py-1" data-es="Mentoría" data-en="Mentoring" data-nl="Mentoring">Mentoría</button>
+                <button onclick="showSection('portafolio')" id="nav-portafolio" class="nav-link py-1" data-es="Fotografía" data-en="Photography" data-nl="Fotografie">Fotografía</button>
+                <button onclick="showSection('recursos')" id="nav-recursos" class="nav-link py-1" data-es="Recursos" data-en="Resources" data-nl="Bronnen">Recursos</button>
             </nav>
 
-            <!-- TRADUCTOR Y BOTÓN PRINCIPAL CON DEGRADADO AZUL-VIOLETA -->
+            <!-- TRADUCTOR Y BOTÓN CONTACTO -->
             <div class="flex items-center gap-3">
-                <div class="flex items-center bg-[#F6F2F9] border border-[#E3D2EC] rounded-full p-1 text-xs">
-                    <button id="btn-es" onclick="switchLanguage('es')" class="px-2.5 py-0.5 rounded-full font-bold bg-[#D6248A] flex items-center gap-1 transition shadow-sm">
+                <div class="flex items-center bg-[#2A092A] border border-white/20 rounded-full p-1 text-xs">
+                    <button id="btn-es" onclick="switchLanguage('es')" class="px-2.5 py-0.5 rounded-full font-bold bg-[#D6248A] text-white flex items-center gap-1 transition shadow-sm">
                         <span>🇪🇸</span> <span class="hidden sm:inline">ES</span>
                     </button>
-                    <button id="btn-en" onclick="switchLanguage('en')" class="px-2.5 py-0.5 rounded-full font-bold text-[#3D0E35] hover:text-[#3D0E35] flex items-center gap-1 transition">
+                    <button id="btn-en" onclick="switchLanguage('en')" class="px-2.5 py-0.5 rounded-full font-bold text-white/80 hover:text-white flex items-center gap-1 transition">
                         <span>🇬🇧</span> <span class="hidden sm:inline">EN</span>
                     </button>
                 </div>
@@ -360,21 +362,21 @@
                 </button>
 
                 <!-- BOTÓN MENÚ MÓVIL -->
-                <button id="menu-btn" class="lg:hidden text-[#3D0E35] text-2xl focus:outline-none ml-2">
+                <button id="menu-btn" class="lg:hidden text-white text-2xl focus:outline-none ml-2">
                     <i class="fa-solid fa-bars"></i>
                 </button>
             </div>
         </div>
 
         <!-- MOBILE MENU -->
-        <div id="mobile-menu" class="hidden lg:hidden bg-white border-b border-[#E3D2EC] px-6 py-4 space-y-3 text-[#3D0E35]">
-            <button onclick="showSection('inicio'); toggleMobileMenu();" class="block w-full text-left font-bold py-1.5 border-b border-[#E3D2EC]" data-es="Inicio" data-en="Home" data-nl="Home">Inicio</button>
-            <button onclick="showSection('acerca'); toggleMobileMenu();" class="block w-full text-left font-bold py-1.5 border-b border-[#E3D2EC]" data-es="Acerca de Mí" data-en="About Me" data-nl="Over Mij">Acerca de Mí</button>
-            <button onclick="showSection('musica'); toggleMobileMenu();" class="block w-full text-left font-bold py-1.5 border-b border-[#E3D2EC]" data-es="Música" data-en="Music" data-nl="Muziek">Música</button>
-            <button onclick="showSection('mentoring'); toggleMobileMenu();" class="block w-full text-left font-bold py-1.5 border-b border-[#E3D2EC]" data-es="Mentoría" data-en="Mentoring" data-nl="Mentoring">Mentoría</button>
-            <button onclick="showSection('portafolio'); toggleMobileMenu();" class="block w-full text-left font-bold py-1.5 border-b border-[#E3D2EC]" data-es="Fotografía" data-en="Photography" data-nl="Fotografie">Fotografie</button>
-            <button onclick="showSection('recursos'); toggleMobileMenu();" class="block w-full text-left font-bold py-1.5 border-b border-[#E3D2EC]" data-es="Recursos" data-en="Resources" data-nl="Bronnen">Recursos</button>
-            <button onclick="showSection('contacto'); toggleMobileMenu();" class="block w-full text-left text-[#3D0E35] font-bold py-1.5" data-es="Contacto" data-en="Contact" data-nl="Contact">Contacto</button>
+        <div id="mobile-menu" class="hidden lg:hidden bg-[#3D0E35] border-b border-white/20 px-6 py-4 space-y-3 text-white">
+            <button onclick="showSection('inicio'); toggleMobileMenu();" class="block w-full text-left font-bold py-1.5 border-b border-white/10" data-es="Inicio" data-en="Home" data-nl="Home">Inicio</button>
+            <button onclick="showSection('acerca'); toggleMobileMenu();" class="block w-full text-left font-bold py-1.5 border-b border-white/10" data-es="Acerca de Mí" data-en="About Me" data-nl="Over Mij">Acerca de Mí</button>
+            <button onclick="showSection('musica'); toggleMobileMenu();" class="block w-full text-left font-bold py-1.5 border-b border-white/10" data-es="Música" data-en="Music" data-nl="Muziek">Música</button>
+            <button onclick="showSection('mentoring'); toggleMobileMenu();" class="block w-full text-left font-bold py-1.5 border-b border-white/10" data-es="Mentoría" data-en="Mentoring" data-nl="Mentoring">Mentoría</button>
+            <button onclick="showSection('portafolio'); toggleMobileMenu();" class="block w-full text-left font-bold py-1.5 border-b border-white/10" data-es="Fotografía" data-en="Photography" data-nl="Fotografie">Fotografie</button>
+            <button onclick="showSection('recursos'); toggleMobileMenu();" class="block w-full text-left font-bold py-1.5 border-b border-white/10" data-es="Recursos" data-en="Resources" data-nl="Bronnen">Recursos</button>
+            <button onclick="showSection('contacto'); toggleMobileMenu();" class="block w-full text-left text-[#F38333] font-bold py-1.5" data-es="Contacto" data-en="Contact" data-nl="Contact">Contacto</button>
         </div>
     </header>
 
