@@ -433,29 +433,30 @@
             <!-- FRANJA DE AUTORIDAD LUMINOSA Y ELEGANTE (SIN FONDOS OSCUROS) -->
             
 
-            <!-- SECCIÓN MÚSICA DESTACADA - DESLIZABLE HORIZONTAL (DISEÑO LIMPIO, ESPACIOSO Y UNBOXED) -->
-            <div class="py-8 sm:py-12 px-4 sm:px-6 max-w-7xl mx-auto space-y-6">
-                
-                <!-- ENCABEZADO ESTILO EVAN CRAFT: MÚSICA (IZQ) Y VER TODA LA MÚSICA (DER) -->
-                <div class="flex items-center justify-between border-b border-[#E3D2EC] pb-4 mb-2">
-                    <div class="flex items-center gap-3">
-                        <span class="inline-flex items-center gap-2 bg-[#E3D2EC] text-[#3D0E35] font-black text-xs sm:text-sm px-4 py-2 rounded-2xl">
-                            <i class="fa-solid fa-music text-xs"></i>
-                            <span data-es="Música" data-en="Music" data-nl="Muziek">Música</span>
-                        </span>
+            <!-- SECCIÓN MÚSICA DESTACADA - COMPONENTE CON COLOR SUAVE Y GRAN PRESENCIA -->
+            <div class="max-w-7xl mx-auto my-10 px-4 sm:px-6">
+                <div class="py-12 sm:py-16 px-6 sm:px-10 rounded-3xl sm:rounded-[36px] border border-[#E3D2EC] shadow-sm space-y-8" style="background-image: radial-gradient(circle at 50% 30%, #EFE5F4 0%, #F8F4FA 100%);">
+                    
+                    <!-- ENCABEZADO: MÚSICA (IZQ) Y VER TODA LA MÚSICA (DER) -->
+                    <div class="flex items-center justify-between border-b border-[#E3D2EC]/80 pb-5">
+                        <div class="flex items-center gap-3">
+                            <span class="inline-flex items-center gap-2 bg-[#3D0E35] text-white font-black text-xs sm:text-sm px-4 py-2 rounded-2xl shadow-sm">
+                                <i class="fa-solid fa-music text-xs text-[#D6248A]"></i>
+                                <span data-es="Música" data-en="Music" data-nl="Muziek">Música</span>
+                            </span>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <a href="https://www.youtube.com/@farialomia?sub_confirmation=1" target="_blank" class="hidden sm:inline-flex bg-white hover:bg-[#D6248A] text-[#3D0E35] hover:text-white font-extrabold px-4 py-2 rounded-full text-xs transition items-center gap-1.5 shadow-sm border border-[#E3D2EC]">
+                                <i class="fa-brands fa-youtube text-xs text-[#D6248A]"></i> <span data-es="¡Suscríbete!" data-en="¡Subscribe!" data-nl="Abonneer!">¡Suscríbete!</span>
+                            </a>
+                            <button onclick="showSection('musica')" class="text-xs sm:text-sm font-extrabold uppercase tracking-wider text-[#3D0E35] hover:text-[#D6248A] transition flex items-center gap-1">
+                                <span data-es="TODA LA MÚSICA >" data-en="ALL MUSIC >" data-nl="ALLE MUZIEK >">TODA LA MÚSICA &gt;</span>
+                            </button>
+                        </div>
                     </div>
-                    <div class="flex items-center gap-3">
-                        <a href="https://www.youtube.com/@farialomia?sub_confirmation=1" target="_blank" class="hidden sm:inline-flex bg-[#D6248A]/10 hover:bg-[#E3D2EC] text-[#3D0E35] font-extrabold px-4 py-2 rounded-full text-xs transition items-center gap-1.5">
-                            <i class="fa-brands fa-youtube text-xs text-[#D6248A]"></i> <span data-es="¡Suscríbete!" data-en="¡Subscribe!" data-nl="Abonneer!">¡Suscríbete!</span>
-                        </a>
-                        <button onclick="showSection('musica')" class="text-xs sm:text-sm font-extrabold uppercase tracking-wider text-[#3D0E35] hover:text-[#D6248A] transition flex items-center gap-1">
-                            <span data-es="TODA LA MÚSICA >" data-en="ALL MUSIC >" data-nl="ALLE MUZIEK >">TODA LA MÚSICA &gt;</span>
-                        </button>
-                    </div>
-                </div>
 
-                <!-- SLIDER HORIZONTAL DESLIZABLE DE MÚSICA (ESPACIOSO) -->
-                <div id="inicio-musica-carousel" class="flex overflow-x-auto gap-6 sm:gap-8 no-scrollbar pt-6 pb-6 snap-x snap-mandatory scroll-smooth items-center">
+                    <!-- SLIDER HORIZONTAL DESLIZABLE DE MÚSICA (ESPACIOSO) -->
+                    <div id="inicio-musica-carousel" class="flex overflow-x-auto gap-6 sm:gap-8 no-scrollbar pt-2 pb-6 snap-x snap-mandatory scroll-smooth items-center">
                     <div class="group cursor-pointer flex flex-col space-y-2 flex-shrink-0 w-[280px] sm:w-[320px] snap-start" onclick="playInlineVideo(this.querySelector('.aspect-video'), '4MRwwUbAGSU')">
                         <div class="aspect-video w-full bg-[#3D0E35]/10 rounded-2xl sm:rounded-3xl overflow-hidden relative shadow-md group-hover:shadow-xl transition-all duration-300 border border-[#E3D2EC]">
                             <img src="https://img.youtube.com/vi/4MRwwUbAGSU/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://img.youtube.com/vi/4MRwwUbAGSU/mqdefault.jpg'" alt="TAN TRISTE Y TAN LEJOS - Fari Alomia - Himno (visualizer)" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
@@ -684,7 +685,8 @@
                         </div>
                     </div>
                 </div>
-            <!-- CANAL APLICA BIEN DESTACADO - DESLIZABLE HORIZONTAL (DISEÑO LIMPIO, ESPACIOSO Y UNBOXED) -->
+            </div>
+            <!-- CANAL APLICA BIEN DESTACADO -->
             <div class="py-8 sm:py-12 px-4 sm:px-6 max-w-7xl mx-auto space-y-6">
                 
                 <!-- ENCABEZADO APLICA BIEN -->
