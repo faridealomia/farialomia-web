@@ -164,16 +164,17 @@
         }
         /* Botones de acción principales (CTA) con degradado horizontal */
         .btn-gradient-cta {
-            background: linear-gradient(90deg, #4B74E8 0%, #6366F1 100%);
+            background: linear-gradient(90deg, #4B74E8 0%, #8347F4 100%) !important;
             color: #FFFFFF !important;
-            border-radius: 12px;
-            transition: all 0.25s ease-in-out;
-            box-shadow: 0 4px 16px rgba(131, 71, 244, 0.25);
+            border-radius: 12px !important;
+            font-weight: 800 !important;
+            transition: all 0.25s ease-in-out !important;
+            box-shadow: 0 4px 16px rgba(131, 71, 244, 0.25) !important;
         }
         .btn-gradient-cta:hover {
-            background: linear-gradient(90deg, #3F65D6 0%, #7236E3 100%);
-            transform: translateY(-2px);
-            box-shadow: 0 8px 24px rgba(131, 71, 244, 0.35);
+            background: linear-gradient(90deg, #3F65D6 0%, #7236E3 100%) !important;
+            transform: translateY(-2px) !important;
+            box-shadow: 0 8px 24px rgba(131, 71, 244, 0.35) !important;
         }
         /* Tarjetas elevadas con sombra suave */
         .card-elevated {
@@ -381,7 +382,7 @@
                         </span>
                     </div>
                     <div class="flex items-center gap-3 w-full sm:w-auto justify-end">
-                        <a href="https://www.youtube.com/@farialomia?sub_confirmation=1" target="_blank" class="bg-gradient-to-r from-[#4B74E8] to-[#6366F1] hover:opacity-90 font-extrabold px-4 py-1.5 rounded-full text-xs shadow-sm transition flex items-center gap-1.5">
+                        <a href="https://www.youtube.com/@farialomia?sub_confirmation=1" target="_blank" class="btn-gradient-cta hover:opacity-90 font-extrabold px-4 py-1.5 rounded-full text-xs shadow-sm transition flex items-center gap-1.5">
                             <i class="fa-brands fa-youtube text-[#6366F1]"></i> <span data-es="¡Suscríbete!" data-en="¡Subscribe!" data-nl="Abonneer!">¡Suscríbete!</span>
                         </a>
                         <button onclick="showSection('musica')" class="text-xs font-bold text-[#0F172A] hover:underline hidden md:inline-block" data-es="Ver Música →" data-en="Go to Music →" data-nl="Naar Muziek →">Ver Música →</button>
@@ -536,7 +537,7 @@
                         </span>
                     </div>
                     <div class="flex items-center gap-3 w-full sm:w-auto justify-end">
-                        <button onclick="showSection('portafolio')" class="bg-gradient-to-r from-[#4B74E8] to-[#6366F1] hover:opacity-90 font-extrabold px-5 py-2 rounded-full text-xs shadow-md transition flex items-center gap-2 transform hover:-translate-y-0.5">
+                        <button onclick="showSection('portafolio')" class="btn-gradient-cta hover:opacity-90 font-extrabold px-5 py-2 rounded-full text-xs shadow-md transition flex items-center gap-2 transform hover:-translate-y-0.5">
                             <span data-es="Ver Álbumes" data-en="View Albums" data-nl="Bekijk Albums">Ver Álbumes</span>
                             <i class="fa-solid fa-arrow-right text-[#0F172A] text-xs"></i>
                         </button>
@@ -644,10 +645,10 @@
                             <div class="absolute top-0 left-0 right-0 h-1.5 bg-[#F1F5F9]"></div>
                             <div>
                                 <div class="flex items-center justify-between mb-3 pt-1">
-                                    <div class="w-11 h-11 bg-[#6366F1]/10 text-[#6366F1] rounded-xl flex items-center justify-center text-xl group-hover:bg-[#6366F1] group-hover:text-[#0F172A] transition-colors shadow-md">
+                                    <div class="w-11 h-11 bg-[#8347F4] text-white rounded-xl flex items-center justify-center text-xl shadow-md transition-colors shadow-md">
                                         <i class="fa-solid fa-music"></i>
                                     </div>
-                                    <span class="text-[10px] font-black uppercase tracking-wider px-2.5 py-1 rounded-md bg-[#6366F1]/20 text-[#6366F1]" data-es="Música" data-en="Music" data-nl="Muziek">Música</span>
+                                    <span class="text-[10px] font-black uppercase tracking-wider px-2.5 py-1 rounded-md bg-[#8347F4]/15 text-[#8347F4]" data-es="Música" data-en="Music" data-nl="Muziek">Música</span>
                                 </div>
                                 <h3 class="text-base font-bold text-[#0F172A] font-extrabold mb-1.5 group-hover:text-[#6366F1] transition-colors" data-es="Canal de Música (@farialomia)" data-en="Music Channel (@farialomia)" data-nl="Muziekkanaal (@farialomia)">Canal de Música (@farialomia)</h3>
                                 <p class="text-xs text-[#475569] font-medium leading-relaxed" data-es="Canciones para transmitir fe, paz y propósito. Escucha los últimos lanzamientos." data-en="Songs to convey faith, peace, and purpose. Listen to latest releases." data-nl="Liedjes over geloof, vrede en doel. Luister naar de nieuwste releases.">Canciones para transmitir fe, paz y propósito. Escucha los últimos lanzamientos.</p>
@@ -668,7 +669,7 @@
                                     <div class="w-11 h-11 bg-[#6366F1]/10 text-[#0F172A] rounded-xl flex items-center justify-center text-xl group-hover:bg-[#6366F1] group-hover:text-[#3A1A55] transition-colors shadow-md">
                                         <i class="fa-solid fa-compass"></i>
                                     </div>
-                                    <span class="text-[10px] font-black uppercase tracking-wider px-2.5 py-1 rounded-md bg-[#6366F1]/20 text-[#6366F1]" data-es="Mentoría" data-en="Mentoring" data-nl="Mentoring">Mentoría</span>
+                                    <span class="text-[10px] font-black uppercase tracking-wider px-2.5 py-1 rounded-md bg-[#1A94F8]/15 text-[#1A94F8]" data-es="Mentoría" data-en="Mentoring" data-nl="Mentoring">Mentoría</span>
                                 </div>
                                 <h3 class="text-base font-bold text-[#0F172A] font-extrabold mb-1.5 group-hover:text-[#6366F1] transition-colors" data-es="Mentoring Aplica Bien" data-en="Aplica Bien Mentoring" data-nl="Aplica Bien Mentoring">Mentoring Aplica Bien</h3>
                                 <p class="text-xs text-[#475569] font-medium leading-relaxed" data-es="Pasa de la intención a la acción. Hábitos, estrategia de creadores y emprendimiento." data-en="From intention to action. Habits, creator strategy, and business organization." data-nl="Van intentie naar actie. Gewoonten, makerstrategie en ondernemerschap.">Pasa de la intención a la acción. Hábitos, estrategia de creadores y emprendimiento.</p>
@@ -689,7 +690,7 @@
                                     <div class="w-11 h-11 bg-[#F1F5F9] rounded-xl flex items-center justify-center text-xl group-hover:bg-[#6366F1] group-hover:text-[#0F172A] transition-colors shadow-md">
                                         <i class="fa-solid fa-camera"></i>
                                     </div>
-                                    <span class="text-[10px] font-black uppercase tracking-wider px-2.5 py-1 rounded-md bg-[#6366F1]/20 text-[#6366F1]" data-es="Foto, Video & Marcas" data-en="Photo, Video & Brands" data-nl="Foto, Video & Merken">Foto, Video & Marcas</span>
+                                    <span class="text-[10px] font-black uppercase tracking-wider px-2.5 py-1 rounded-md bg-[#F460B8]/15 text-[#F460B8]" data-es="Foto, Video & Marcas" data-en="Photo, Video & Brands" data-nl="Foto, Video & Merken">Foto, Video & Marcas</span>
                                 </div>
                                 <h3 class="text-base font-bold text-[#0F172A] font-extrabold mb-1.5 group-hover:text-[#6366F1] transition-colors" data-es="Fotografía, Video & Contenido" data-en="Photography, Video & Content" data-nl="Fotografie, Video & Content">Fotografía, Video & Contenido</h3>
                                 <p class="text-xs text-[#475569] font-medium leading-relaxed" data-es="Sesiones fotográficas (bodas, familias, parejas), producción de video y creación de contenido para marcas." data-en="Photo sessions (weddings, families, couples), video production, and brand content creation." data-nl="Fotosessies (bruiloften, families, stellen), videoproductie en merkcontent.">Sesiones fotográficas (bodas, familias, parejas), producción de video y creación de contenido para marcas.</p>
@@ -707,7 +708,7 @@
                             <div class="absolute top-0 left-0 right-0 h-1.5 bg-[#6366F1]"></div>
                             <div>
                                 <div class="flex items-center justify-between mb-3 pt-1">
-                                    <div class="w-11 h-11 bg-[#6366F1]/10 text-[#6366F1] rounded-xl flex items-center justify-center text-xl group-hover:bg-[#6366F1] group-hover:text-[#0F172A] transition-colors shadow-md">
+                                    <div class="w-11 h-11 bg-[#8347F4] text-white rounded-xl flex items-center justify-center text-xl shadow-md transition-colors shadow-md">
                                         <i class="fa-solid fa-file-pdf"></i>
                                     </div>
                                     <span class="text-[10px] font-black uppercase tracking-wider px-2.5 py-1 rounded-md bg-[#6366F1]/20 text-[#0F172A]" data-es="Recursos" data-en="Resources" data-nl="Bronnen">Recursos</span>
@@ -1070,7 +1071,7 @@
                                     <div class="w-13 h-13 bg-[#F1F5F9] text-[#6366F1] rounded-2xl flex items-center justify-center text-2xl shadow-md group-hover:scale-110 transition">
                                         <i class="fa-solid fa-list-check"></i>
                                     </div>
-                                    <span class="text-[10px] font-black uppercase tracking-wider px-3 py-1 rounded-full bg-[#6366F1]/20 text-[#6366F1]">Programa 1</span>
+                                    <span class="text-[10px] font-black uppercase tracking-wider px-3 py-1 rounded-full bg-[#1A94F8]/15 text-[#1A94F8]">Programa 1</span>
                                 </div>
                                 <div>
                                     <h3 class="text-lg font-extrabold text-[#0F172A] group-hover:text-[#0F172A] transition" data-es="1. De la Intención a la Acción" data-en="1. From Intention to Action" data-nl="1. Van Intentie naar Actie">1. De la Intención a la Acción</h3>
@@ -1135,7 +1136,7 @@
                                     <div class="w-13 h-13 bg-[#F1F5F9] rounded-2xl flex items-center justify-center text-2xl shadow-md group-hover:scale-110 transition">
                                         <i class="fa-solid fa-heart-circle-check text-[#6366F1]"></i>
                                     </div>
-                                    <span class="text-[10px] font-black uppercase tracking-wider px-3 py-1 rounded-full bg-[#6366F1]/20 text-[#6366F1]">Programa 3</span>
+                                    <span class="text-[10px] font-black uppercase tracking-wider px-3 py-1 rounded-full bg-[#F460B8]/15 text-[#F460B8]">Programa 3</span>
                                 </div>
                                 <div>
                                     <h3 class="text-lg font-extrabold text-[#0F172A] group-hover:text-[#0F172A] transition" data-es="3. Pierde el Miedo a Evangelizar" data-en="3. Lose Fear of Outreach" data-nl="3. Verlies de Angst om te Evangeliseren">3. Pierde el Miedo a Evangelizar</h3>
@@ -2072,7 +2073,7 @@
             </div>
             <h3 class="text-xl font-serif font-bold text-[#0F172A]">¡Mensaje Preparado!</h3>
             <p id="contact-success-msg" class="text-xs text-[#0F172A]/80 leading-relaxed"></p>
-            <button onclick="document.getElementById('contact-success-modal').classList.add('hidden')" class="w-full bg-gradient-to-r from-[#4B74E8] to-[#6366F1] hover:bg-[#6366F1]/10 text-[#6366F1] font-extrabold py-2.5 rounded-xl text-xs transition">Aceptar</button>
+            <button onclick="document.getElementById('contact-success-modal').classList.add('hidden')" class="w-full btn-gradient-cta hover:bg-[#6366F1]/10 text-[#6366F1] font-extrabold py-2.5 rounded-xl text-xs transition">Aceptar</button>
         </div>
     </div>
 
@@ -2638,7 +2639,7 @@
                                 </div>
                             </div>
                         </div>
-                        <a href="${pdfPath}" target="_blank" download class="w-full text-center bg-gradient-to-r from-[#4B74E8] to-[#6366F1] hover:bg-[#6366F1]/10 text-[#6366F1] font-extrabold py-3.5 rounded-xl transition text-xs flex items-center justify-center gap-2 shadow-md">
+                        <a href="${pdfPath}" target="_blank" download class="w-full text-center btn-gradient-cta hover:bg-[#6366F1]/10 text-[#6366F1] font-extrabold py-3.5 rounded-xl transition text-xs flex items-center justify-center gap-2 shadow-md">
                             <i class="fa-solid fa-file-pdf text-[#6366F1]"></i> <span>Descargar ${data.category || 'Recurso'} Gratis (PDF)</span>
                         </a>
                     `;
@@ -2697,7 +2698,7 @@
                 <ul id="modal-mentoria-list" class="space-y-2 text-xs text-[#0F172A]/90"></ul>
             </div>
             <div class="pt-4 border-t border-[#E2E8F0] flex flex-col sm:flex-row gap-3">
-                <button id="modal-mentoria-cta" class="w-full bg-gradient-to-r from-[#4B74E8] to-[#6366F1] hover:bg-[#6366F1]/10 text-[#6366F1] font-extrabold py-3 rounded-xl transition text-xs shadow-md flex items-center justify-center gap-2">
+                <button id="modal-mentoria-cta" class="w-full btn-gradient-cta hover:bg-[#6366F1]/10 text-[#6366F1] font-extrabold py-3 rounded-xl transition text-xs shadow-md flex items-center justify-center gap-2">
                     <i class="fa-solid fa-paper-plane text-[#6366F1]"></i> <span data-es="Consultar e Inscribirme Ahora →" data-en="Inquire & Enroll Now →" data-nl="Informatie & Nu Inschrijven →">Consultar e Inscribirme Ahora →</span>
                 </button>
                 <button onclick="closeMentoriaModal()" class="w-full sm:w-auto bg-[#E2E8F0]/40 hover:bg-[#E2E8F0] text-[#0F172A] font-extrabold py-3 px-6 rounded-xl transition text-xs">Cerrar</button>
