@@ -777,6 +777,105 @@
                 </div>
             </div>
 
+            <!-- FOTOGRAFÍA, VIDEO & MARCAS - MARCO GRANDE CON MOVIMIENTO Y SLIDER AUTOMÁTICO -->
+            <div class="max-w-7xl mx-auto px-4 my-8">
+                <div id="featured-photo-frame" class="relative w-full h-[60vh] min-h-[460px] max-h-[620px] sm:h-[540px] md:h-[600px] rounded-3xl overflow-hidden shadow-2xl group bg-[#3D0E35] border-2 border-[#E3D2EC]/40" onmouseenter="pauseFeaturedSlider()" onmouseleave="startFeaturedSlider()">
+                    
+                    <!-- ETIQUETA SUPERIOR Y BOTÓN DE ÁLBUMES INTEGRADOS EN LA FOTO -->
+                    <div class="absolute top-4 inset-x-4 sm:top-6 sm:inset-x-8 z-20 flex items-center justify-between gap-2">
+                        <span class="inline-flex items-center gap-1.5 sm:gap-2 bg-black/40 text-white font-black text-[11px] sm:text-sm px-3.5 sm:px-4 py-2 rounded-2xl backdrop-blur-md border border-white/20 shadow-lg shrink min-w-0">
+                            <i class="fa-solid fa-camera text-xs text-[#D6248A]"></i>
+                            <span class="truncate" data-es="Fotografía & Video" data-en="Photo & Video" data-nl="Fotografie & Video">Fotografía & Video</span>
+                        </span>
+
+                        <button onclick="showSection('portafolio')" class="bg-white/20 hover:bg-white text-white hover:text-[#3D0E35] font-extrabold px-4 sm:px-6 py-2 rounded-full text-[11px] sm:text-xs backdrop-blur-md transition-all border border-white/30 shadow-lg flex items-center gap-1.5 shrink-0">
+                            <span data-es="Ver Portafolio →" data-en="View Portfolio →" data-nl="Bekijk Portfolio →">Ver Portafolio →</span>
+                        </button>
+                    </div>
+
+                    <!-- SLIDE 1: BODAS -->
+                    <div class="featured-slide absolute inset-0 transition-opacity duration-700 ease-in-out opacity-100 z-10" data-slide="0">
+                        <div class="grid grid-cols-1 sm:grid-cols-3 w-full h-full gap-1 bg-[#3D0E35]">
+                            <img src="assets/portfolio/bodas/bodas_01.jpg" alt="Bodas 1" class="w-full h-full object-cover object-[center_25%] group-hover:scale-105 transition duration-1000">
+                            <img src="assets/portfolio/bodas/bodas_03.jpg" alt="Bodas 3" class="hidden sm:block w-full h-full object-cover object-[center_25%] group-hover:scale-105 transition duration-1000">
+                            <img src="assets/portfolio/bodas/bodas_02.jpg" alt="Bodas 2" class="hidden sm:block w-full h-full object-cover object-[center_25%] group-hover:scale-105 transition duration-1000">
+                        </div>
+                        <div class="absolute inset-0 bg-gradient-to-t from-[#3D0E35]/90 via-[#3D0E35]/35 to-black/30 flex flex-col items-center justify-center p-6 text-center">
+                            <h3 class="text-4xl sm:text-6xl md:text-7xl font-serif font-black text-white drop-shadow-2xl tracking-tight mb-4" data-es="Bodas" data-en="Weddings" data-nl="Bruiloften">Bodas</h3>
+                            <button onclick="showSection('portafolio')" class="bg-[#F38333] hover:bg-[#E07224] text-[#3D0E35] font-extrabold px-8 py-3.5 rounded-full text-xs sm:text-sm shadow-2xl shadow-[#F38333]/50 transition transform hover:scale-105 inline-flex items-center gap-2 border border-white/20">
+                                <span data-es="Ver Álbum" data-en="View Album" data-nl="Bekijk Album">Ver Álbum</span>
+                                <i class="fa-solid fa-arrow-right text-xs"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- SLIDE 2: FAMILIA -->
+                    <div class="featured-slide absolute inset-0 transition-opacity duration-700 ease-in-out opacity-0 z-0" data-slide="1">
+                        <div class="grid grid-cols-1 sm:grid-cols-3 w-full h-full gap-1 bg-[#3D0E35]">
+                            <img src="assets/portfolio/familia/exterior/familia_01.jpg" alt="Familia 1" class="w-full h-full object-cover object-[center_25%] group-hover:scale-105 transition duration-1000">
+                            <img src="assets/portfolio/familia/exterior/familia_02.jpg" alt="Familia 2" class="hidden sm:block w-full h-full object-cover object-[center_25%] group-hover:scale-105 transition duration-1000">
+                            <img src="assets/portfolio/familia/exterior/familia_03.jpg" alt="Familia 3" class="hidden sm:block w-full h-full object-cover object-[center_25%] group-hover:scale-105 transition duration-1000">
+                        </div>
+                        <div class="absolute inset-0 bg-gradient-to-t from-[#3D0E35]/90 via-[#3D0E35]/35 to-black/30 flex flex-col items-center justify-center p-6 text-center">
+                            <h3 class="text-4xl sm:text-6xl md:text-7xl font-serif font-black text-white drop-shadow-2xl tracking-tight mb-4" data-es="Familia" data-en="Family" data-nl="Familie">Familia</h3>
+                            <button onclick="showSection('portafolio')" class="bg-[#F38333] hover:bg-[#E07224] text-[#3D0E35] font-extrabold px-8 py-3.5 rounded-full text-xs sm:text-sm shadow-2xl shadow-[#F38333]/50 transition transform hover:scale-105 inline-flex items-center gap-2 border border-white/20">
+                                <span data-es="Ver Álbum" data-en="View Album" data-nl="Bekijk Album">Ver Álbum</span>
+                                <i class="fa-solid fa-arrow-right text-xs"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- SLIDE 3: EVENTOS -->
+                    <div class="featured-slide absolute inset-0 transition-opacity duration-700 ease-in-out opacity-0 z-0" data-slide="2">
+                        <div class="grid grid-cols-1 sm:grid-cols-3 w-full h-full gap-1 bg-[#3D0E35]">
+                            <img src="assets/portfolio/eventos/eventos_01.jpg" alt="Eventos 1" class="w-full h-full object-cover object-[center_25%] group-hover:scale-105 transition duration-1000">
+                            <img src="assets/portfolio/eventos/eventos_02.jpg" alt="Eventos 2" class="hidden sm:block w-full h-full object-cover object-[center_25%] group-hover:scale-105 transition duration-1000">
+                            <img src="assets/portfolio/eventos/eventos_03.jpg" alt="Eventos 3" class="hidden sm:block w-full h-full object-cover object-[center_25%] group-hover:scale-105 transition duration-1000">
+                        </div>
+                        <div class="absolute inset-0 bg-gradient-to-t from-[#3D0E35]/90 via-[#3D0E35]/35 to-black/30 flex flex-col items-center justify-center p-6 text-center">
+                            <h3 class="text-4xl sm:text-6xl md:text-7xl font-serif font-black text-white drop-shadow-2xl tracking-tight mb-4" data-es="Eventos" data-en="Events" data-nl="Evenementen">Eventos</h3>
+                            <button onclick="showSection('portafolio')" class="bg-[#F38333] hover:bg-[#E07224] text-[#3D0E35] font-extrabold px-8 py-3.5 rounded-full text-xs sm:text-sm shadow-2xl shadow-[#F38333]/50 transition transform hover:scale-105 inline-flex items-center gap-2 border border-white/20">
+                                <span data-es="Ver Álbum" data-en="View Album" data-nl="Bekijk Album">Ver Álbum</span>
+                                <i class="fa-solid fa-arrow-right text-xs"></i>
+                            </button>
+                        </div>
+                    </div>
+
+<!-- SLIDE 4: VIDEOS PARA MARCAS -->
+                    <div class="featured-slide absolute inset-0 transition-opacity duration-700 ease-in-out opacity-0 z-0" data-slide="3">
+                        <div class="grid grid-cols-1 sm:grid-cols-3 w-full h-full gap-1 bg-[#3D0E35]">
+                            <img src="assets/portfolio/retratos/retratos_01.jpg" alt="Videos para Marcas 1" class="w-full h-full object-cover object-[center_25%] group-hover:scale-105 transition duration-1000">
+                            <img src="assets/portfolio/retratos/retratos_02.jpg" alt="Videos para Marcas 2" class="hidden sm:block w-full h-full object-cover object-[center_25%] group-hover:scale-105 transition duration-1000">
+                            <img src="assets/portfolio/retratos/retratos_03.jpg" alt="Videos para Marcas 3" class="hidden sm:block w-full h-full object-cover object-[center_25%] group-hover:scale-105 transition duration-1000">
+                        </div>
+                        <div class="absolute inset-0 bg-gradient-to-t from-[#3D0E35]/90 via-[#3D0E35]/35 to-black/30 flex flex-col items-center justify-center p-6 text-center">
+                            <h3 class="text-3xl sm:text-5xl md:text-6xl font-serif font-black text-white drop-shadow-2xl tracking-tight mb-4" data-es="Videos para Marcas" data-en="Videos for Brands" data-nl="Video's voor Merken">Videos para Marcas</h3>
+                            <button onclick="showSection('portafolio')" class="bg-[#F38333] hover:bg-[#E07224] text-[#3D0E35] font-extrabold px-8 py-3.5 rounded-full text-xs sm:text-sm shadow-2xl shadow-[#F38333]/50 transition transform hover:scale-105 inline-flex items-center gap-2 border border-white/20">
+                                <span data-es="Ver Álbum" data-en="View Album" data-nl="Bekijk Album">Ver Álbum</span>
+                                <i class="fa-solid fa-arrow-right text-xs"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- BOTONES FLECHAS IZQUIERDA / DERECHA -->
+                    <button onclick="prevFeaturedSlide()" aria-label="Anterior" class="absolute left-4 sm:left-8 top-1/2 -translate-y-1/2 z-20 w-11 h-11 sm:w-12 sm:h-12 rounded-full bg-black/40 hover:bg-white text-white hover:text-[#3D0E35] backdrop-blur-md transition-all flex items-center justify-center shadow-xl border border-white/20">
+                        <i class="fa-solid fa-chevron-left text-base sm:text-lg"></i>
+                    </button>
+                    <button onclick="nextFeaturedSlide()" aria-label="Siguiente" class="absolute right-4 sm:right-8 top-1/2 -translate-y-1/2 z-20 w-11 h-11 sm:w-12 sm:h-12 rounded-full bg-black/40 hover:bg-white text-white hover:text-[#3D0E35] backdrop-blur-md transition-all flex items-center justify-center shadow-xl border border-white/20">
+                        <i class="fa-solid fa-chevron-right text-base sm:text-lg"></i>
+                    </button>
+
+                    <!-- BARRA DE PÍLDORAS NAVEGADORAS EN LA PARTE INFERIOR -->
+                    <div class="absolute bottom-4 left-1/2 -translate-x-1/2 z-20 flex flex-wrap items-center justify-center gap-1.5 sm:gap-2 max-w-[95%] px-3 py-1.5 rounded-full bg-black/40 backdrop-blur-md border border-white/20 shadow-xl">
+                        <button onclick="setFeaturedSlide(0)" class="featured-tab px-3 sm:px-4 py-1 sm:py-1.5 rounded-full text-[10px] sm:text-xs font-bold transition-all bg-[#F38333] text-[#3D0E35] shadow-md" data-es="Bodas" data-en="Weddings" data-nl="Bruiloften">Bodas</button>
+                        <button onclick="setFeaturedSlide(1)" class="featured-tab px-3 sm:px-4 py-1 sm:py-1.5 rounded-full text-[10px] sm:text-xs font-bold transition-all bg-white/20 hover:bg-white/40 text-white" data-es="Familia" data-en="Family" data-nl="Familie">Familie</button>
+                        <button onclick="setFeaturedSlide(2)" class="featured-tab px-3 sm:px-4 py-1 sm:py-1.5 rounded-full text-[10px] sm:text-xs font-bold transition-all bg-white/20 hover:bg-white/40 text-white" data-es="Eventos" data-en="Events" data-nl="Evenementen">Eventos</button>
+                        <button onclick="setFeaturedSlide(3)" class="featured-tab px-3 sm:px-4 py-1 sm:py-1.5 rounded-full text-[10px] sm:text-xs font-bold transition-all bg-white/20 hover:bg-white/40 text-white" data-es="Videos para Marcas" data-en="Videos for Brands" data-nl="Video's voor Merken">Videos para Marcas</button>
+                    </div>
+
+                </div>
+            </div>
+
 <!-- EXPLORA LAS SECCIONES CON DEGRADADO -->
             <div class="py-10 px-4 max-w-7xl mx-auto my-6 rounded-3xl border border-[#E3D2EC]/80 shadow-sm" style="background-image: radial-gradient(circle at 50% 50%, #E3D2EC 0%, #F6F2F9 75%);">
                 <div class="max-w-7xl mx-auto">
