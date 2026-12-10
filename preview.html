@@ -642,18 +642,18 @@
                 </div>
             </div>
 
-                        <!-- FOTOGRAFÍA, VIDEO & MARCAS - MARCO GRANDE EXPANSIVO SLIDER -->
-            <div class="pt-2 pb-6 px-2 sm:px-4 max-w-7xl mx-auto">
-                <div id="featured-photo-frame" class="relative w-full h-[70vh] min-h-[520px] max-h-[700px] sm:h-[580px] md:h-[660px] rounded-3xl overflow-hidden border-2 border-[#E3D2EC] shadow-2xl group bg-[#3D0E35]" onmouseenter="pauseFeaturedSlider()" onmouseleave="startFeaturedSlider()">
+                        <!-- FOTOGRAFÍA, VIDEO & MARCAS - SECCIÓN IMPACTANTE A ANCHO COMPLETO (FULL-BLEED) -->
+            <div class="w-full py-2 sm:py-4 my-6 bg-[#3D0E35] border-y-2 border-[#E3D2EC]/30 shadow-2xl overflow-hidden relative">
+                <div id="featured-photo-frame" class="relative w-full h-[70vh] min-h-[520px] max-h-[720px] sm:h-[600px] md:h-[680px] overflow-hidden group bg-[#3D0E35]" onmouseenter="pauseFeaturedSlider()" onmouseleave="startFeaturedSlider()">
                     
                     <!-- ETIQUETA SUPERIOR Y BOTÓN DE ÁLBUMES INTEGRADOS EN LA FOTO -->
-                    <div class="absolute top-3 inset-x-3 sm:top-6 sm:inset-x-6 z-20 flex items-center justify-between gap-2">
-                        <span class="inline-flex items-center gap-1.5 sm:gap-2 bg-black/40 text-white font-black text-[11px] sm:text-sm px-3 sm:px-4 py-1.5 sm:py-2 rounded-2xl backdrop-blur-md border border-white/20 shadow-lg shrink min-w-0">
+                    <div class="absolute top-4 inset-x-4 sm:top-6 sm:inset-x-8 z-20 flex items-center justify-between gap-2">
+                        <span class="inline-flex items-center gap-1.5 sm:gap-2 bg-black/40 text-white font-black text-[11px] sm:text-sm px-3.5 sm:px-4 py-2 rounded-2xl backdrop-blur-md border border-white/20 shadow-lg shrink min-w-0">
                             <i class="fa-solid fa-camera text-xs text-[#D6248A]"></i>
                             <span class="truncate" data-es="Fotografía & Video" data-en="Photo & Video" data-nl="Fotografie & Video">Fotografía & Video</span>
                         </span>
 
-                        <button onclick="openAlbumCategory('main')" class="bg-white/20 hover:bg-white text-white hover:text-[#3D0E35] font-extrabold px-3 sm:px-5 py-1.5 sm:py-2 rounded-full text-[11px] sm:text-xs backdrop-blur-md transition-all border border-white/30 shadow-lg flex items-center gap-1.5 shrink-0">
+                        <button onclick="openAlbumCategory('main')" class="bg-white/20 hover:bg-white text-white hover:text-[#3D0E35] font-extrabold px-4 sm:px-6 py-2 rounded-full text-[11px] sm:text-xs backdrop-blur-md transition-all border border-white/30 shadow-lg flex items-center gap-1.5 shrink-0">
                             <span data-es="Ver Álbumes" data-en="View Albums" data-nl="Bekijk Albums">Ver Álbumes</span>
                             <i class="fa-solid fa-arrow-right text-xs"></i>
                         </button>
@@ -661,7 +661,7 @@
 
                     <!-- SLIDE 1: BODAS -->
                     <div class="featured-slide absolute inset-0 transition-opacity duration-700 ease-in-out opacity-100 z-10" data-slide="0">
-                        <div class="grid grid-cols-1 sm:grid-cols-3 w-full h-full gap-0.5 sm:gap-1 bg-[#3D0E35]">
+                        <div class="grid grid-cols-1 sm:grid-cols-3 w-full h-full gap-1 bg-[#3D0E35]">
                             <img src="assets/portfolio/bodas/bodas_01.jpg" alt="Bodas 1" class="w-full h-full object-cover object-[center_25%] group-hover:scale-105 transition duration-1000">
                             <img src="assets/portfolio/bodas/bodas_03.jpg" alt="Bodas 3" class="hidden sm:block w-full h-full object-cover object-[center_25%] group-hover:scale-105 transition duration-1000">
                             <img src="assets/portfolio/bodas/bodas_02.jpg" alt="Bodas 2" class="hidden sm:block w-full h-full object-cover object-[center_25%] group-hover:scale-105 transition duration-1000">
@@ -677,7 +677,7 @@
 
                     <!-- SLIDE 2: FAMILIA -->
                     <div class="featured-slide absolute inset-0 transition-opacity duration-700 ease-in-out opacity-0 z-0" data-slide="1">
-                        <div class="grid grid-cols-1 sm:grid-cols-3 w-full h-full gap-0.5 sm:gap-1 bg-[#3D0E35]">
+                        <div class="grid grid-cols-1 sm:grid-cols-3 w-full h-full gap-1 bg-[#3D0E35]">
                             <img src="assets/portfolio/familia/exterior/familia_01.jpg" alt="Familia 1" class="w-full h-full object-cover object-[center_25%] group-hover:scale-105 transition duration-1000">
                             <img src="assets/portfolio/familia/exterior/familia_02.jpg" alt="Familia 2" class="hidden sm:block w-full h-full object-cover object-[center_25%] group-hover:scale-105 transition duration-1000">
                             <img src="assets/portfolio/familia/exterior/familia_03.jpg" alt="Familia 3" class="hidden sm:block w-full h-full object-cover object-[center_25%] group-hover:scale-105 transition duration-1000">
@@ -693,7 +693,7 @@
 
                     <!-- SLIDE 3: EVENTOS -->
                     <div class="featured-slide absolute inset-0 transition-opacity duration-700 ease-in-out opacity-0 z-0" data-slide="2">
-                        <div class="grid grid-cols-1 sm:grid-cols-3 w-full h-full gap-0.5 sm:gap-1 bg-[#3D0E35]">
+                        <div class="grid grid-cols-1 sm:grid-cols-3 w-full h-full gap-1 bg-[#3D0E35]">
                             <img src="assets/portfolio/eventos/eventos_01.jpg" alt="Eventos 1" class="w-full h-full object-cover object-[center_25%] group-hover:scale-105 transition duration-1000">
                             <img src="assets/portfolio/eventos/eventos_02.jpg" alt="Eventos 2" class="hidden sm:block w-full h-full object-cover object-[center_25%] group-hover:scale-105 transition duration-1000">
                             <img src="assets/portfolio/eventos/eventos_03.jpg" alt="Eventos 3" class="hidden sm:block w-full h-full object-cover object-[center_25%] group-hover:scale-105 transition duration-1000">
@@ -709,7 +709,7 @@
 
                     <!-- SLIDE 4: VIDEOS PARA MARCAS -->
                     <div class="featured-slide absolute inset-0 transition-opacity duration-700 ease-in-out opacity-0 z-0" data-slide="3">
-                        <div class="grid grid-cols-1 sm:grid-cols-3 w-full h-full gap-0.5 sm:gap-1 bg-[#3D0E35]">
+                        <div class="grid grid-cols-1 sm:grid-cols-3 w-full h-full gap-1 bg-[#3D0E35]">
                             <img src="assets/portfolio/retratos/retratos_01.jpg" alt="Videos para Marcas 1" class="w-full h-full object-cover object-[center_25%] group-hover:scale-105 transition duration-1000">
                             <img src="assets/portfolio/retratos/retratos_02.jpg" alt="Videos para Marcas 2" class="hidden sm:block w-full h-full object-cover object-[center_25%] group-hover:scale-105 transition duration-1000">
                             <img src="assets/portfolio/retratos/retratos_03.jpg" alt="Videos para Marcas 3" class="hidden sm:block w-full h-full object-cover object-[center_25%] group-hover:scale-105 transition duration-1000">
@@ -724,14 +724,12 @@
                     </div>
 
                     <!-- BOTONES FLECHAS IZQUIERDA / DERECHA -->
-                    <button onclick="prevFeaturedSlide()" aria-label="Anterior" class="absolute left-3 sm:left-5 top-1/2 -translate-y-1/2 z-20 w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-black/30 hover:bg-white text-white hover:text-[#3D0E35] backdrop-blur-md transition-all flex items-center justify-center shadow-lg border border-white/20">
-                        <i class="fa-solid fa-chevron-left text-sm sm:text-base"></i>
+                    <button onclick="prevFeaturedSlide()" aria-label="Anterior" class="absolute left-4 sm:left-8 top-1/2 -translate-y-1/2 z-20 w-11 h-11 sm:w-12 sm:h-12 rounded-full bg-black/40 hover:bg-white text-white hover:text-[#3D0E35] backdrop-blur-md transition-all flex items-center justify-center shadow-xl border border-white/20">
+                        <i class="fa-solid fa-chevron-left text-base sm:text-lg"></i>
                     </button>
-                    <button onclick="nextFeaturedSlide()" aria-label="Siguiente" class="absolute right-3 sm:right-5 top-1/2 -translate-y-1/2 z-20 w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-black/30 hover:bg-white text-white hover:text-[#3D0E35] backdrop-blur-md transition-all flex items-center justify-center shadow-lg border border-white/20">
-                        <i class="fa-solid fa-chevron-right text-sm sm:text-base"></i>
+                    <button onclick="nextFeaturedSlide()" aria-label="Siguiente" class="absolute right-4 sm:right-8 top-1/2 -translate-y-1/2 z-20 w-11 h-11 sm:w-12 sm:h-12 rounded-full bg-black/40 hover:bg-white text-white hover:text-[#3D0E35] backdrop-blur-md transition-all flex items-center justify-center shadow-xl border border-white/20">
+                        <i class="fa-solid fa-chevron-right text-base sm:text-lg"></i>
                     </button>
-
-
 
                 </div>
             </div>
