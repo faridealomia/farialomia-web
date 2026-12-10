@@ -783,7 +783,7 @@
 
             <!-- FOTOGRAFÍA, VIDEO & MARCAS - BANDA COMPLETA A PANTALLA SIN BORDES REDONDEADOS -->
             <div class="w-full my-0">
-                <div id="featured-photo-frame" class="relative w-full h-[65vh] min-h-[480px] max-h-[650px] sm:h-[560px] md:h-[620px] overflow-hidden shadow-md group bg-[#3D0E35] border-b border-[#E3D2EC]" onmouseenter="pauseFeaturedSlider()" onmouseleave="startFeaturedSlider()">
+                <div id="featured-photo-frame" class="relative w-full h-[75vh] min-h-[520px] sm:h-[560px] md:h-[620px] overflow-hidden shadow-md group bg-[#3D0E35] border-b border-[#E3D2EC]" onmouseenter="pauseFeaturedSlider()" onmouseleave="startFeaturedSlider()">
                     
                     <!-- ETIQUETA SUPERIOR Y BOTÓN DE ÁLBUMES INTEGRADOS EN LA FOTO -->
                     <div class="absolute top-4 inset-x-4 sm:top-6 inset-x-4 max-w-7xl mx-auto px-4 sm:px-8 z-20 flex items-center justify-between gap-2">
@@ -862,19 +862,19 @@
                     </div>
 
                     <!-- BOTONES FLECHAS IZQUIERDA / DERECHA -->
-                    <button onclick="prevFeaturedSlide()" aria-label="Anterior" class="absolute left-4 sm:left-8 top-1/2 -translate-y-1/2 z-20 w-11 h-11 sm:w-12 sm:h-12 rounded-full bg-black/40 hover:bg-white text-white hover:text-[#3D0E35] backdrop-blur-md transition-all flex items-center justify-center shadow-xl border border-white/20">
-                        <i class="fa-solid fa-chevron-left text-base sm:text-lg"></i>
+                    <button onclick="prevFeaturedSlide()" aria-label="Anterior" class="absolute left-2 sm:left-8 top-1/2 -translate-y-1/2 z-20 w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-black/40 hover:bg-white text-white hover:text-[#3D0E35] backdrop-blur-md transition-all flex items-center justify-center shadow-xl border border-white/20">
+                        <i class="fa-solid fa-chevron-left text-sm sm:text-lg"></i>
                     </button>
-                    <button onclick="nextFeaturedSlide()" aria-label="Siguiente" class="absolute right-4 sm:right-8 top-1/2 -translate-y-1/2 z-20 w-11 h-11 sm:w-12 sm:h-12 rounded-full bg-black/40 hover:bg-white text-white hover:text-[#3D0E35] backdrop-blur-md transition-all flex items-center justify-center shadow-xl border border-white/20">
-                        <i class="fa-solid fa-chevron-right text-base sm:text-lg"></i>
+                    <button onclick="nextFeaturedSlide()" aria-label="Siguiente" class="absolute right-2 sm:right-8 top-1/2 -translate-y-1/2 z-20 w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-black/40 hover:bg-white text-white hover:text-[#3D0E35] backdrop-blur-md transition-all flex items-center justify-center shadow-xl border border-white/20">
+                        <i class="fa-solid fa-chevron-right text-sm sm:text-lg"></i>
                     </button>
 
                     <!-- BARRA DE PÍLDORAS NAVEGADORAS EN LA PARTE INFERIOR -->
-                    <div class="absolute bottom-4 left-1/2 -translate-x-1/2 z-20 flex flex-wrap items-center justify-center gap-1.5 sm:gap-2 max-w-[95%] px-3 py-1.5 rounded-full bg-black/40 backdrop-blur-md border border-white/20 shadow-xl">
-                        <button onclick="setFeaturedSlide(0)" class="featured-tab px-3 sm:px-4 py-1 sm:py-1.5 rounded-full text-[10px] sm:text-xs font-bold transition-all bg-[#F38333] text-[#3D0E35] shadow-md" data-es="Bodas" data-en="Weddings" data-nl="Bruiloften">Bodas</button>
-                        <button onclick="setFeaturedSlide(1)" class="featured-tab px-3 sm:px-4 py-1 sm:py-1.5 rounded-full text-[10px] sm:text-xs font-bold transition-all bg-white/20 hover:bg-white/40 text-white" data-es="Familia" data-en="Family" data-nl="Familie">Familie</button>
-                        <button onclick="setFeaturedSlide(2)" class="featured-tab px-3 sm:px-4 py-1 sm:py-1.5 rounded-full text-[10px] sm:text-xs font-bold transition-all bg-white/20 hover:bg-white/40 text-white" data-es="Eventos" data-en="Events" data-nl="Evenementen">Eventos</button>
-                        <button onclick="setFeaturedSlide(3)" class="featured-tab px-3 sm:px-4 py-1 sm:py-1.5 rounded-full text-[10px] sm:text-xs font-bold transition-all bg-white/20 hover:bg-white/40 text-white" data-es="Videos para Marcas" data-en="Videos for Brands" data-nl="Video's voor Merken">Videos para Marcas</button>
+                    <div class="absolute bottom-4 left-1/2 -translate-x-1/2 z-20 flex items-center gap-1.5 max-w-[92vw] overflow-x-auto no-scrollbar whitespace-nowrap px-3 py-1.5 rounded-full bg-black/40 backdrop-blur-md border border-white/20 shadow-xl">
+                        <button onclick="setFeaturedSlide(0)" class="featured-tab shrink-0 whitespace-nowrap px-2.5 sm:px-4 py-1 sm:py-1.5 rounded-full text-[10px] sm:text-xs font-bold transition-all bg-[#F38333] text-[#3D0E35] shadow-md" data-es="Bodas" data-en="Weddings" data-nl="Bruiloften">Bodas</button>
+                        <button onclick="setFeaturedSlide(1)" class="featured-tab shrink-0 whitespace-nowrap px-2.5 sm:px-4 py-1 sm:py-1.5 rounded-full text-[10px] sm:text-xs font-bold transition-all bg-white/20 hover:bg-white/40 text-white" data-es="Familia" data-en="Family" data-nl="Familie">Familie</button>
+                        <button onclick="setFeaturedSlide(2)" class="featured-tab shrink-0 whitespace-nowrap px-2.5 sm:px-4 py-1 sm:py-1.5 rounded-full text-[10px] sm:text-xs font-bold transition-all bg-white/20 hover:bg-white/40 text-white" data-es="Eventos" data-en="Events" data-nl="Evenementen">Eventos</button>
+                        <button onclick="setFeaturedSlide(3)" class="featured-tab shrink-0 whitespace-nowrap px-2.5 sm:px-4 py-1 sm:py-1.5 rounded-full text-[10px] sm:text-xs font-bold transition-all bg-white/20 hover:bg-white/40 text-white" data-es="Videos para Marcas" data-en="Videos for Brands" data-nl="Video's voor Merken">Videos para Marcas</button>
                     </div>
 
                 </div>
