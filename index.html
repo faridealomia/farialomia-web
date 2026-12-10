@@ -2608,28 +2608,26 @@
         }
 
         function renderVideoCardHTML(videoId, title, tag, description, themeColor = '#0F172A') {
-            const buttonBg = themeColor === '#3D0E35' ? 'bg-[#D6248A]/10' : 'bg-[#F1F5F9]';
-            const thumbnail = `https://img.youtube.com/vi/${videoId}/hqdefault.jpg`;
+            const thumbnail = `https://img.youtube.com/vi/${videoId}/maxresdefault.jpg`;
+            const fallbackThumb = `https://img.youtube.com/vi/${videoId}/mqdefault.jpg`;
             
             return `
-            <div class="bg-white rounded-2xl border border-[#E3D2EC] overflow-hidden shadow-sm hover:shadow-md transition group flex-shrink-0 w-[280px] sm:w-[330px] flex flex-col justify-between">
-                <div>
-                    <div class="aspect-video w-full bg-[#E3D2EC]/30 relative overflow-hidden flex items-center justify-center cursor-pointer" onclick="playInlineVideo(this, '${videoId}')">
-                        <img src="${thumbnail}" alt="${escapeHtml(title)}" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
-                        <div class="absolute inset-0 bg-[#3D0E35]/35 flex items-center justify-center">
-                            <div class="w-12 h-12 ${buttonBg} text-[#3D0E35] rounded-full flex items-center justify-center text-lg shadow-xl group-hover:scale-110 transition">
-                                <i class="fa-solid fa-play ml-0.5"></i>
-                            </div>
+            <div class="group cursor-pointer flex flex-col space-y-2 flex-shrink-0 w-[280px] sm:w-[320px] snap-start" onclick="playInlineVideo(this.querySelector('.aspect-video'), '${videoId}')">
+                <div class="aspect-video w-full bg-[#3D0E35]/10 rounded-2xl sm:rounded-3xl overflow-hidden relative shadow-md group-hover:shadow-xl transition-all duration-300 border border-[#E3D2EC]">
+                    <img src="${thumbnail}" onerror="this.onerror=null;this.src='${fallbackThumb}'" alt="${escapeHtml(title)}" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                    <div class="absolute inset-0 bg-[#3D0E35]/25 group-hover:bg-[#3D0E35]/40 transition flex items-center justify-center">
+                        <div class="w-10 h-10 sm:w-12 sm:h-12 bg-white/95 group-hover:bg-white text-[#D6248A] rounded-full flex items-center justify-center shadow-xl group-hover:scale-110 transition">
+                            <i class="fa-solid fa-play ml-0.5 text-xs sm:text-base"></i>
                         </div>
                     </div>
-                    <div class="p-4">
-                        <h4 class="text-sm font-bold text-[#3D0E35] line-clamp-2">${escapeHtml(title)}</h4>
-                    </div>
                 </div>
-                <div class="px-4 pb-4">
-                    <button onclick="playInlineVideo(this.parentElement.parentElement.querySelector('.aspect-video'), '${videoId}')" class="text-xs font-bold text-[${themeColor}] hover:opacity-80 flex items-center gap-1">
-                        <i class="fa-solid fa-circle-play text-[#3D0E35]"></i> <span>Reproducir directamente aquí ▶</span>
-                    </button>
+                <div class="px-0.5">
+                    <h4 class="text-xs sm:text-sm font-black uppercase tracking-tight text-[#3D0E35] line-clamp-1 group-hover:text-[#D6248A] transition-colors">
+                        ${escapeHtml(title)}
+                    </h4>
+                    <p class="text-[10px] sm:text-xs font-bold uppercase tracking-wider text-[#3D0E35]/60">
+                        Reproducir directamente aquí ▶
+                    </p>
                 </div>
             </div>
             `;
