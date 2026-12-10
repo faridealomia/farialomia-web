@@ -611,7 +611,7 @@
                 </div>
             </div>
 
-            <!-- FOTOGRAFÍA, VIDEO & CONTENIDO DE MARCA EN LA PÁGINA PRINCIPAL -->
+                        <!-- FOTOGRAFÍA, VIDEO & MARCAS - MARCO GRANDE FEATURED SLIDER -->
             <div class="pt-2 pb-6 px-4 max-w-7xl mx-auto space-y-3">
                 <div class="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 border-b border-[#D6248A]/15 pb-2">
                     <div>
@@ -622,99 +622,91 @@
                     </div>
                     <div class="flex items-center gap-3 w-full sm:w-auto justify-end">
                         <button onclick="showSection('portafolio')" class="btn-gradient-cta hover:opacity-90 font-extrabold px-5 py-2 rounded-full text-xs shadow-md transition flex items-center gap-2 transform hover:-translate-y-0.5">
-                            <span data-es="Ver Álbumes" data-en="View Albums" data-nl="Bekijk Albums">Ver Álbumes</span>
+                            <span data-es="Ver Todos los Álbumes" data-en="View All Albums" data-nl="Bekijk Alle Albums">Ver Todos los Álbumes</span>
                             <i class="fa-solid fa-arrow-right text-[#3D0E35] text-xs"></i>
                         </button>
                     </div>
                 </div>
 
-                <!-- CARRUSEL SLIDER FOTOGRAFÍA -->
-                <div id="inicio-foto-carousel" class="flex flex-nowrap gap-5 overflow-x-auto scroll-smooth py-2 px-1 no-scrollbar">
+                <!-- MARCO GRANDE FEATURED SLIDER AUTO-PLAY 3S -->
+                <div id="featured-photo-frame" class="relative w-full h-[380px] sm:h-[460px] md:h-[520px] rounded-3xl overflow-hidden border-2 border-[#E3D2EC] shadow-2xl group bg-[#3D0E35]" onmouseenter="pauseFeaturedSlider()" onmouseleave="startFeaturedSlider()">
                     
-                    <!-- TARJETA 1: BODA (PRIMERO) -->
-                    <div onclick="showSection('portafolio')" class="bg-white rounded-2xl border border-[#E3D2EC] hover:border-[#D6248A] overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 group flex-shrink-0 w-[260px] sm:w-[300px] flex flex-col justify-between cursor-pointer transform hover:-translate-y-1.5">
-                        <div>
-                            <div class="aspect-[4/3] w-full bg-[#E3D2EC]/30 relative overflow-hidden">
-                                <img src="assets/portfolio/bodas/bodas_01.jpg" alt="Boda" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
-                                <div class="absolute inset-0 bg-gradient-to-t from-[#3D0E35]/80 via-transparent to-transparent flex items-end p-3.5">
-                                    <span class="text-xs font-extrabold text-white bg-[#3D0E35]/90 backdrop-blur-md px-3.5 py-1.5 rounded-full border border-white/30 shadow-md" data-es="Boda" data-en="Weddings" data-nl="Bruiloften">Boda</span>
-                                </div>
-                            </div>
-                            <div class="p-4">
-                                <h4 class="text-sm font-bold text-[#3D0E35] group-hover:text-[#3D0E35] transition-colors" data-es="Sesiones de Boda & Parejas" data-en="Wedding & Couple Sessions" data-nl="Bruiloft & Koppels Sessies">Sesiones de Boda & Parejas</h4>
-                                <p class="text-xs text-[#3D0E35]/70 font-medium mt-1" data-es="Capturando momentos mágicos y auténticos en Holanda." data-en="Capturing magical, authentic moments in Netherlands." data-nl="Leg magische, authentieke momenten vast in Nederland.">Capturando momentos mágicos y auténticos en Holanda.</p>
-                            </div>
-                        </div>
-                        <div class="px-4 pb-4 pt-1 border-t border-[#E3D2EC]/50 flex items-center justify-between text-xs font-extrabold text-[#3D0E35]">
-                            <span data-es="Ver Álbumes →" data-en="View Albums →" data-nl="Bekijk Albums →">Ver Álbumes →</span>
-                            <i class="fa-solid fa-chevron-right text-xs text-[#3D0E35] group-hover:translate-x-1 transition"></i>
+                    <!-- SLIDE 1: BODAS -->
+                    <div class="featured-slide absolute inset-0 transition-opacity duration-700 ease-in-out opacity-100 z-10" data-slide="0">
+                        <img src="assets/portfolio/bodas/bodas_01.jpg" alt="Bodas & Parejas" class="w-full h-full object-cover group-hover:scale-105 transition duration-1000">
+                        <div class="absolute inset-0 bg-gradient-to-t from-[#3D0E35]/90 via-[#3D0E35]/40 to-[#3D0E35]/20 flex flex-col items-center justify-center p-6 text-center">
+                            <span class="px-4 py-1 rounded-full bg-[#D6248A]/30 text-white border border-white/30 text-xs font-black uppercase tracking-widest mb-3 backdrop-blur-md" data-es="Fotografía Editorial & Emocional" data-en="Editorial & Emotional Photography" data-nl="Editoriale & Emotionele Fotografie">Fotografía Editorial & Emocional</span>
+                            <h3 class="text-3xl sm:text-5xl md:text-6xl font-serif font-black text-white drop-shadow-lg tracking-tight mb-2" data-es="Bodas" data-en="Weddings" data-nl="Bruiloften">Bodas</h3>
+                            <p class="text-xs sm:text-sm md:text-base text-white/90 max-w-xl font-medium drop-shadow mb-6" data-es="Sesiones de Boda & Parejas capturando momentos mágicos y auténticos en Holanda." data-en="Wedding & Couple sessions capturing magical, authentic moments in the Netherlands." data-nl="Bruiloft- & koppelsessies die magische momenten vastleggen in Nederland.">Sesiones de Boda & Parejas capturando momentos mágicos y auténticos en Holanda.</p>
+                            <button onclick="showSection('portafolio'); selectPhotoService('Sesiones de Boda & Parejas');" class="bg-[#F38333] hover:bg-[#E07224] text-[#3D0E35] font-extrabold px-8 py-3.5 rounded-full text-xs sm:text-sm shadow-2xl shadow-[#F38333]/50 transition transform hover:scale-105 inline-flex items-center gap-2 border border-white/20">
+                                <span data-es="Ver Álbum de Bodas" data-en="View Wedding Album" data-nl="Bekijk Bruiloft Album">Ver Álbum de Bodas</span>
+                                <i class="fa-solid fa-arrow-right text-xs"></i>
+                            </button>
                         </div>
                     </div>
 
-                    <!-- TARJETA 2: FAMILIA (SEGUNDO) -->
-                    <div onclick="showSection('portafolio')" class="bg-white rounded-2xl border border-[#E3D2EC] hover:border-[#D6248A] overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 group flex-shrink-0 w-[260px] sm:w-[300px] flex flex-col justify-between cursor-pointer transform hover:-translate-y-1.5">
-                        <div>
-                            <div class="aspect-[4/3] w-full bg-[#E3D2EC]/30 relative overflow-hidden">
-                                <img src="assets/portfolio/familia/exterior/familia_01.jpg" alt="Familia" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
-                                <div class="absolute inset-0 bg-gradient-to-t from-[#3D0E35]/80 via-transparent to-transparent flex items-end p-3.5">
-                                    <span class="text-xs font-extrabold text-white bg-[#3D0E35]/90 backdrop-blur-md px-3.5 py-1.5 rounded-full border border-white/30 shadow-md" data-es="Familia" data-en="Family" data-nl="Familie">Familia</span>
-                                </div>
-                            </div>
-                            <div class="p-4">
-                                <h4 class="text-sm font-bold text-[#3D0E35] group-hover:text-[#3D0E35] transition-colors" data-es="Sesiones Familiares & Maternidad" data-en="Family & Maternity Sessions" data-nl="Familie & Zwangerschap Sessies">Sesiones Familiares & Maternidad</h4>
-                                <p class="text-xs text-[#3D0E35]/70 font-medium mt-1" data-es="Recuerdos familiares llenos de calidez y vida." data-en="Warm, lively family memories." data-nl="Warme, levendige familieherinneringen.">Recuerdos familiares llenos de calidez y vida.</p>
-                            </div>
-                        </div>
-                        <div class="px-4 pb-4 pt-1 border-t border-[#E3D2EC]/50 flex items-center justify-between text-xs font-extrabold text-[#3D0E35]">
-                            <span data-es="Ver Álbumes →" data-en="View Albums →" data-nl="Bekijk Albums →">Ver Álbumes →</span>
-                            <i class="fa-solid fa-chevron-right text-xs text-[#3D0E35] group-hover:translate-x-1 transition"></i>
+                    <!-- SLIDE 2: FAMILIA -->
+                    <div class="featured-slide absolute inset-0 transition-opacity duration-700 ease-in-out opacity-0 z-0" data-slide="1">
+                        <img src="assets/portfolio/familia/exterior/familia_01.jpg" alt="Familia & Maternidad" class="w-full h-full object-cover group-hover:scale-105 transition duration-1000">
+                        <div class="absolute inset-0 bg-gradient-to-t from-[#3D0E35]/90 via-[#3D0E35]/40 to-[#3D0E35]/20 flex flex-col items-center justify-center p-6 text-center">
+                            <span class="px-4 py-1 rounded-full bg-[#D6248A]/30 text-white border border-white/30 text-xs font-black uppercase tracking-widest mb-3 backdrop-blur-md" data-es="Recuerdos para Siempre" data-en="Memories Forever" data-nl="Herinneringen voor Altijd">Recuerdos para Siempre</span>
+                            <h3 class="text-3xl sm:text-5xl md:text-6xl font-serif font-black text-white drop-shadow-lg tracking-tight mb-2" data-es="Familia" data-en="Family" data-nl="Familie">Familia</h3>
+                            <p class="text-xs sm:text-sm md:text-base text-white/90 max-w-xl font-medium drop-shadow mb-6" data-es="Sesiones Familiares & Maternidad llenas de calidez, espontaneidad y vida." data-en="Family & Maternity sessions full of warmth, spontaneity, and life." data-nl="Familie- & zwangerschapssessies vol warmte, spontaniteit en leven.">Sesiones Familiares & Maternidad llenas de calidez, espontaneidad y vida.</p>
+                            <button onclick="showSection('portafolio'); selectPhotoService('Sesiones Familiares & Maternidad');" class="bg-[#F38333] hover:bg-[#E07224] text-[#3D0E35] font-extrabold px-8 py-3.5 rounded-full text-xs sm:text-sm shadow-2xl shadow-[#F38333]/50 transition transform hover:scale-105 inline-flex items-center gap-2 border border-white/20">
+                                <span data-es="Ver Álbum Familiar" data-en="View Family Album" data-nl="Bekijk Familie Album">Ver Álbum Familiar</span>
+                                <i class="fa-solid fa-arrow-right text-xs"></i>
+                            </button>
                         </div>
                     </div>
 
-                    <!-- TARJETA 3: EVENTOS (TERCERO) -->
-                    <div onclick="showSection('portafolio')" class="bg-white rounded-2xl border border-[#E3D2EC] hover:border-[#D6248A] overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 group flex-shrink-0 w-[260px] sm:w-[300px] flex flex-col justify-between cursor-pointer transform hover:-translate-y-1.5">
-                        <div>
-                            <div class="aspect-[4/3] w-full bg-[#E3D2EC]/30 relative overflow-hidden">
-                                <img src="assets/portfolio/eventos/eventos_01.jpg" alt="Eventos" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
-                                <div class="absolute inset-0 bg-gradient-to-t from-[#3D0E35]/80 via-transparent to-transparent flex items-end p-3.5">
-                                    <span class="text-xs font-extrabold text-white bg-[#3D0E35]/90 backdrop-blur-md px-3.5 py-1.5 rounded-full border border-white/30 shadow-md" data-es="Eventos" data-en="Events" data-nl="Evenementen">Eventos</span>
-                                </div>
-                            </div>
-                            <div class="p-4">
-                                <h4 class="text-sm font-bold text-[#3D0E35] group-hover:text-[#3D0E35] transition-colors" data-es="Cobertura de Eventos Especiales" data-en="Special Event Coverage" data-nl="Speciale Evenementen Dekking">Cobertura de Eventos Especiales</h4>
-                                <p class="text-xs text-[#3D0E35]/70 font-medium mt-1" data-es="Celebraciones, reuniones y eventos memorables." data-en="Celebrations, gatherings, and memorable events." data-nl="Vieringen, bijeenkomsten en gedenkwaardige evenementen.">Celebraciones, reuniones y eventos memorables.</p>
-                            </div>
-                        </div>
-                        <div class="px-4 pb-4 pt-1 border-t border-[#E3D2EC]/50 flex items-center justify-between text-xs font-extrabold text-[#3D0E35]">
-                            <span data-es="Ver Álbumes →" data-en="View Albums →" data-nl="Bekijk Albums →">Ver Álbumes →</span>
-                            <i class="fa-solid fa-chevron-right text-xs text-[#3D0E35] group-hover:translate-x-1 transition"></i>
+                    <!-- SLIDE 3: EVENTOS -->
+                    <div class="featured-slide absolute inset-0 transition-opacity duration-700 ease-in-out opacity-0 z-0" data-slide="2">
+                        <img src="assets/portfolio/eventos/eventos_01.jpg" alt="Eventos Especiales" class="w-full h-full object-cover group-hover:scale-105 transition duration-1000">
+                        <div class="absolute inset-0 bg-gradient-to-t from-[#3D0E35]/90 via-[#3D0E35]/40 to-[#3D0E35]/20 flex flex-col items-center justify-center p-6 text-center">
+                            <span class="px-4 py-1 rounded-full bg-[#D6248A]/30 text-white border border-white/30 text-xs font-black uppercase tracking-widest mb-3 backdrop-blur-md" data-es="Cobertura Documental" data-en="Documentary Coverage" data-nl="Documentaire Dekking">Cobertura Documental</span>
+                            <h3 class="text-3xl sm:text-5xl md:text-6xl font-serif font-black text-white drop-shadow-lg tracking-tight mb-2" data-es="Eventos" data-en="Events" data-nl="Evenementen">Eventos</h3>
+                            <p class="text-xs sm:text-sm md:text-base text-white/90 max-w-xl font-medium drop-shadow mb-6" data-es="Cobertura de celebraciones, conciertos y momentos únicos memorables." data-en="Coverage of celebrations, concerts, and unique memorable moments." data-nl="Verslaggeving van feesten, concerten en unieke gedenkwaardige momenten.">Cobertura de celebraciones, conciertos y momentos únicos memorables.</p>
+                            <button onclick="showSection('portafolio'); selectPhotoService('Cobertura de Eventos Especiales');" class="bg-[#F38333] hover:bg-[#E07224] text-[#3D0E35] font-extrabold px-8 py-3.5 rounded-full text-xs sm:text-sm shadow-2xl shadow-[#F38333]/50 transition transform hover:scale-105 inline-flex items-center gap-2 border border-white/20">
+                                <span data-es="Ver Álbum de Eventos" data-en="View Events Album" data-nl="Bekijk Evenementen Album">Ver Álbum de Eventos</span>
+                                <i class="fa-solid fa-arrow-right text-xs"></i>
+                            </button>
                         </div>
                     </div>
 
-                    <!-- TARJETA 4: PRODUCCIÓN AUDIOVISUAL & MARCAS (ÚLTIMO) -->
-                    <div onclick="showSection('portafolio')" class="bg-white rounded-2xl border border-[#E3D2EC] hover:border-[#D6248A] overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 group flex-shrink-0 w-[260px] sm:w-[300px] flex flex-col justify-between cursor-pointer transform hover:-translate-y-1.5">
-                        <div>
-                            <div class="aspect-[4/3] w-full bg-[#E3D2EC]/30 relative overflow-hidden">
-                                <img src="assets/portfolio/retratos/retratos_01.jpg" alt="Producción Audiovisual & Marcas" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
-                                <div class="absolute inset-0 bg-gradient-to-t from-[#3D0E35]/80 via-transparent to-transparent flex items-end p-3.5">
-                                    <span class="text-xs font-extrabold text-white bg-[#3D0E35]/90 backdrop-blur-md px-3.5 py-1.5 rounded-full border border-white/30 shadow-md" data-es="Producción Audiovisual & Marcas" data-en="Audiovisual Production & Brands" data-nl="Audiovisuele Productie & Merken">Producción Audiovisual & Marcas</span>
-                                </div>
-                            </div>
-                            <div class="p-4">
-                                <h4 class="text-sm font-bold text-[#3D0E35] group-hover:text-[#3D0E35] transition-colors" data-es="Producción Audiovisual & Contenido" data-en="Audiovisual Production & Content" data-nl="Audiovisuele Productie & Content">Producción Audiovisual & Contenido</h4>
-                                <p class="text-xs text-[#3D0E35]/70 font-medium mt-1" data-es="Videos, retratos profesionales y contenido estratégico para marcas." data-en="Videos, professional portraits, and brand content." data-nl="Video's, professionele portretten en strategische merkcontent.">Videos, retratos profesionales y contenido estratégico para marcas.</p>
-                            </div>
+                    <!-- SLIDE 4: VIDEOS PARA MARCAS -->
+                    <div class="featured-slide absolute inset-0 transition-opacity duration-700 ease-in-out opacity-0 z-0" data-slide="3">
+                        <img src="assets/portfolio/retratos/retratos_01.jpg" alt="Videos para Marcas" class="w-full h-full object-cover group-hover:scale-105 transition duration-1000">
+                        <div class="absolute inset-0 bg-gradient-to-t from-[#3D0E35]/90 via-[#3D0E35]/40 to-[#3D0E35]/20 flex flex-col items-center justify-center p-6 text-center">
+                            <span class="px-4 py-1 rounded-full bg-[#D6248A]/30 text-white border border-white/30 text-xs font-black uppercase tracking-widest mb-3 backdrop-blur-md" data-es="Producción Audiovisual & Estrategia" data-en="Audiovisual & Strategy" data-nl="Audiovisueel & Strategie">Producción Audiovisual & Estrategia</span>
+                            <h3 class="text-3xl sm:text-5xl md:text-6xl font-serif font-black text-white drop-shadow-lg tracking-tight mb-2" data-es="Videos para Marcas" data-en="Videos for Brands" data-nl="Video's voor Merken">Videos para Marcas</h3>
+                            <p class="text-xs sm:text-sm md:text-base text-white/90 max-w-xl font-medium drop-shadow mb-6" data-es="Retratos profesionales, contenido en video y narrativa visual con identidad." data-en="Professional portraits, video content, and visual narrative with identity." data-nl="Professionele portretten, videocontent en visuele narratieve met identiteit.">Retratos profesionales, contenido en video y narrativa visual con identidad.</p>
+                            <button onclick="showSection('portafolio'); selectPhotoService('Producción Audiovisual & Marcas');" class="bg-[#F38333] hover:bg-[#E07224] text-[#3D0E35] font-extrabold px-8 py-3.5 rounded-full text-xs sm:text-sm shadow-2xl shadow-[#F38333]/50 transition transform hover:scale-105 inline-flex items-center gap-2 border border-white/20">
+                                <span data-es="Ver Álbum para Marcas" data-en="View Brand Album" data-nl="Bekijk Merken Album">Ver Álbum para Marcas</span>
+                                <i class="fa-solid fa-arrow-right text-xs"></i>
+                            </button>
                         </div>
-                        <div class="px-4 pb-4 pt-1 border-t border-[#E3D2EC]/50 flex items-center justify-between text-xs font-extrabold text-[#3D0E35]">
-                            <span data-es="Ver Álbumes →" data-en="View Albums →" data-nl="Bekijk Albums →">Ver Álbumes →</span>
-                            <i class="fa-solid fa-chevron-right text-xs text-[#3D0E35] group-hover:translate-x-1 transition"></i>
-                        </div>
+                    </div>
+
+                    <!-- BOTONES FLECHAS IZQUIERDA / DERECHA -->
+                    <button onclick="prevFeaturedSlide()" aria-label="Anterior" class="absolute left-3 sm:left-5 top-1/2 -translate-y-1/2 z-20 w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-black/30 hover:bg-white text-white hover:text-[#3D0E35] backdrop-blur-md transition-all flex items-center justify-center shadow-lg border border-white/20">
+                        <i class="fa-solid fa-chevron-left text-sm sm:text-base"></i>
+                    </button>
+                    <button onclick="nextFeaturedSlide()" aria-label="Siguiente" class="absolute right-3 sm:right-5 top-1/2 -translate-y-1/2 z-20 w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-black/30 hover:bg-white text-white hover:text-[#3D0E35] backdrop-blur-md transition-all flex items-center justify-center shadow-lg border border-white/20">
+                        <i class="fa-solid fa-chevron-right text-sm sm:text-base"></i>
+                    </button>
+
+                    <!-- BARRA DE PÍLDORAS NAVEGADORAS EN LA PARTE INFERIOR -->
+                    <div class="absolute bottom-4 left-1/2 -translate-x-1/2 z-20 flex flex-wrap items-center justify-center gap-1.5 sm:gap-2 max-w-[95%] px-3 py-1.5 rounded-full bg-black/40 backdrop-blur-md border border-white/20 shadow-xl">
+                        <button onclick="setFeaturedSlide(0)" class="featured-tab px-3 sm:px-4 py-1 sm:py-1.5 rounded-full text-[10px] sm:text-xs font-bold transition-all bg-[#F38333] text-[#3D0E35] shadow-md" data-es="Bodas" data-en="Weddings" data-nl="Bruiloften">Bodas</button>
+                        <button onclick="setFeaturedSlide(1)" class="featured-tab px-3 sm:px-4 py-1 sm:py-1.5 rounded-full text-[10px] sm:text-xs font-bold transition-all bg-white/20 hover:bg-white/40 text-white" data-es="Familia" data-en="Family" data-nl="Familie">Familia</button>
+                        <button onclick="setFeaturedSlide(2)" class="featured-tab px-3 sm:px-4 py-1 sm:py-1.5 rounded-full text-[10px] sm:text-xs font-bold transition-all bg-white/20 hover:bg-white/40 text-white" data-es="Eventos" data-en="Events" data-nl="Evenementen">Eventos</button>
+                        <button onclick="setFeaturedSlide(3)" class="featured-tab px-3 sm:px-4 py-1 sm:py-1.5 rounded-full text-[10px] sm:text-xs font-bold transition-all bg-white/20 hover:bg-white/40 text-white" data-es="Videos para Marcas" data-en="Videos for Brands" data-nl="Video's voor Merken">Videos para Marcas</button>
                     </div>
 
                 </div>
             </div>
 
-            <!-- EXPLORA LAS SECCIONES RE DISEÑADO Y MÁS ATRACTIVO -->
+<!-- EXPLORA LAS SECCIONES RE DISEÑADO Y MÁS ATRACTIVO -->
             <div class="py-8 px-4 max-w-7xl mx-auto space-y-6">
                 <div class="max-w-7xl mx-auto">
                     <div class="text-center max-w-2xl mx-auto mb-6 space-y-1">
@@ -2805,7 +2797,61 @@
           }
         });
       }
-    </script>
+    
+        // FEATURED PHOTO FRAME AUTO-SLIDER (3 SECONDS)
+        let featuredCurrentSlide = 0;
+        let featuredSlideTimer = null;
+        const TOTAL_FEATURED_SLIDES = 4;
+
+        function setFeaturedSlide(index) {
+            featuredCurrentSlide = index;
+            const slides = document.querySelectorAll('.featured-slide');
+            const tabs = document.querySelectorAll('.featured-tab');
+
+            slides.forEach((slide, i) => {
+                if (i === index) {
+                    slide.classList.remove('opacity-0', 'z-0');
+                    slide.classList.add('opacity-100', 'z-10');
+                } else {
+                    slide.classList.remove('opacity-100', 'z-10');
+                    slide.classList.add('opacity-0', 'z-0');
+                }
+            });
+
+            tabs.forEach((tab, i) => {
+                if (i === index) {
+                    tab.className = 'featured-tab px-3 sm:px-4 py-1 sm:py-1.5 rounded-full text-[10px] sm:text-xs font-bold transition-all bg-[#F38333] text-[#3D0E35] shadow-md';
+                } else {
+                    tab.className = 'featured-tab px-3 sm:px-4 py-1 sm:py-1.5 rounded-full text-[10px] sm:text-xs font-bold transition-all bg-white/20 hover:bg-white/40 text-white';
+                }
+            });
+        }
+
+        function nextFeaturedSlide() {
+            let nextIndex = (featuredCurrentSlide + 1) % TOTAL_FEATURED_SLIDES;
+            setFeaturedSlide(nextIndex);
+        }
+
+        function prevFeaturedSlide() {
+            let prevIndex = (featuredCurrentSlide - 1 + TOTAL_FEATURED_SLIDES) % TOTAL_FEATURED_SLIDES;
+            setFeaturedSlide(prevIndex);
+        }
+
+        function startFeaturedSlider() {
+            if (featuredSlideTimer) clearInterval(featuredSlideTimer);
+            featuredSlideTimer = setInterval(() => {
+                nextFeaturedSlide();
+            }, 3000); // 3 seconds
+        }
+
+        function pauseFeaturedSlider() {
+            if (featuredSlideTimer) clearInterval(featuredSlideTimer);
+        }
+
+        document.addEventListener('DOMContentLoaded', () => {
+            startFeaturedSlider();
+        });
+</script>
 
 
     
