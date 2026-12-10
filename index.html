@@ -326,42 +326,45 @@
                 <div class="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-8 md:gap-12 items-center relative z-10">
                     
                     <!-- LADO IZQUIERDO: TEXTO Y BOTONES -->
-                    <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
-                        <!-- BADGE CON ACENTO AZUL SECUNDARIO #1A94F8 -->
-                        <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white border border-[#ECE7FA] text-[#3D1226] text-xs font-bold uppercase tracking-widest shadow-sm">
-                            <span class="w-2.5 h-2.5 rounded-full bg-[#1A94F8]"></span>
-                            <span data-es="CREA • INSPIRA • TRANSFORMA" data-en="CREATE • INSPIRE • TRANSFORM" data-nl="CREËER • INSPIREER • TRANSFORMEER">CREA • INSPIRA • TRANSFORMA</span>
-                        </div>
-
-                        <!-- TITULAR Y TAGLINE -->
-                        <div class="space-y-3">
-                            <h1 class="text-5xl sm:text-6xl md:text-7xl font-extrabold tracking-tight text-[#3D1226] leading-none">
-                                FARI ALOMIA
-                            </h1>
-                            <p class="text-xs sm:text-sm md:text-base font-extrabold uppercase tracking-wider text-[#3D1226]" data-es="Cantautora • Administradora • Fotógrafa" data-en="Singer-Songwriter • Business Admin • Photographer" data-nl="Singer-Songwriter • Bedrijfskundige • Fotograaf">
-                                Cantautora • Administradora • Fotógrafa
-                            </p>
-                        </div>
+                    <div class="lg:col-span-7 space-y-5 text-center lg:text-left">
+                        
+                        <!-- SUBTÍTULO SUPERIOR EN MAGENTA -->
+                        <p class="text-xs sm:text-sm font-black uppercase tracking-widest text-[#E44A94]" data-es="CANTANTE • FÓTOGRAFA • MENTORA" data-en="SINGER • PHOTOGRAPHER • MENTOR" data-nl="ZANGERES • FOTOGRAAF • MENTOR">
+                            CANTANTE • FÓTOGRAFA • MENTORA
+                        </p>
+                        
+                        <!-- TITULAR TIPOGRÁFICO DESTACADO (3 COLORES / LÍNEAS) -->
+                        <h1 class="text-4xl sm:text-5xl md:text-6xl font-black tracking-tight leading-[1.05] text-[#2E0F1F]">
+                            FARIDE ALOMÍA:<br>
+                            <span class="text-[#83264E]">FE, CREATIVIDAD</span><br>
+                            <span class="text-[#E44A94]">Y PROPÓSITO</span>
+                        </h1>
 
                         <!-- DESCRIPCIÓN -->
-                        <p class="text-base sm:text-lg text-[#5A3546] font-medium leading-relaxed max-w-xl mx-auto lg:mx-0" data-es="Canciones de fe, esperanza y propósito para acompañarte en cada temporada de la vida." data-en="Songs of faith, hope, and purpose to accompany you in every season of life." data-nl="Liederen van geloof, hoop en doel om je te vergezellen in elk seizoen van het leven.">
-                            Canciones de fe, esperanza y propósito para acompañarte en cada temporada de la vida.
+                        <p class="text-base sm:text-lg text-[#521C33] font-medium max-w-xl mx-auto lg:mx-0 leading-relaxed pt-1" data-es="Mentoría, música y fotografía para proyectos con alma." data-en="Mentoring, music, and photography for soulful projects." data-nl="Mentoring, muziek en fotografie voor bezielde projecten.">
+                            Mentoría, música y fotografía para proyectos con alma.
                         </p>
 
-                        <!-- BOTONES DE ACCIÓN: CTA PRINCIPAL CON DEGRADADO -->
-                        <div class="flex flex-wrap items-center justify-center lg:justify-start gap-4 pt-2">
-                            <button onclick="showSection('musica')" class="btn-gradient-cta font-extrabold px-8 py-3.5 text-sm flex items-center gap-2.5">
-                                <i class="fa-solid fa-play text-xs"></i> 
-                                <span data-es="Escuchar Canciones ▶" data-en="Listen to Songs ▶" data-nl="Beluister Liedjes ▶">Escuchar Canciones ▶</span>
+                        <!-- CATEGORY PILLS (MÚSICA, FOTOGRAFÍA, MENTORÍA) -->
+                        <div class="flex flex-wrap items-center justify-center lg:justify-start gap-2.5 pt-1">
+                            <span class="px-4 py-1.5 rounded-full text-xs font-bold bg-[#F9ECF2] text-[#2E0F1F] border border-[#E4A4BD]/30" data-es="Música" data-en="Music" data-nl="Muziek">Música</span>
+                            <span class="px-4 py-1.5 rounded-full text-xs font-bold bg-[#FFFBEB] text-[#2E0F1F] border border-[#FDE68A]" data-es="Fotografía" data-en="Photography" data-nl="Fotografie">Fotografía</span>
+                            <span class="px-4 py-1.5 rounded-full text-xs font-bold bg-[#F0F4FF] text-[#2E0F1F] border border-[#CBD5E1]" data-es="Mentoría" data-en="Mentoring" data-nl="Mentoring">Mentoría</span>
+                        </div>
+
+                        <!-- BOTONES DE ACCIÓN: ACERCA DE MÍ Y ESCUCHAR CANCIONES -->
+                        <div class="flex flex-wrap items-center justify-center lg:justify-start gap-3 pt-3">
+                            <button onclick="showSection('acerca')" class="px-8 py-3.5 bg-[#F4A261] hover:bg-[#E76F51] text-[#2E0F1F] font-extrabold text-xs sm:text-sm rounded-full shadow-md transition transform hover:-translate-y-0.5 inline-flex items-center gap-2">
+                                <span data-es="acerca de mí" data-en="about me" data-nl="over mij">acerca de mí</span>
                             </button>
-                            <button onclick="showSection('acerca')" class="bg-white hover:bg-[#F8FAFC] border border-[#ECE7FA] text-[#3D1226] font-extrabold px-8 py-3.5 rounded-[12px] shadow-sm hover:shadow transition transform hover:-translate-y-0.5 flex items-center gap-2">
-                                <i class="fa-solid fa-heart text-[#F460B8]"></i> 
-                                <span data-es="Conóceme (Acerca de Mí)" data-en="About Me" data-nl="Over Mij">Conóceme (Acerca de Mí)</span>
+                            <button onclick="showSection('musica')" class="px-8 py-3.5 bg-white hover:bg-[#F8FAFC] border border-[#ECE7FA] text-[#2E0F1F] font-extrabold text-xs sm:text-sm rounded-full shadow-sm hover:shadow transition transform hover:-translate-y-0.5 inline-flex items-center gap-2">
+                                <i class="fa-solid fa-play text-xs text-[#E44A94]"></i>
+                                <span data-es="escuchar canciones" data-en="listen to songs" data-nl="beluister liedjes">escuchar canciones</span>
                             </button>
                         </div>
                     </div>
 
-                                        <!-- LADO DERECHO: FOTOGRAFÍA EDITORIAL COMMON CENTS -->
+                    <!-- LADO DERECHO: FOTOGRAFÍA EDITORIAL COMMON CENTS -->
                     <div class="lg:col-span-5 flex justify-center lg:justify-end pt-4 lg:pt-0">
                         <div class="relative max-w-xs sm:max-w-sm w-full mx-auto group">
                             <!-- Capa trasera en ángulo (Gradient Rosado - Albaricoque) -->
