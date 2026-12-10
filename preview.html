@@ -197,44 +197,48 @@
 
         <!-- ================= SECCIÓN 1: INICIO (Artística & Resumen) ================= -->
                 <section id="sec-inicio" class="page-section active bg-[#F3EEF8] text-[#17121C]">
-            <!-- HERO BANNER IMPACTANTE ESTILO ARTISTA CON COLORES DE MARCA -->
-            <div class="relative w-full bg-gradient-to-b from-[#2B0A45] via-[#3A1A55] to-[#2B0A45] text-white py-12 md:py-20 px-4 overflow-hidden border-b-4 border-[#FFB800]">
-                <!-- DECORACIÓN DE LUZ DE FONDO -->
-                <div class="absolute inset-0 opacity-20 bg-[radial-gradient(circle_at_center,_var(--tw-gradient-stops))] from-[#FFB800] via-transparent to-transparent pointer-events-none"></div>
-                
-                <div class="max-w-6xl mx-auto text-center relative z-10 space-y-6">
-                    <!-- BADGE SUPERIOR -->
-                    <div class="inline-flex items-center gap-2 px-5 py-1.5 rounded-full bg-[#FFB800] text-[#17121C] text-xs font-black uppercase tracking-widest shadow-lg">
-                        <i class="fa-solid fa-heart text-[#2B0A45]"></i> <span data-es="CREA • INSPIRA • TRANSFORMA" data-en="CREATE • INSPIRE • TRANSFORM" data-nl="CREËER • INSPIREER • TRANSFORMEER">CREA • INSPIRA • TRANSFORMA</span>
+            <!-- HERO BANNER CON IMAGEN A UN LADO Y FONDO CLARO (SIN COLOR MORADO DE FONDO Y SIN FRASE "UNIENDO EL ARTE...") -->
+            <div class="relative w-full bg-[#F7F3ED] text-[#17121C] py-10 md:py-16 px-4 sm:px-6 lg:px-8 overflow-hidden border-b border-[#D8D0E0]">
+                <div class="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-8 md:gap-12 items-center relative z-10">
+                    
+                    <!-- LADO IZQUIERDO: TEXTO Y BOTONES DE ACCIÓN -->
+                    <div class="lg:col-span-7 space-y-5 text-center lg:text-left">
+                        <!-- BADGE SUPERIOR -->
+                        <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#2B0A45] text-[#FFB800] text-xs font-black uppercase tracking-widest shadow-sm">
+                            <i class="fa-solid fa-heart text-[#FFB800]"></i> 
+                            <span data-es="CREA • INSPIRA • TRANSFORMA" data-en="CREATE • INSPIRE • TRANSFORM" data-nl="CREËER • INSPIREER • TRANSFORMEER">CREA • INSPIRA • TRANSFORMA</span>
+                        </div>
+
+                        <!-- TITULAR FARI ALOMIA -->
+                        <div class="space-y-2">
+                            <h1 class="text-4xl sm:text-6xl md:text-7xl font-serif font-black tracking-tight text-[#2B0A45] leading-none">
+                                FARI ALOMIA
+                            </h1>
+                            <p class="text-xs sm:text-sm md:text-base font-extrabold uppercase tracking-wider text-[#2B0A45]/80 pt-1" data-es="Cantautora • Administradora • Fotógrafa" data-en="Singer-Songwriter • Business Admin • Photographer" data-nl="Singer-Songwriter • Bedrijfskundige • Fotograaf">
+                                Cantautora • Administradora • Fotógrafa
+                            </p>
+                        </div>
+
+                        <!-- BOTONES DE ACCIÓN -->
+                        <div class="flex flex-wrap items-center justify-center lg:justify-start gap-3.5 pt-2">
+                            <button onclick="showSection('musica')" class="bg-[#2B0A45] hover:bg-[#3A1A55] text-white font-extrabold px-7 py-3.5 rounded-full shadow-md text-xs sm:text-sm transition transform hover:-translate-y-0.5 flex items-center gap-2">
+                                <i class="fa-solid fa-play text-[#FFB800]"></i> 
+                                <span data-es="Escuchar Canciones ▶" data-en="Listen to Songs ▶" data-nl="Beluister Liedjes ▶">Escuchar Canciones ▶</span>
+                            </button>
+                            <button onclick="showSection('acerca')" class="bg-white hover:bg-[#FAF8F5] border-2 border-[#2B0A45]/20 text-[#2B0A45] font-extrabold px-7 py-3.5 rounded-full shadow-sm text-xs sm:text-sm transition transform hover:-translate-y-0.5 flex items-center gap-2">
+                                <i class="fa-solid fa-heart text-[#2B0A45]"></i> 
+                                <span data-es="Conóceme (Acerca de Mí)" data-en="About Me" data-nl="Over Mij">Conóceme (Acerca de Mí)</span>
+                            </button>
+                        </div>
                     </div>
 
-                    <!-- FOTO DENTRO DEL BANNER AL ESTILO EVAN CRAFT -->
-                    <div class="relative mx-auto w-44 h-44 sm:w-56 sm:h-56 md:w-64 md:h-64 rounded-full overflow-hidden border-4 border-[#FFB800] shadow-2xl shadow-black/50 group">
-                        <img src="Pagina Web Fari/foto perfil/perfil.jpg" alt="Faride Alomia" class="w-full h-full object-cover object-top group-hover:scale-105 transition duration-500">
+                    <!-- LADO DERECHO: FOTOGRAFÍA DE PERFIL -->
+                    <div class="lg:col-span-5 flex justify-center lg:justify-end">
+                        <div class="relative w-56 h-56 sm:w-72 sm:h-72 md:w-80 md:h-80 rounded-2xl md:rounded-3xl overflow-hidden border-4 border-[#2B0A45] shadow-xl group">
+                            <img src="Pagina Web Fari/foto perfil/perfil.jpg" alt="Faride Alomia" class="w-full h-full object-cover object-top group-hover:scale-105 transition duration-500">
+                        </div>
                     </div>
 
-                    <!-- TITULAR DE IMPACTO -->
-                    <div class="space-y-2 max-w-3xl mx-auto">
-                        <h1 class="text-4xl sm:text-6xl md:text-7xl font-serif font-black tracking-tight text-white drop-shadow-md">
-                            FARI ALOMIA
-                        </h1>
-                        <p class="text-xl sm:text-2xl font-script text-[#FFB800] tracking-wide" data-es="&quot;Uniendo el arte, la administración y la fe para crecer con propósito.&quot;" data-en="&quot;Uniting art, management, and faith to grow with purpose.&quot;" data-nl="&quot;Kunst, beheer en geloof verenigen om te gegroeien met een doel.&quot;">
-                            "Uniendo el arte, la administración y la fe para crecer con propósito."
-                        </p>
-                        <p class="text-xs sm:text-sm font-bold uppercase tracking-wider text-[#D8D0E0] pt-1" data-es="Cantautora • Administradora • Fotógrafa" data-en="Singer-Songwriter • Business Admin • Photographer" data-nl="Singer-Songwriter • Bedrijfskundige • Fotograaf">
-                            Cantautora • Administradora • Fotógrafa
-                        </p>
-                    </div>
-
-                    <!-- BOTONES DE ACCIÓN DIRECTOS EN HERO -->
-                    <div class="flex flex-wrap items-center justify-center gap-4 pt-4">
-                        <button onclick="showSection('musica')" class="bg-[#FFB800] hover:bg-white text-[#17121C] font-black px-8 py-3.5 rounded-full shadow-xl text-sm transition transform hover:-translate-y-0.5 flex items-center gap-2">
-                            <i class="fa-solid fa-play"></i> <span data-es="Escuchar Canciones ▶" data-en="Listen to Songs ▶" data-nl="Beluister Liedjes ▶">Escuchar Canciones ▶</span>
-                        </button>
-                        <button onclick="showSection('acerca')" class="bg-white/10 hover:bg-white/20 border-2 border-white/40 text-white font-extrabold px-8 py-3.5 rounded-full shadow-lg text-sm transition transform hover:-translate-y-0.5 flex items-center gap-2 backdrop-blur-sm">
-                            <i class="fa-solid fa-heart text-[#FFB800]"></i> <span data-es="Conóceme (Acerca de Mí)" data-en="About Me" data-nl="Over Mij">Conóceme (Acerca de Mí)</span>
-                        </button>
-                    </div>
                 </div>
             </div>
 
