@@ -2813,18 +2813,68 @@
                 const data = await response.json();
                 
                 if (data.status === 'ok' && data.items && data.items.length > 0) {
-                    const normalVideos = data.items.filter(item => isNormalHorizontalVideo(item)).slice(0, 4);
+                    const normalVideos = data.items.filter(item => isNormalHorizontalVideo(item)).slice(0, 12);
                     if (normalVideos.length > 0) {
-                        const cardsHTML = normalVideos.map(item => {
+                        const sliderCardsHTML = normalVideos.map(item => {
                             const videoId = item.link.split('v=')[1]?.split('&')[0] || item.guid.split(':')[2];
                             const decodedTitle = decodeHTMLEntities(item.title);
-                            return renderVideoCardHTML(videoId, decodedTitle, 'YouTube @farialomia', 'Canción original por Fari Alomia', '#0F172A');
+                            return `
+                    <div class="bg-white rounded-2xl border border-[#E3D2EC] overflow-hidden shadow-sm hover:shadow-md transition group flex-shrink-0 w-[280px] sm:w-[340px] flex flex-col justify-between snap-start">
+                        <div>
+                            <div class="aspect-video w-full bg-[#3D0E35]/10 overflow-hidden relative cursor-pointer" onclick="playInlineVideo(this, '${videoId}')">
+                                <img src="https://img.youtube.com/vi/${videoId}/hqdefault.jpg" alt="${escapeHtml(decodedTitle)}" class="w-full h-full object-cover scale-[1.35] group-hover:scale-[1.42] transition duration-500">
+                                <div class="absolute inset-0 bg-[#3D0E35]/25 group-hover:bg-[#3D0E35]/40 transition flex items-center justify-center">
+                                    <div class="w-11 h-11 sm:w-13 sm:h-13 bg-white/95 group-hover:bg-white text-[#D6248A] rounded-full flex items-center justify-center shadow-xl group-hover:scale-110 transition">
+                                        <i class="fa-solid fa-play ml-0.5 text-sm sm:text-base"></i>
+                                    </div>
+                                </div>
+                                <div class="absolute top-3 left-3 bg-white/95 backdrop-blur-sm text-[#3D0E35] font-black text-[10px] sm:text-xs uppercase tracking-wider px-3 py-1 rounded-full shadow border border-black/5">
+                                    NUEVO
+                                </div>
+                            </div>
+                            <div class="p-4 sm:p-5">
+                                <h4 class="text-sm sm:text-base font-black text-[#3D0E35] line-clamp-2 leading-snug">${escapeHtml(decodedTitle)}</h4>
+                            </div>
+                        </div>
+                        <div class="px-4 pb-4 sm:px-5 sm:pb-5">
+                            <button onclick="playInlineVideo(this.parentElement.parentElement.querySelector('.aspect-video'), '${videoId}')" class="text-xs sm:text-sm font-bold text-[#3D0E35] hover:text-[#D6248A] flex items-center gap-1.5 transition">
+                                <i class="fa-solid fa-circle-play text-[#3D0E35] text-sm"></i> <span>Reproducir directamente aquí ▶</span>
+                            </button>
+                        </div>
+                    </div>`;
+                        }).join('');
+
+                        const gridCardsHTML = normalVideos.map(item => {
+                            const videoId = item.link.split('v=')[1]?.split('&')[0] || item.guid.split(':')[2];
+                            const decodedTitle = decodeHTMLEntities(item.title);
+                            return `
+                    <div class="group cursor-pointer flex flex-col space-y-2" onclick="playInlineVideo(this.querySelector('.aspect-video'), '${videoId}')">
+                        <div class="aspect-video w-full bg-[#3D0E35]/10 rounded-2xl sm:rounded-3xl overflow-hidden relative shadow-md group-hover:shadow-xl transition-all duration-300 border border-[#E3D2EC]">
+                            <img src="https://img.youtube.com/vi/${videoId}/hqdefault.jpg" alt="${escapeHtml(decodedTitle)}" class="w-full h-full object-cover scale-[1.35] group-hover:scale-[1.42] transition duration-500">
+                            <div class="absolute inset-0 bg-[#3D0E35]/25 group-hover:bg-[#3D0E35]/40 transition flex items-center justify-center">
+                                <div class="w-10 h-10 sm:w-12 sm:h-12 bg-white/95 group-hover:bg-white text-[#D6248A] rounded-full flex items-center justify-center shadow-xl group-hover:scale-110 transition">
+                                    <i class="fa-solid fa-play ml-0.5 text-xs sm:text-base"></i>
+                                </div>
+                            </div>
+                            <div class="absolute top-2 left-2 sm:top-3 sm:left-3 bg-white/95 backdrop-blur-sm text-[#3D0E35] font-black text-[9px] sm:text-[11px] uppercase tracking-wider px-2.5 py-0.5 rounded-full shadow border border-black/5">
+                                MÚSICA
+                            </div>
+                        </div>
+                        <div class="px-0.5">
+                            <h4 class="text-xs sm:text-sm font-black uppercase tracking-tight text-[#3D0E35] line-clamp-1 group-hover:text-[#D6248A] transition-colors">
+                                ${escapeHtml(decodedTitle)}
+                            </h4>
+                            <p class="text-[10px] sm:text-xs font-bold uppercase tracking-wider text-[#3D0E35]/60">
+                                SENCILLO • REPRODUCIR ▶
+                            </p>
+                        </div>
+                    </div>`;
                         }).join('');
 
                         const c1 = document.getElementById('inicio-musica-carousel');
                         const c2 = document.getElementById('sec-musica-carousel');
-                        if (c1) c1.innerHTML = cardsHTML;
-                        if (c2) c2.innerHTML = cardsHTML;
+                        if (c1 && sliderCardsHTML) c1.innerHTML = sliderCardsHTML;
+                        if (c2 && gridCardsHTML) c2.innerHTML = gridCardsHTML;
                     }
                 }
             } catch (err) {
@@ -3073,7 +3123,7 @@
             }
 
             const savedChannelId = localStorage.getItem('fari_yt_channel_id') || 'UCXw8uPhcujcuC49ggdExnIA';
-            // loadLatestYouTubeVideos(savedChannelId);
+            loadLatestYouTubeVideos(savedChannelId);
             loadAplicaBienVideos('UCCohSQDvrctyKhkzFdT6Jwg');
             loadCMSResources();
 
