@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+
+User-agent: Googlebot-Image
+Allow: /assets/
+Allow: /favicon.ico
+
+Sitemap: https://farialomia.site/sitemap.xml
