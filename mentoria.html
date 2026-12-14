@@ -1152,22 +1152,28 @@
             const btnEn = document.getElementById('btn-en');
             if (btnEs && btnEn) {
                 if (lang === 'en') {
-                    btnEn.className = "px-2.5 py-0.5 rounded-none font-bold bg-[#D6248A] text-white flex items-center gap-1 transition shadow-xs";
-                    btnEs.className = "px-2.5 py-0.5 rounded-none font-bold text-[#3D0E35] hover:text-[#D6248A] flex items-center gap-1 transition";
+                    btnEn.className = "px-2.5 py-0.5 sm:py-1 rounded-full font-bold bg-[#3D0E35] text-white flex items-center gap-1 transition shadow-xs cursor-pointer";
+                    btnEs.className = "px-2.5 py-0.5 sm:py-1 rounded-full font-bold text-[#3D0E35] hover:text-[#D6248A] flex items-center gap-1 transition cursor-pointer";
                 } else {
-                    btnEs.className = "px-2.5 py-0.5 rounded-none font-bold bg-[#D6248A] text-white flex items-center gap-1 transition shadow-xs";
-                    btnEn.className = "px-2.5 py-0.5 rounded-none font-bold text-[#3D0E35] hover:text-[#D6248A] flex items-center gap-1 transition";
+                    btnEs.className = "px-2.5 py-0.5 sm:py-1 rounded-full font-bold bg-[#3D0E35] text-white flex items-center gap-1 transition shadow-xs cursor-pointer";
+                    btnEn.className = "px-2.5 py-0.5 sm:py-1 rounded-full font-bold text-[#3D0E35] hover:text-[#D6248A] flex items-center gap-1 transition cursor-pointer";
                 }
             }
 
             // Update text elements with data-es / data-en
             document.querySelectorAll('[data-es]').forEach(el => {
                 const txt = el.getAttribute('data-' + lang) || el.getAttribute('data-es');
-                if (txt) el.innerHTML = txt;
+                if (txt) {
+                    if (el.tagName === 'INPUT' || el.tagName === 'TEXTAREA') {
+                        el.placeholder = txt;
+                    } else {
+                        el.innerHTML = txt;
+                    }
+                }
             });
 
             // Re-render topic data with language preference
-            if (currentTopicData) {
+            if (typeof currentTopicData !== 'undefined' && currentTopicData && typeof renderTopicData === 'function') {
                 renderTopicData(currentTopicData);
             }
         }
