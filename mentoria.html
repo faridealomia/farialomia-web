@@ -4,35 +4,32 @@
     <link rel="preconnect" href="https://cdn.tailwindcss.com">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="preconnect" href="https://img.youtube.com">
     <link rel="dns-prefetch" href="https://cdn.tailwindcss.com">
     <script>
+        // Clean index.html from URL address bar
         if (window.location.pathname.endsWith('/index.html')) {
-            const cleanPath = window.location.pathname.replace(/\/index\.html$/, '/') + window.location.search + window.location.hash;
-            window.history.replaceState(null, '', cleanPath);
+            window.history.replaceState(null, '', '/' + window.location.search);
         }
     </script>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mentoría Estratégica & Principios de Vida | Fari Alomía</title>
+    <title>Mentoría & Principios de Vida | Fari Alomía</title>
     
     <!-- Meta Tags SEO & Open Graph -->
-    <meta name="description" content="Profundiza en Finanzas, Tiempo, Negocios y Hábitos con sabiduría bíblica y enfoque práctico. Fari Alomía — Sabiduría • Fe • Negocios.">
+    <meta name="description" content="Mentoría Estratégica con Sabiduría Bíblica. Fari Alomía — Sabiduría • Fe • Negocios.">
     <meta property="og:title" content="Mentoría Estratégica | Fari Alomía">
-    <meta property="og:description" content="Principios de Vida, Parábolas de Jesús, Versículos Bíblicos y Libros Recomendados para tu crecimiento integral.">
-    <meta property="og:image" content="https://farialomia.site/media/fari_profile.jpg">
+    <meta property="og:description" content="Parábolas de Jesús, Versículos Bíblicos y Libros Recomendados para tu crecimiento integral.">
+    <meta property="og:image" content="https://farialomia.site/assets/og-image.jpg">
     <meta property="og:url" content="https://farialomia.site/mentoria.html">
     
     <!-- Tailwind CSS CDN -->
     <script src="https://cdn.tailwindcss.com"></script>
     
-    <!-- FontAwesome 6 -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- FontAwesome 6 (cargado de forma asíncrona no bloqueante) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" media="print" onload="this.media='all'">
     
-    <!-- Google Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;0,900;1,600;1,700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <!-- Google Fonts con font-display: swap -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;0,900;1,600;1,700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     
     <script>
         tailwind.config = {
@@ -47,468 +44,377 @@
                         brandGreen: '#25D366'
                     },
                     fontFamily: {
-                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
-                        serif: ['"Playfair Display"', 'Georgia', 'serif']
+                        sans: ['Plus Jakarta Sans', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif']
                     }
                 }
             }
         }
     </script>
-    <style>
-        body {
-            background-color: #F6F2F9;
-            color: #3D0E35;
-            font-family: 'Plus Jakarta Sans', sans-serif;
-        }
-        .no-scrollbar::-webkit-scrollbar { display: none; }
-        .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
-    </style>
 </head>
-<body class="min-h-screen bg-[#F6F2F9] text-[#3D0E35] antialiased selection:bg-[#D6248A] selection:text-white">
+<body class="bg-[#F6F2F9] text-[#3D0E35] font-sans antialiased selection:bg-[#E3D2EC] selection:text-[#3D0E35] min-h-screen flex flex-col justify-between">
 
-    <!-- BARRA SUPERIOR DE NAVEGACIÓN -->
-    <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-[#E3D2EC] shadow-sm">
-        <div class="max-w-6xl mx-auto px-4 py-3.5 flex items-center justify-between">
-            <a href="./#sec-mentoring" class="inline-flex items-center gap-2 text-xs sm:text-sm font-black text-[#3D0E35] hover:text-[#D6248A] transition bg-[#F6F2F9] hover:bg-[#E3D2EC] px-4 py-2 rounded-2xl border border-[#E3D2EC]">
-                <i class="fa-solid fa-arrow-left"></i> Volver a Mentoría en farialomia.site
-            </a>
-            
-            <a href="./" class="flex items-center gap-2">
-                <span class="font-serif font-black text-base sm:text-lg text-[#3D0E35] tracking-tight">FARI ALOMÍA</span>
-                <span class="hidden sm:inline-block text-[10px] font-extrabold uppercase bg-[#D6248A]/10 text-[#D6248A] px-2.5 py-0.5 rounded-full border border-[#D6248A]/20">SABIDURÍA • FE • NEGOCIOS</span>
-            </a>
-        </div>
-    </header>
-
-    <!-- CONTENEDOR PRINCIPAL DINÁMICO -->
-    <main class="max-w-6xl mx-auto px-4 py-8 sm:py-12 space-y-10">
-
-        <!-- ESTADO DE CARGA / ERROR -->
-        <div id="loading-state" class="text-center py-16 space-y-4">
-            <div class="inline-block animate-spin text-[#D6248A] text-4xl">
-                <i class="fa-solid fa-circle-notch"></i>
+    <div>
+        <!-- NAVBAR LIMPIA -->
+        <header class="sticky top-0 z-50 bg-[#F6F2F9]/90 backdrop-blur-md border-b border-[#E3D2EC]">
+            <div class="max-w-4xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
+                <a href="./" class="inline-flex items-center gap-2 text-xs sm:text-sm font-extrabold text-[#3D0E35] hover:text-[#D6248A] transition bg-white/80 hover:bg-white px-3.5 py-1.5 rounded-full border border-[#E3D2EC] shadow-xs">
+                    <i class="fa-solid fa-arrow-left text-xs"></i>
+                    <span>Volver a farialomia.site</span>
+                </a>
+                <span class="text-xs font-black tracking-wider uppercase text-[#3D0E35]/60 hidden sm:inline">
+                    Sabiduría • Fe • Negocios
+                </span>
             </div>
-            <p class="text-sm font-bold text-[#3D0E35]/70">Cargando contenido de sabiduría...</p>
-        </div>
+        </header>
 
-        <div id="content-container" class="hidden space-y-12">
+        <!-- ENCABEZADO PRINCIPAL DE LA TEMÁTICA -->
+        <section class="max-w-4xl mx-auto px-4 sm:px-6 pt-8 pb-6 text-center">
+            <span id="topic-badge" class="inline-block bg-[#E3D2EC] text-[#3D0E35] text-[11px] font-black uppercase tracking-widest px-3.5 py-1 rounded-full mb-3 shadow-xs">
+                Mentoría
+            </span>
+            <h1 id="topic-title" class="font-serif font-black text-2xl sm:text-4xl text-[#3D0E35] mb-2 leading-tight">
+                --
+            </h1>
+            <p id="topic-subtitle" class="text-xs sm:text-base text-[#3D0E35]/80 max-w-2xl mx-auto font-medium leading-relaxed">
+                --
+            </p>
+        </section>
+
+        <!-- CONTENIDO PRINCIPAL STREAMLINED (0ms LATENCIA) -->
+        <main class="max-w-4xl mx-auto px-4 sm:px-6 space-y-8 pb-12">
             
-            <!-- ENCABEZADO Y BANNER HERO DINÁMICO -->
-            <section class="space-y-6">
-                <div class="flex flex-wrap items-center justify-between gap-3 border-b border-[#E3D2EC] pb-4">
-                    <span id="topic-badge" class="bg-[#E3D2EC] text-[#3D0E35] font-black text-xs px-4 py-1.5 rounded-full uppercase tracking-wider flex items-center gap-2">
-                        <i class="fa-solid fa-book-bible text-[#D6248A]"></i>
-                        <span>Cargando...</span>
-                    </span>
-
-                    <!-- ACCESO DIRECTO A OTRAS CATEGORÍAS -->
-                    <div class="flex items-center gap-2 text-xs font-bold text-[#3D0E35]/80 flex-wrap">
-                        <span class="text-[11px] font-black uppercase">Otras áreas:</span>
-                        <a href="mentoria.html?tema=finanzas" class="hover:text-[#D6248A] hover:underline bg-white px-2.5 py-1 rounded-xl border border-[#E3D2EC]">💰 Finanzas</a>
-                        <a href="mentoria.html?tema=tiempo" class="hover:text-[#D6248A] hover:underline bg-white px-2.5 py-1 rounded-xl border border-[#E3D2EC]">⏱️ Tiempo</a>
-                        <a href="mentoria.html?tema=negocios" class="hover:text-[#D6248A] hover:underline bg-white px-2.5 py-1 rounded-xl border border-[#E3D2EC]">🚀 Negocios</a>
-                        <a href="mentoria.html?tema=habitos" class="hover:text-[#D6248A] hover:underline bg-white px-2.5 py-1 rounded-xl border border-[#E3D2EC]">⚡ Hábitos</a>
-                    </div>
-                </div>
-
-                <div id="topic-hero-banner" class="relative rounded-3xl bg-cover bg-center p-6 sm:p-10 text-white min-h-[220px] flex flex-col justify-end shadow-xl overflow-hidden">
-                    <div class="absolute inset-0 bg-gradient-to-r from-[#3D0E35]/95 via-[#3D0E35]/85 to-[#3D0E35]/70"></div>
-                    <div class="relative z-10 space-y-3">
-                        <h1 id="topic-title" class="text-3xl sm:text-4xl lg:text-5xl font-serif font-black text-white leading-tight">...</h1>
-                        <p id="topic-subtitle" class="text-xs sm:text-base text-gray-200 font-medium max-w-3xl leading-relaxed">...</p>
-                    </div>
-                </div>
-            </section>
-
             <!-- BLOQUE 1: PARÁBOLA DE JESÚS -->
-            <section class="bg-white border-2 border-[#E3D2EC] rounded-3xl p-6 sm:p-8 space-y-6 shadow-sm">
-                <div class="flex items-center gap-3 border-b border-[#E3D2EC] pb-3">
-                    <div class="w-10 h-10 bg-[#F6F2F9] text-[#D6248A] rounded-2xl flex items-center justify-center text-xl font-black shrink-0">
-                        📖
-                    </div>
-                    <div>
-                        <span class="text-[10px] font-black uppercase text-[#D6248A] tracking-widest">Enseñanza Práctica de Jesús</span>
-                        <h2 id="parabola-title" class="text-xl sm:text-2xl font-serif font-black text-[#3D0E35]">...</h2>
-                    </div>
-                </div>
-
-                <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
-                    <div class="lg:col-span-5 aspect-video sm:aspect-4/3 rounded-2xl overflow-hidden shadow-md border border-[#E3D2EC]">
-                        <img id="parabola-img" src="" alt="Parábola" class="w-full h-full object-cover" loading="lazy" decoding="async">
-                    </div>
-
-                    <div class="lg:col-span-7 space-y-4">
-                        <span id="parabola-passage" class="inline-block bg-[#E3D2EC] text-[#3D0E35] font-black text-xs px-3.5 py-1 rounded-full">
-                            ...
-                        </span>
-                        <p id="parabola-text" class="text-xs sm:text-sm text-[#3D0E35]/90 font-medium leading-relaxed">
-                            ...
-                        </p>
-                        
-                        <div class="bg-[#F6F2F9] border border-[#E3D2EC] rounded-2xl p-4 space-y-1">
-                            <h4 class="text-xs font-black uppercase text-[#3D0E35] flex items-center gap-1.5">
-                                <i class="fa-solid fa-lightbulb text-[#D6248A]"></i> Aplicación Práctica a tu Vida:
-                            </h4>
-                            <p id="parabola-app" class="text-xs text-[#3D0E35]/85 font-medium leading-relaxed">...</p>
-                        </div>
-                    </div>
-                </div>
-            </section>
-
-            <!-- BLOQUE 2: PRINCIPIO BÍBLICO DEL DÍA + GENERADOR DE IMAGEN CANVAS 1X1 -->
-            <section class="bg-gradient-to-r from-white via-[#F6F2F9] to-white border-2 border-[#E3D2EC] rounded-3xl p-6 sm:p-8 space-y-6 shadow-sm">
-                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-b border-[#E3D2EC] pb-4">
-                    <div>
-                        <span class="text-[10px] font-black uppercase text-[#D6248A] tracking-widest">Versículo Clave del Día</span>
-                        <h2 class="text-xl sm:text-2xl font-serif font-black text-[#3D0E35]">Principio Bíblico Fundamental</h2>
-                    </div>
-
-                    <button id="btn-download-canvas" class="bg-[#3D0E35] hover:bg-[#D6248A] text-white font-extrabold text-xs px-5 py-3 rounded-2xl transition flex items-center justify-center gap-2 shadow-md">
-                        <i class="fa-solid fa-download text-sm"></i> Descargar Imagen 1x1 para WhatsApp / Stories
-                    </button>
-                </div>
-
-                <div class="bg-white border border-[#E3D2EC] rounded-2xl p-6 sm:p-8 text-center space-y-4 shadow-sm">
-                    <blockquote id="featured-verse-text" class="text-lg sm:text-2xl font-serif italic font-bold text-[#3D0E35] leading-relaxed max-w-4xl mx-auto">
-                        "..."
-                    </blockquote>
-                    <span id="featured-verse-cite" class="inline-block text-xs sm:text-sm font-extrabold text-[#D6248A] uppercase tracking-wider bg-[#D6248A]/10 px-4 py-1.5 rounded-full border border-[#D6248A]/20">
-                        ...
+            <section class="bg-white rounded-3xl p-6 sm:p-8 border border-[#E3D2EC] shadow-xs space-y-4">
+                <div class="flex items-center justify-between border-b border-[#E3D2EC]/60 pb-3">
+                    <span class="text-xs font-black text-[#D6248A] uppercase tracking-wider">
+                        <i class="fa-solid fa-book-bible mr-1.5"></i> Parábola de Jesús
+                    </span>
+                    <span id="parabola-pasaje" class="text-xs font-bold bg-[#F6F2F9] text-[#3D0E35] px-2.5 py-1 rounded-md border border-[#E3D2EC]">
+                        --
                     </span>
                 </div>
-            </section>
 
-            <!-- BLOQUE 3: PENSAMIENTO & FRASE CÉLEBRE -->
-            <section class="bg-white border-2 border-[#E3D2EC] rounded-3xl p-6 sm:p-8 space-y-5 shadow-sm">
-                <div class="flex items-center gap-3 border-b border-[#E3D2EC] pb-3">
-                    <div class="w-10 h-10 bg-[#F6F2F9] text-[#D6248A] rounded-2xl flex items-center justify-center text-xl font-black shrink-0">
-                        💭
-                    </div>
-                    <div>
-                        <span class="text-[10px] font-black uppercase text-[#D6248A] tracking-widest">Líderes & Autores Cristianos</span>
-                        <h2 class="text-xl sm:text-2xl font-serif font-black text-[#3D0E35]">Pensamiento & Frase Célebre</h2>
-                    </div>
-                </div>
+                <h2 id="parabola-titulo" class="font-serif font-black text-xl sm:text-2xl text-[#3D0E35]">
+                    --
+                </h2>
 
-                <div class="bg-[#F6F2F9] border border-[#E3D2EC] rounded-2xl p-6 space-y-3">
-                    <blockquote id="quote-text" class="text-sm sm:text-lg font-serif italic font-bold text-[#3D0E35] leading-relaxed">
-                        "..."
-                    </blockquote>
-                    <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-1 pt-2 border-t border-[#E3D2EC]/60">
-                        <span id="quote-author" class="text-xs sm:text-sm font-extrabold text-[#D6248A]">...</span>
-                        <span id="quote-context" class="text-[11px] text-[#3D0E35]/70 font-medium">...</span>
-                    </div>
-                </div>
-            </section>
+                <p id="parabola-texto" class="text-xs sm:text-sm text-[#3D0E35]/85 leading-relaxed italic font-serif bg-[#F6F2F9]/50 p-4 rounded-2xl border-l-4 border-[#3D0E35]">
+                    --
+                </p>
 
-            <!-- BLOQUE 4: EXPLORADOR Y BUSCADOR EN VIVO DE VERSÍCULOS -->
-            <section class="bg-white border-2 border-[#E3D2EC] rounded-3xl p-6 sm:p-8 space-y-6 shadow-sm">
-                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-b border-[#E3D2EC] pb-4">
-                    <div>
-                        <span class="text-[10px] font-black uppercase text-[#D6248A] tracking-widest">Catálogo Completo</span>
-                        <h2 class="text-xl sm:text-2xl font-serif font-black text-[#3D0E35]">Explorador de Versículos Bíblicos</h2>
-                    </div>
-
-                    <!-- BUSCADOR EN VIVO -->
-                    <div class="relative w-full sm:w-72">
-                        <i class="fa-solid fa-magnifying-glass absolute left-3.5 top-1/2 -translate-y-1/2 text-xs text-[#3D0E35]/50"></i>
-                        <input type="text" id="verse-search-input" placeholder="Buscar versículo o palabra..." class="w-full bg-[#F6F2F9] border border-[#E3D2EC] rounded-2xl pl-9 pr-4 py-2.5 text-xs text-[#3D0E35] font-medium focus:outline-none focus:border-[#3D0E35] transition">
-                    </div>
-                </div>
-
-                <!-- CONTENEDOR DE TARJETAS DE VERSÍCULOS -->
-                <div id="verses-grid" class="grid grid-cols-1 md:grid-cols-2 gap-4">
-                    <!-- INYECTADO DINÁMICAMENTE VÍA JS -->
-                </div>
-            </section>
-
-            <!-- BLOQUE 5: LIBROS RECOMENDADOS -->
-            <section class="bg-white border-2 border-[#E3D2EC] rounded-3xl p-6 sm:p-8 space-y-6 shadow-sm">
-                <div class="border-b border-[#E3D2EC] pb-3">
-                    <span class="text-[10px] font-black uppercase text-[#D6248A] tracking-widest">Lecturas de Crecimiento</span>
-                    <h2 class="text-xl sm:text-2xl font-serif font-black text-[#3D0E35]">Libros Recomendados</h2>
-                </div>
-
-                <div id="books-grid" class="grid grid-cols-1 md:grid-cols-2 gap-6">
-                    <!-- INYECTADO DINÁMICAMENTE VÍA JS -->
-                </div>
-            </section>
-
-            <!-- BLOQUE 6: FORMULARIO DE REFLEXIÓN / PETICIÓN DE ORACIÓN -->
-            <section class="bg-[#F6F2F9] border-2 border-[#E3D2EC] rounded-3xl p-6 sm:p-8 space-y-4 shadow-sm">
-                <div class="space-y-1 border-b border-[#E3D2EC] pb-3">
-                    <span class="text-[10px] font-black uppercase text-[#D6248A] tracking-widest">Contacto Directo con Fari</span>
-                    <h2 class="text-xl sm:text-2xl font-serif font-black text-[#3D0E35] flex items-center gap-2">
-                        <i class="fa-solid fa-paper-plane text-[#D6248A]"></i> Envía tu reflexión o petición de oración
-                    </h2>
-                    <p class="text-xs text-[#3D0E35]/85 font-medium">
-                        ¿Qué entendiste de la lectura de hoy o en qué área necesitas acompañamiento espiritual?
+                <div class="bg-[#E3D2EC]/30 p-4 rounded-2xl border border-[#E3D2EC] space-y-1">
+                    <span class="text-[11px] font-black uppercase tracking-wider text-[#3D0E35]">
+                        💡 Aplicación Práctica para tu Vida
+                    </span>
+                    <p id="parabola-aplicacion" class="text-xs sm:text-sm text-[#3D0E35] font-medium leading-relaxed">
+                        --
                     </p>
                 </div>
-
-                <form id="reflection-form" onsubmit="handleSendReflection(event)" class="space-y-4 pt-2">
-                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                        <input type="text" id="reflection-name" placeholder="Tu Nombre (Opcional)" class="w-full bg-white border border-[#E3D2EC] rounded-xl px-4 py-3 text-xs text-[#3D0E35] font-medium focus:outline-none focus:border-[#3D0E35]">
-                        <input type="email" id="reflection-email" placeholder="Tu Correo Electrónico" required class="w-full bg-white border border-[#E3D2EC] rounded-xl px-4 py-3 text-xs text-[#3D0E35] font-medium focus:outline-none focus:border-[#3D0E35]">
-                    </div>
-                    <textarea id="reflection-msg" rows="4" placeholder="Escribe aquí tu pensamiento, aprendizaje o petición de oración..." required class="w-full bg-white border border-[#E3D2EC] rounded-xl px-4 py-3 text-xs text-[#3D0E35] font-medium focus:outline-none focus:border-[#3D0E35]"></textarea>
-                    
-                    <div class="flex flex-col sm:flex-row items-center justify-between gap-3 pt-1">
-                        <span class="text-[11px] text-[#3D0E35]/70 font-semibold">Mensaje directo a contacto@farialomia.site</span>
-                        <button type="submit" class="w-full sm:w-auto bg-[#3D0E35] hover:bg-[#D6248A] text-white font-extrabold text-xs px-8 py-3.5 rounded-2xl transition shadow-md flex items-center justify-center gap-2">
-                            <i class="fa-solid fa-paper-plane"></i> Enviar Mensaje a Fari
-                        </button>
-                    </div>
-                </form>
             </section>
 
-            <!-- FOOTER SIMPLE Y ELEGANTE -->
-            <footer class="pt-8 border-t border-[#E3D2EC] text-center space-y-3">
-                <div class="flex items-center justify-center gap-2">
-                    <a href="./#sec-mentoring" class="text-xs font-black text-[#3D0E35] hover:text-[#D6248A] transition">← Volver a Mentoría</a>
-                    <span class="text-gray-300">•</span>
-                    <a href="https://wa.me/31616853685" target="_blank" class="text-xs font-extrabold text-[#25D366] hover:underline flex items-center gap-1">
-                        <i class="fa-brands fa-whatsapp"></i> WhatsApp
-                    </a>
+            <!-- BLOQUE 2: VERSÍCULO DESTACADO & FRASE CÉLEBRE + GENERADOR 1x1 -->
+            <section class="bg-gradient-to-br from-[#3D0E35] to-[#250821] text-white rounded-3xl p-6 sm:p-8 shadow-sm space-y-6 relative overflow-hidden">
+                <div class="space-y-4">
+                    <span class="inline-block bg-[#D6248A] text-white text-[10px] font-black uppercase tracking-widest px-3 py-0.5 rounded-full">
+                        Principio Bíblico & Reflexión
+                    </span>
+                    
+                    <blockquote class="space-y-2">
+                        <p id="versiculo-texto" class="font-serif font-bold text-lg sm:text-2xl leading-snug text-[#E3D2EC]">
+                            "--"
+                        </p>
+                        <cite id="versiculo-cita" class="block text-xs sm:text-sm font-extrabold text-[#D6248A] not-italic">
+                            --
+                        </cite>
+                    </blockquote>
+
+                    <hr class="border-white/10 my-4">
+
+                    <div class="space-y-1">
+                        <p id="frase-texto" class="text-xs sm:text-sm text-white/90 italic font-serif">
+                            "--"
+                        </p>
+                        <span id="frase-autor" class="block text-xs font-bold text-[#E3D2EC]">
+                            --
+                        </span>
+                    </div>
                 </div>
-                <p class="text-[11px] text-[#3D0E35]/60 font-semibold">
-                    © Fari Alomía — Sabiduría • Fe • Negocios | farialomia.site
+
+                <!-- BOTÓN GENERADOR 1x1 (CANVAS) -->
+                <div class="pt-2 flex flex-col sm:flex-row items-center justify-between gap-3 bg-white/10 p-4 rounded-2xl border border-white/15">
+                    <div class="text-center sm:text-left">
+                        <p class="text-xs font-bold text-white">¿Te gustó esta cita?</p>
+                        <p class="text-[11px] text-[#E3D2EC]/80">Descarga una tarjeta de 1080x1080 px para WhatsApp o Instagram.</p>
+                    </div>
+                    <button onclick="downloadQuoteCard()" type="button" class="w-full sm:w-auto bg-[#D6248A] hover:bg-[#b01c70] text-white text-xs font-extrabold px-5 py-2.5 rounded-xl shadow-xs transition flex items-center justify-center gap-2 shrink-0">
+                        <i class="fa-solid fa-download"></i>
+                        <span>Descargar Imagen 1x1</span>
+                    </button>
+                </div>
+            </section>
+
+            <!-- BLOQUE 3: LIBROS RECOMENDADOS -->
+            <section class="space-y-4">
+                <h3 class="font-serif font-black text-lg sm:text-xl text-[#3D0E35] flex items-center gap-2">
+                    <i class="fa-solid fa-book text-[#D6248A]"></i>
+                    <span>Libros Recomendados</span>
+                </h3>
+                
+                <div id="books-container" class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    <!-- Inyectado dinámicamente sin latencia -->
+                </div>
+            </section>
+
+            <!-- BLOQUE 4: SESIÓN DIAGNÓSTICO 1 A 1 -->
+            <section class="bg-white rounded-3xl p-6 sm:p-8 border-2 border-[#E3D2EC] shadow-xs text-center space-y-4">
+                <div class="inline-flex items-center justify-center w-12 h-12 rounded-full bg-[#E3D2EC] text-[#3D0E35] text-xl font-bold mb-1">
+                    🎯
+                </div>
+                <h3 class="font-serif font-black text-xl text-[#3D0E35]">
+                    Sesión Inicial de Diagnóstico (1 a 1)
+                </h3>
+                <p class="text-xs sm:text-sm text-[#3D0E35]/80 max-w-lg mx-auto leading-relaxed">
+                    Una sesión de 60 minutos para evaluar tu situación actual, estructurar tus prioridades y crear un plan de acción basado en principios bíblicos.
                 </p>
-            </footer>
+                <a href="https://wa.me/31682315021?text=Hola%20Fari,%20quiero%20agendar%20mi%20Sesión%20Inicial%20de%20Diagnóstico%201%20a%201" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 bg-[#25D366] hover:bg-[#20bd59] text-white text-xs sm:text-sm font-extrabold px-6 py-3 rounded-2xl shadow-xs transition transform hover:-translate-y-0.5">
+                    <i class="fa-brands fa-whatsapp text-lg"></i>
+                    <span>Agendar Sesión por WhatsApp</span>
+                </a>
+            </section>
 
-        </div>
-    </main>
+        </main>
+    </div>
 
-    <!-- CANVAS OCULTO PARA EXPORTAR IMAGEN 1X1 (1080x1080) -->
-    <canvas id="exportCanvas" width="1080" height="1080" class="hidden"></canvas>
+    <!-- FOOTER MINIMALISTA -->
+    <footer class="border-t border-[#E3D2EC] bg-white py-6 text-center text-xs text-[#3D0E35]/70">
+        <p class="font-bold">Fari Alomía — Sabiduría • Fe • Negocios</p>
+        <p class="text-[11px] mt-1"><a href="./" class="underline hover:text-[#D6248A]">farialomia.site</a> &copy; 2026</p>
+    </footer>
 
-    <!-- MOTOR JAVASCRIPT DINÁMICO -->
+    <!-- CANVAS OCULTO PARA GENERAR TARJETA 1x1 -->
+    <canvas id="quoteCanvas" width="1080" height="1080" class="hidden"></canvas>
+
+    <!-- INLINE DATA PARA CERO LATENCIA DE RED (INSTANTÁNEO) -->
     <script>
-        let topicData = null;
+        const INLINE_DATA = {
+            "finanzas": {
+                "tema": "finanzas",
+                "titulo": "Finanzas & Diezmo",
+                "subtitulo": "Principios bíblicos de mayordomía, presupuesto consciente, salida de deudas y administración con propósito eterno.",
+                "badge": "Mayordomía & Economía Bíblica",
+                "parabola": {
+                    "titulo": "La Parábola de los Talentos",
+                    "pasaje": "Mateo 25:14-30",
+                    "texto": "Jesús enseña que Dios entrega recursos y talentos a cada persona según su capacidad. El siervo fiel multiplica lo confiado con inteligencia e iniciativa; el siervo temeroso esconde el dinero y lo pierde. Dios no premia la inactividad, sino la administración diligente y fructífera.",
+                    "aplicacionPractica": "Aplica esto evaluando qué recursos o habilidades tienes hoy en tus manos. Diseña un plan de presupuesto y multiplica tus ingresos sin permitir que el temor al fracaso paralice tu administración."
+                },
+                "versiculoDestacado": {
+                    "texto": "Honra al Señor con tus bienes y con las primicias de todos tus frutos; y serán llenos tus graneros con abundancia.",
+                    "cita": "Proverbios 3:9-10"
+                },
+                "fraseCelebre": {
+                    "texto": "Gana todo lo que puedas, ahorra todo lo que puedas, y da todo lo que puedas.",
+                    "autor": "John Wesley"
+                },
+                "libros": [
+                    { "titulo": "¿Cómo Llego a Fin de Mes?", "autor": "Dr. Andrés Panasiuk", "descripcion": "El manual fundamental para ordenar los gastos familiares, eliminar deudas y construir salud financiera basada en principios de sabiduría bíblica.", "link": "https://amazon.com" },
+                    { "titulo": "La Transformación Total de su Dinero", "autor": "Dave Ramsey", "descripcion": "Un plan probado paso a paso para salir de deudas, armar un fondo de emergencia sólido y construir riqueza con libertad.", "link": "https://amazon.com" }
+                ]
+            },
+            "tiempo": {
+                "tema": "tiempo",
+                "titulo": "Tiempo & Planificación",
+                "subtitulo": "Estrategia frente a la prisa, venciendo la procrastinación, priorizando lo eterno y ordenando nuestros días con sabiduría.",
+                "badge": "Gestión del Tiempo & Enfoque",
+                "parabola": {
+                    "titulo": "La Construcción de la Torre",
+                    "pasaje": "Lucas 14:28-30",
+                    "texto": "Jesús resalta la importancia decisiva de la planificación previa: '¿Quién de vosotros, queriendo edificar una torre, no se sienta primero y calcula los costos, a ver si tiene lo que necesita para acabarla?'.",
+                    "aplicacionPractica": "Aplica esto sentándote a estructurar tu semana antes de que comience. Define tus metas con anticipación y calcula los recursos necesarios para que ningún proyecto quede a medio construir."
+                },
+                "versiculoDestacado": {
+                    "texto": "Enséñanos de tal modo a contar nuestros días, que traigamos al corazón sabiduría.",
+                    "cita": "Salmos 90:12"
+                },
+                "fraseCelebre": {
+                    "texto": "El futuro es algo que cada uno alcanza a la velocidad de sesenta minutos por hora, haga lo que haga, sea quien sea.",
+                    "autor": "C.S. Lewis"
+                },
+                "libros": [
+                    { "titulo": "Lo Que Importa Es Lo Primero", "autor": "Stephen Covey", "descripcion": "Cómo organizar tu vida guiándote por principios y prioridades profundas en lugar de reaccionar a las urgencias diarias.", "link": "https://amazon.com" },
+                    { "titulo": "Tráguese ese Sapo", "autor": "Brian Tracy", "descripcion": "21 formas efectivas para dejar de procrastinar y hacer más en menos tiempo enfrentando las tareas más desafiantes primero.", "link": "https://amazon.com" }
+                ]
+            },
+            "negocios": {
+                "tema": "negocios",
+                "titulo": "Negocios & Emprendimiento",
+                "subtitulo": "Excelencia profesional, integridad comercial, liderazgo servidor y vocación económica como servicio directo a Dios.",
+                "badge": "Emprendimiento con Propósito",
+                "parabola": {
+                    "titulo": "La Perla de Gran Precio",
+                    "pasaje": "Mateo 13:45-46",
+                    "texto": "Un comerciante busca perlas finas y, al hallar una de gran valor, vende todo lo que tiene para comprarla. Representa el discernimiento estratégico para reconocer las oportunidades trascendentes e invertir en ellas.",
+                    "aplicacionPractica": "Cultiva la visión estratégica en tus negocios. Identifica la verdadera propuesta de valor que resuelve problemas reales con ética, calidad y propósito."
+                },
+                "versiculoDestacado": {
+                    "texto": "Y todo lo que hagáis, hacedlo de corazón, como para el Señor y no para los hombres.",
+                    "cita": "Colosenses 3:23"
+                },
+                "fraseCelebre": {
+                    "texto": "Un zapatero cristiano cumple su deber no poniendo pequeñas cruces en los zapatos, sino haciendo el mejor calzado posible.",
+                    "autor": "Martin Lutero"
+                },
+                "libros": [
+                    { "titulo": "Empresa con Propósito", "autor": "Ken Blanchard", "descripcion": "Cómo integrar valores éticos sólidos y un liderazgo servicial en la cultura de tu empresa o emprendimiento.", "link": "https://amazon.com" },
+                    { "titulo": "El Mito del Emprendedor", "autor": "Michael E. Gerber", "descripcion": "Por qué la mayoría de los pequeños negocios no funcionan y qué hacer para construir un sistema que crezca con éxito.", "link": "https://amazon.com" }
+                ]
+            },
+            "habitos": {
+                "tema": "habitos",
+                "titulo": "Hábitos & Disciplina",
+                "subtitulo": "Dominio propio, carácter perseverante, rutinas devocionales y la ley inexorable de la siembra y la cosecha diaria.",
+                "badge": "Dominio Propio & Consistencia",
+                "parabola": {
+                    "titulo": "La Casa sobre la Roca",
+                    "pasaje": "Mateo 7:24-27",
+                    "texto": "Jesús enseña que quien escucha sus palabras y las pone en práctica edifica su casa sobre la roca. Las tormentas vinieron, pero la casa se mantuvo firme porque tenía cimientos sólidos.",
+                    "aplicacionPractica": "Los hábitos son los cimientos sobre los que descansa tu vida. La consistencia diaria en pequeñas acciones edifica un carácter inquebrantable."
+                },
+                "versiculoDestacado": {
+                    "texto": "No nos cansemos, pues, de hacer bien; porque a su tiempo cosecharemos, si no desmayamos.",
+                    "cita": "Gálatas 6:9"
+                },
+                "fraseCelebre": {
+                    "texto": "No te elevas al nivel de tus metas, desciendes al nivel de tus sistemas.",
+                    "autor": "James Clear"
+                },
+                "libros": [
+                    { "titulo": "Hábitos Atómicos", "autor": "James Clear", "descripcion": "Un método probado para desarrollar buenos hábitos, eliminar los malos y mejorar un 1% cada día.", "link": "https://amazon.com" },
+                    { "titulo": "La Disciplina de la Gracia", "autor": "Jerry Bridges", "descripcion": "Cómo cultivar la santidad, el carácter y la constancia personal motivados por el amor y la gracia de Dios.", "link": "https://amazon.com" }
+                ]
+            }
+        };
+
+        let currentTopicData = null;
 
         document.addEventListener('DOMContentLoaded', () => {
             const urlParams = new URLSearchParams(window.location.search);
-            const tema = urlParams.get('tema') || 'finanzas';
-            loadTopicData(tema);
+            const topicKey = urlParams.get('tema') || 'finanzas';
+            
+            // Renderizado síncrono e instantáneo (0ms)
+            currentTopicData = INLINE_DATA[topicKey] || INLINE_DATA['finanzas'];
+            renderTopicData(currentTopicData);
         });
 
-        async function loadTopicData(tema) {
-            const loadingEl = document.getElementById('loading-state');
-            const contentEl = document.getElementById('content-container');
+        function renderTopicData(data) {
+            document.getElementById('topic-badge').innerText = data.badge || 'Mentoría';
+            document.getElementById('topic-title').innerText = data.titulo || '';
+            document.getElementById('topic-subtitle').innerText = data.subtitulo || '';
 
-            try {
-                const response = await fetch(`data/${tema}.json`);
-                if (!response.ok) throw new Error(`Error al cargar datos para: ${tema}`);
-                
-                topicData = await response.json();
-                renderTopicContent(topicData);
-
-                loadingEl.classList.add('hidden');
-                contentEl.classList.remove('hidden');
-            } catch (err) {
-                console.error("Error loading topic JSON:", err);
-                loadingEl.innerHTML = `
-                    <div class="bg-white border-2 border-red-200 rounded-3xl p-8 max-w-lg mx-auto space-y-4">
-                        <i class="fa-solid fa-triangle-exclamation text-red-500 text-3xl"></i>
-                        <h3 class="font-serif font-bold text-lg text-[#3D0E35]">Tema no encontrado</h3>
-                        <p class="text-xs text-[#3D0E35]/80">No pudimos cargar la sección solicitada. Vuelve a la página principal de mentoría.</p>
-                        <a href="./#sec-mentoring" class="inline-block bg-[#3D0E35] text-white text-xs font-bold px-6 py-2.5 rounded-xl">Volver a Mentoría</a>
-                    </div>
-                `;
+            if (data.parabola) {
+                document.getElementById('parabola-titulo').innerText = data.parabola.titulo || '';
+                document.getElementById('parabola-pasaje').innerText = data.parabola.pasaje || '';
+                document.getElementById('parabola-texto').innerText = `"${data.parabola.texto || ''}"`;
+                document.getElementById('parabola-aplicacion').innerText = data.parabola.aplicacionPractica || '';
             }
-        }
 
-        function renderTopicContent(data) {
-            // Document Title
-            document.title = `${data.titulo} | Mentoría Fari Alomía`;
+            if (data.versiculoDestacado) {
+                document.getElementById('versiculo-texto').innerText = `"${data.versiculoDestacado.texto}"`;
+                document.getElementById('versiculo-cita').innerText = `— ${data.versiculoDestacado.cita}`;
+            }
 
-            // Badge & Header Banner
-            document.getElementById('topic-badge').innerHTML = `<i class="fa-solid fa-book-bible text-[#D6248A]"></i> ${data.badge}`;
-            document.getElementById('topic-title').textContent = data.titulo;
-            document.getElementById('topic-subtitle').textContent = data.subtitulo;
-            document.getElementById('topic-hero-banner').style.backgroundImage = `url('${data.bgImage}')`;
+            if (data.fraseCelebre) {
+                document.getElementById('frase-texto').innerText = `"${data.fraseCelebre.texto}"`;
+                document.getElementById('frase-autor').innerText = `— ${data.fraseCelebre.autor}`;
+            }
 
-            # Parábola
-            document.getElementById('parabola-title').textContent = data.parabola.titulo;
-            document.getElementById('parabola-passage').textContent = data.parabola.pasaje;
-            document.getElementById('parabola-img').src = data.parabola.imagen;
-            document.getElementById('parabola-text').textContent = data.parabola.texto;
-            document.getElementById('parabola-app').textContent = data.parabola.aplicacionPractica;
-
-            # Versículo Destacado
-            document.getElementById('featured-verse-text').textContent = `"${data.versiculoDestacado.texto}"`;
-            document.getElementById('featured-verse-cite').textContent = data.versiculoDestacado.cita;
-
-            # Canvas button setup
-            document.getElementById('btn-download-canvas').onclick = (e) => {
-                e.preventDefault();
-                generateCanvasImage(data.versiculoDestacado.texto, data.versiculoDestacado.cita, data.titulo);
-            };
-
-            # Frase Célebre
-            document.getElementById('quote-text').textContent = `"${data.fraseCelebre.texto}"`;
-            document.getElementById('quote-author').textContent = `— ${data.fraseCelebre.autor}`;
-            document.getElementById('quote-context').textContent = data.fraseCelebre.contexto;
-
-            # Versículos
-            renderVersesList(data.versiculos);
-
-            # Live Search Event
-            document.getElementById('verse-search-input').oninput = (e) => {
-                const query = e.target.value.toLowerCase().trim();
-                const filtered = data.versiculos.filter(item => 
-                    item.texto.toLowerCase().includes(query) || 
-                    item.cita.toLowerCase().includes(query) ||
-                    (item.categoria && item.categoria.toLowerCase().includes(query))
-                );
-                renderVersesList(filtered);
-            };
-
-            # Libros
-            const booksContainer = document.getElementById('books-grid');
-            booksContainer.innerHTML = data.libros.map(book => `
-                <div class="bg-[#F6F2F9] border border-[#E3D2EC] rounded-2xl p-5 flex flex-col justify-between space-y-3">
-                    <div class="space-y-1.5">
-                        <span class="text-[10px] text-[#D6248A] uppercase font-black tracking-widest bg-[#D6248A]/10 px-2.5 py-0.5 rounded-full border border-[#D6248A]/20">Libro Recomendado</span>
-                        <h4 class="font-serif font-black text-[#3D0E35] text-base pt-1">${book.titulo}</h4>
-                        <span class="text-xs text-[#3D0E35]/70 font-bold block">Por: ${book.autor}</span>
-                        <p class="text-xs text-[#3D0E35]/85 font-medium leading-relaxed pt-1">${book.descripcion}</p>
-                    </div>
-                    <div class="pt-2">
-                        <a href="${book.link}" target="_blank" class="w-full bg-white hover:bg-[#3D0E35] text-[#3D0E35] hover:text-white border border-[#E3D2EC] font-black text-xs py-2.5 rounded-xl transition text-center flex items-center justify-center gap-1.5 shadow-sm">
-                            Ver en Amazon <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
+            const booksContainer = document.getElementById('books-container');
+            if (data.libros && data.libros.length > 0) {
+                booksContainer.innerHTML = data.libros.map(b => `
+                    <div class="bg-white p-5 rounded-2xl border border-[#E3D2EC] shadow-xs flex flex-col justify-between space-y-3">
+                        <div>
+                            <span class="text-[10px] font-black uppercase text-[#D6248A] tracking-wider">${escapeHtml(b.autor)}</span>
+                            <h4 class="font-serif font-black text-base text-[#3D0E35] mt-0.5">${escapeHtml(b.titulo)}</h4>
+                            <p class="text-xs text-[#3D0E35]/80 mt-1.5 leading-relaxed">${escapeHtml(b.descripcion)}</p>
+                        </div>
+                        <a href="${escapeHtml(b.link)}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-xs font-extrabold text-[#3D0E35] hover:text-[#D6248A] transition pt-2">
+                            <span>Ver en Amazon</span>
+                            <i class="fa-solid fa-arrow-right text-[10px]"></i>
                         </a>
                     </div>
-                </div>
-            `).join('');
-        }
-
-        function renderVersesList(verses) {
-            const grid = document.getElementById('verses-grid');
-            if (verses.length === 0) {
-                grid.innerHTML = `
-                    <div class="col-span-full text-center py-8 text-xs text-[#3D0E35]/60 font-semibold">
-                        No se encontraron versículos que coincidan con tu búsqueda.
-                    </div>
-                `;
-                return;
+                `).join('');
             }
-
-            grid.innerHTML = verses.map(v => `
-                <div class="bg-[#F6F2F9] border border-[#E3D2EC] rounded-2xl p-5 flex flex-col justify-between space-y-3 hover:border-[#3D0E35] transition">
-                    <p class="text-xs sm:text-sm font-serif italic text-[#3D0E35] font-medium leading-relaxed">
-                        "${v.texto}"
-                    </p>
-                    <div class="flex items-center justify-between pt-2 border-t border-[#E3D2EC]/60">
-                        <span class="text-xs font-extrabold text-[#D6248A]">${v.cita}</span>
-                        ${v.categoria ? `<span class="text-[10px] font-bold bg-white text-[#3D0E35]/80 px-2.5 py-0.5 rounded-full border border-[#E3D2EC]">${v.categoria}</span>` : ''}
-                    </div>
-                </div>
-            `).join('');
         }
 
-        function handleSendReflection(e) {
-            e.preventDefault();
-            const name = document.getElementById('reflection-name').value || 'Anónimo';
-            const email = document.getElementById('reflection-email').value;
-            const msg = document.getElementById('reflection-msg').value;
-
-            const subject = encodeURIComponent(`Reflexión Mentoría (${topicData ? topicData.titulo : 'General'}) - ${name}`);
-            const body = encodeURIComponent(`Nombre: ${name}\nCorreo: ${email}\nTema: ${topicData ? topicData.titulo : 'General'}\n\nMensaje / Petición:\n${msg}\n\nEnviado desde farialomia.site/mentoria.html`);
-
-            window.location.href = `mailto:contacto@farialomia.site?subject=${subject}&body=${body}`;
+        function escapeHtml(str) {
+            if (!str) return '';
+            return str.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
         }
 
-        # GENERADOR DE IMAGEN CUADRADA 1X1 (1080x1080 px) EN CANVAS
-        function generateCanvasImage(mainText, citeText, categoryTitle) {
-            const canvas = document.getElementById('exportCanvas');
-            if (!canvas) return;
+        function downloadQuoteCard() {
+            if (!currentTopicData || !currentTopicData.versiculoDestacado) return;
+            
+            const canvas = document.getElementById('quoteCanvas');
             const ctx = canvas.getContext('2d');
-            const S = 1080;
 
-            # Fondo Oscuro Elegante Sobrio
-            ctx.fillStyle = '#090d12';
-            ctx.fillRect(0, 0, S, S);
+            ctx.fillStyle = '#3D0E35';
+            ctx.fillRect(0, 0, 1080, 1080);
 
-            # Textura interna suave
-            ctx.fillStyle = '#0f141c';
-            ctx.fillRect(30, 30, S - 60, S - 60);
-
-            # Marco exterior e interior dorado
             ctx.strokeStyle = '#c9a84c';
-            ctx.lineWidth = 4;
-            ctx.strokeRect(40, 40, S - 80, S - 80);
+            ctx.lineWidth = 12;
+            ctx.strokeRect(50, 50, 980, 980);
 
-            ctx.strokeStyle = 'rgba(201, 168, 76, 0.35)';
-            ctx.lineWidth = 1.5;
-            ctx.strokeRect(55, 55, S - 110, S - 110);
-
-            # Header Oficial FARI ALOMÍA
+            ctx.fillStyle = '#E3D2EC';
+            ctx.font = '900 28px "Plus Jakarta Sans", sans-serif';
             ctx.textAlign = 'center';
-            ctx.fillStyle = '#c9a84c';
-            ctx.font = 'bold 34px "Plus Jakarta Sans", sans-serif';
-            ctx.fillText('FARI ALOMÍA', S / 2, 120);
+            ctx.fillText('FARI ALOMÍA | SABIDURÍA • FE • NEGOCIOS', 540, 140);
 
-            ctx.fillStyle = '#8b949e';
-            ctx.font = '600 16px "Plus Jakarta Sans", sans-serif';
-            ctx.fillText('SABIDURÍA • FE • NEGOCIOS', S / 2, 150);
-
-            # Línea divisoria dorada
-            ctx.strokeStyle = '#c9a84c';
-            ctx.lineWidth = 2;
+            ctx.strokeStyle = '#D6248A';
+            ctx.lineWidth = 3;
             ctx.beginPath();
-            ctx.moveTo(S / 2 - 60, 180);
-            ctx.lineTo(S / 2 + 60, 180);
+            ctx.moveTo(340, 170);
+            ctx.lineTo(740, 170);
             ctx.stroke();
 
-            # Categoría
-            ctx.fillStyle = 'rgba(201, 168, 76, 0.9)';
-            ctx.font = 'bold 20px "Plus Jakarta Sans", sans-serif';
-            ctx.fillText(categoryTitle.toUpperCase(), S / 2, 290);
+            ctx.fillStyle = '#FFFFFF';
+            ctx.font = 'italic 700 42px "Playfair Display", serif';
+            
+            const verseText = `"${currentTopicData.versiculoDestacado.texto}"`;
+            wrapText(ctx, verseText, 540, 420, 840, 58);
 
-            # Cita Principal
-            ctx.fillStyle = '#ffffff';
-            ctx.font = 'italic 36px "Playfair Display", Georgia, serif';
-            wrapText(ctx, '"' + mainText + '"', S / 2, 420, 820, 56);
+            ctx.fillStyle = '#D6248A';
+            ctx.font = '800 36px "Plus Jakarta Sans", sans-serif';
+            ctx.fillText(`— ${currentTopicData.versiculoDestacado.cita}`, 540, 780);
 
-            # Autor / Pasaje Bíblico
-            ctx.fillStyle = '#c9a84c';
-            ctx.font = 'bold 28px "Plus Jakarta Sans", sans-serif';
-            ctx.fillText('— ' + citeText, S / 2, 820);
+            ctx.fillStyle = '#E3D2EC';
+            ctx.font = '600 24px "Plus Jakarta Sans", sans-serif';
+            ctx.fillText('farialomia.site', 540, 960);
 
-            # Membrete URL Footer
-            ctx.fillStyle = '#c9a84c';
-            ctx.font = 'bold 22px "Plus Jakarta Sans", sans-serif';
-            ctx.fillText('farialomia.site', S / 2, 960);
-
-            # Descargar archivo PNG
             const link = document.createElement('a');
-            link.download = `fari-alomia-${categoryTitle.toLowerCase().replace(/[^a-z0-9]/g, '-')}.png`;
+            link.download = `fari-alomia-${currentTopicData.tema || 'mentoria'}.png`;
             link.href = canvas.toDataURL('image/png');
             link.click();
         }
 
-        function wrapText(context, text, x, y, maxWidth, lineHeight) {
+        function wrapText(ctx, text, x, y, maxWidth, lineHeight) {
             const words = text.split(' ');
             let line = '';
-            const lines = [];
+            let currentY = y;
 
             for (let n = 0; n < words.length; n++) {
                 const testLine = line + words[n] + ' ';
-                const metrics = context.measureText(testLine);
-                if (metrics.width > maxWidth && n > 0) {
-                    lines.push(line);
+                const metrics = ctx.measureText(testLine);
+                const testWidth = metrics.width;
+                if (testWidth > maxWidth && n > 0) {
+                    ctx.fillText(line, x, currentY);
                     line = words[n] + ' ';
+                    currentY += lineHeight;
                 } else {
                     line = testLine;
                 }
             }
-            lines.push(line);
-
-            let startY = y - ((lines.length - 1) * lineHeight) / 2;
-            for (let k = 0; k < lines.length; k++) {
-                context.fillText(lines[k].trim(), x, startY + (k * lineHeight));
-            }
+            ctx.fillText(line, x, currentY);
         }
     </script>
 </body>
