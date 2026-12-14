@@ -13,22 +13,22 @@
     </script>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mentoría & Principios de Vida | Fari Alomía</title>
+    <title>Mentoría Estratégica & Principios de Vida | Fari Alomía</title>
     
     <!-- Meta Tags SEO & Open Graph -->
-    <meta name="description" content="Mentoría Estratégica con Sabiduría Bíblica. Fari Alomía — Sabiduría • Fe • Negocios.">
+    <meta name="description" content="Explorador de Sabiduría Bíblica por Temas: Parábolas de Jesús, Versículos, Pensamientos Cristianos y Libros. Fari Alomía — Sabiduría • Fe • Negocios.">
     <meta property="og:title" content="Mentoría Estratégica | Fari Alomía">
-    <meta property="og:description" content="Parábolas de Jesús, Catálogo de Versículos Bíblicos y Libros Recomendados para tu crecimiento integral.">
+    <meta property="og:description" content="Parábolas de Jesús, Versículos Bíblicos, Pensamientos de autores cristianos y Libros Recomendados.">
     <meta property="og:image" content="https://farialomia.site/assets/og-image.jpg">
     <meta property="og:url" content="https://farialomia.site/mentoria.html">
     
     <!-- Tailwind CSS CDN -->
     <script src="https://cdn.tailwindcss.com"></script>
     
-    <!-- FontAwesome 6 (cargado de forma asíncrona no bloqueante) -->
+    <!-- FontAwesome 6 (no bloqueante) -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" media="print" onload="this.media='all'">
     
-    <!-- Google Fonts con font-display: swap -->
+    <!-- Google Fonts -->
     <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;0,900;1,600;1,700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     
     <script>
@@ -57,113 +57,89 @@
     <div>
         <!-- NAVBAR LIMPIA -->
         <header class="sticky top-0 z-50 bg-[#F6F2F9]/90 backdrop-blur-md border-b border-[#E3D2EC]">
-            <div class="max-w-4xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
+            <div class="max-w-5xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
                 <a href="./" class="inline-flex items-center gap-2 text-xs sm:text-sm font-extrabold text-[#3D0E35] hover:text-[#D6248A] transition bg-white/80 hover:bg-white px-3.5 py-1.5 rounded-full border border-[#E3D2EC] shadow-xs">
                     <i class="fa-solid fa-arrow-left text-xs"></i>
                     <span>Volver a farialomia.site</span>
                 </a>
                 <span class="text-xs font-black tracking-wider uppercase text-[#3D0E35]/60 hidden sm:inline">
-                    Sabiduría • Fe • Negocios
+                    FARI ALOMÍA • Mentoría & Fe
                 </span>
             </div>
         </header>
 
-        <!-- ENCABEZADO PRINCIPAL DE LA TEMÁTICA -->
-        <section class="max-w-4xl mx-auto px-4 sm:px-6 pt-8 pb-6 text-center">
-            <span id="topic-badge" class="inline-block bg-[#E3D2EC] text-[#3D0E35] text-[11px] font-black uppercase tracking-widest px-3.5 py-1 rounded-full mb-3 shadow-xs">
-                Mentoría
-            </span>
-            <h1 id="topic-title" class="font-serif font-black text-2xl sm:text-4xl text-[#3D0E35] mb-2 leading-tight">
-                --
-            </h1>
-            <p id="topic-subtitle" class="text-xs sm:text-base text-[#3D0E35]/80 max-w-2xl mx-auto font-medium leading-relaxed">
-                --
-            </p>
+        <!-- BANNER SUPERIOR CON FOTO DE FONDO Y VERSÍCULO CLAVE DEL DÍA -->
+        <section id="hero-banner" class="relative bg-[#3D0E35] text-white py-12 px-4 sm:px-6 overflow-hidden">
+            <div id="hero-bg" class="absolute inset-0 bg-cover bg-center opacity-25 mix-blend-overlay"></div>
+            <div class="relative max-w-4xl mx-auto text-center space-y-4">
+                <span id="topic-badge" class="inline-block bg-[#D6248A] text-white text-[11px] font-black uppercase tracking-widest px-3.5 py-1 rounded-full shadow-xs">
+                    Mentoría
+                </span>
+                <h1 id="topic-title" class="font-serif font-black text-2xl sm:text-4xl leading-tight">
+                    --
+                </h1>
+                
+                <!-- CARD VERSÍCULO CLAVE DEL DÍA -->
+                <div class="bg-white/10 backdrop-blur-md p-6 sm:p-8 rounded-3xl border border-white/15 max-w-3xl mx-auto space-y-3 shadow-md">
+                    <span class="text-[10px] font-black uppercase tracking-widest text-[#E3D2EC]">
+                        Versículo Clave del Día
+                    </span>
+                    <p id="key-verse-text" class="font-serif italic font-bold text-lg sm:text-2xl text-white leading-relaxed">
+                        "--"
+                    </p>
+                    <cite id="key-verse-cite" class="block text-xs sm:text-sm font-black text-[#D6248A] not-italic">
+                        --
+                    </cite>
+                </div>
+            </div>
         </section>
 
-        <!-- CONTENIDO PRINCIPAL STREAMLINED -->
-        <main class="max-w-4xl mx-auto px-4 sm:px-6 space-y-8 pb-12">
-            
-            <!-- BLOQUE 1: PARÁBOLA DE JESÚS -->
-            <section class="bg-white rounded-3xl p-6 sm:p-8 border border-[#E3D2EC] shadow-xs space-y-4">
-                <div class="flex items-center justify-between border-b border-[#E3D2EC]/60 pb-3">
-                    <span class="text-xs font-black text-[#D6248A] uppercase tracking-wider">
-                        <i class="fa-solid fa-book-bible mr-1.5"></i> Parábola de Jesús
-                    </span>
-                    <span id="parabola-pasaje" class="text-xs font-bold bg-[#F6F2F9] text-[#3D0E35] px-2.5 py-1 rounded-md border border-[#E3D2EC]">
-                        --
-                    </span>
+        <!-- NAVEGACIÓN POR SUB-PESTAÑAS INTERACTIVAS -->
+        <section class="max-w-5xl mx-auto px-4 sm:px-6 pt-8 pb-4">
+            <div class="flex flex-wrap items-center justify-center gap-2 border-b border-[#E3D2EC] pb-4">
+                <button type="button" id="tab-btn-parabolas" onclick="switchSubTab('parabolas')" class="subtab-btn flex items-center gap-2 text-xs sm:text-sm font-extrabold px-4 py-2.5 rounded-2xl border transition bg-[#3D0E35] text-white border-[#3D0E35]">
+                    <i class="fa-solid fa-book-bible"></i>
+                    <span>Parábolas de Jesús</span>
+                </button>
+
+                <button type="button" id="tab-btn-versiculos" onclick="switchSubTab('versiculos')" class="subtab-btn flex items-center gap-2 text-xs sm:text-sm font-extrabold px-4 py-2.5 rounded-2xl border transition bg-white text-[#3D0E35] border-[#E3D2EC] hover:border-[#3D0E35]">
+                    <i class="fa-solid fa-scroll"></i>
+                    <span>Versículos Bíblicos</span>
+                </button>
+
+                <button type="button" id="tab-btn-pensamientos" onclick="switchSubTab('pensamientos')" class="subtab-btn flex items-center gap-2 text-xs sm:text-sm font-extrabold px-4 py-2.5 rounded-2xl border transition bg-white text-[#3D0E35] border-[#E3D2EC] hover:border-[#3D0E35]">
+                    <i class="fa-solid fa-[#3D0E35] fa-lightbulb"></i>
+                    <span>Pensamientos Cristianos</span>
+                </button>
+
+                <button type="button" id="tab-btn-libros" onclick="switchSubTab('libros')" class="subtab-btn flex items-center gap-2 text-xs sm:text-sm font-extrabold px-4 py-2.5 rounded-2xl border transition bg-white text-[#3D0E35] border-[#E3D2EC] hover:border-[#3D0E35]">
+                    <i class="fa-solid fa-book"></i>
+                    <span>Libros Recomendados</span>
+                </button>
+            </div>
+        </section>
+
+        <!-- CONTENIDOS DE LAS SUB-PESTAÑAS -->
+        <main class="max-w-5xl mx-auto px-4 sm:px-6 pb-12 space-y-12">
+
+            <!-- 1. PESTAÑA: PARÁBOLAS DE JESÚS -->
+            <div id="subtab-content-parabolas" class="tab-pane space-y-6">
+                <div class="text-center max-w-xl mx-auto">
+                    <h3 class="font-serif font-black text-xl text-[#3D0E35]">Enseñanzas y Parábolas</h3>
+                    <p class="text-xs text-[#3D0E35]/80">Historias contadas por Jesús para transformar nuestro entendimiento y vida diaria.</p>
                 </div>
 
-                <h2 id="parabola-titulo" class="font-serif font-black text-xl sm:text-2xl text-[#3D0E35]">
-                    --
-                </h2>
-
-                <p id="parabola-texto" class="text-xs sm:text-sm text-[#3D0E35]/85 leading-relaxed italic font-serif bg-[#F6F2F9]/50 p-4 rounded-2xl border-l-4 border-[#3D0E35]">
-                    --
-                </p>
-
-                <div class="bg-[#E3D2EC]/30 p-4 rounded-2xl border border-[#E3D2EC] space-y-1">
-                    <span class="text-[11px] font-black uppercase tracking-wider text-[#3D0E35]">
-                        💡 Aplicación Práctica para tu Vida
-                    </span>
-                    <p id="parabola-aplicacion" class="text-xs sm:text-sm text-[#3D0E35] font-medium leading-relaxed">
-                        --
-                    </p>
+                <div id="parabolas-container" class="space-y-6">
+                    <!-- Inyectado dinámicamente -->
                 </div>
-            </section>
+            </div>
 
-            <!-- BLOQUE 2: VERSÍCULO DESTACADO & FRASE CÉLEBRE + GENERADOR 1x1 -->
-            <section class="bg-gradient-to-br from-[#3D0E35] to-[#250821] text-white rounded-3xl p-6 sm:p-8 shadow-sm space-y-6 relative overflow-hidden">
-                <div class="space-y-4">
-                    <span class="inline-block bg-[#D6248A] text-white text-[10px] font-black uppercase tracking-widest px-3 py-0.5 rounded-full">
-                        Principio Bíblico Destacado
-                    </span>
-                    
-                    <blockquote class="space-y-2">
-                        <p id="versiculo-texto" class="font-serif font-bold text-lg sm:text-2xl leading-snug text-[#E3D2EC]">
-                            "--"
-                        </p>
-                        <cite id="versiculo-cita" class="block text-xs sm:text-sm font-extrabold text-[#D6248A] not-italic">
-                            --
-                        </cite>
-                    </blockquote>
-
-                    <hr class="border-white/10 my-4">
-
-                    <div class="space-y-1">
-                        <p id="frase-texto" class="text-xs sm:text-sm text-white/90 italic font-serif">
-                            "--"
-                        </p>
-                        <span id="frase-autor" class="block text-xs font-bold text-[#E3D2EC]">
-                            --
-                        </span>
-                    </div>
-                </div>
-
-                <!-- BOTÓN GENERADOR 1x1 DE ESTE VERSÍCULO -->
-                <div class="pt-2 flex flex-col sm:flex-row items-center justify-between gap-3 bg-white/10 p-4 rounded-2xl border border-white/15">
-                    <div class="text-center sm:text-left">
-                        <p class="text-xs font-bold text-white">¿Quieres compartir esta cita?</p>
-                        <p class="text-[11px] text-[#E3D2EC]/80">Descarga una imagen de 1080x1080 px para WhatsApp o Stories.</p>
-                    </div>
-                    <button onclick="downloadFeaturedQuote()" type="button" class="w-full sm:w-auto bg-[#D6248A] hover:bg-[#b01c70] text-white text-xs font-extrabold px-5 py-2.5 rounded-xl shadow-xs transition flex items-center justify-center gap-2 shrink-0">
-                        <i class="fa-solid fa-download"></i>
-                        <span>Descargar Imagen 1x1</span>
-                    </button>
-                </div>
-            </section>
-
-            <!-- BLOQUE 3: CATÁLOGO COMPLETO DE VERSÍCULOS DEDICADOS (CON BUSCADOR) -->
-            <section class="bg-white rounded-3xl p-6 sm:p-8 border border-[#E3D2EC] shadow-xs space-y-6">
-                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-b border-[#E3D2EC]/60 pb-4">
+            <!-- 2. PESTAÑA: VERSÍCULOS BÍBLICOS -->
+            <div id="subtab-content-versiculos" class="tab-pane hidden space-y-6">
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 bg-white p-5 rounded-3xl border border-[#E3D2EC] shadow-xs">
                     <div>
-                        <span class="text-xs font-black text-[#D6248A] uppercase tracking-wider">
-                            <i class="fa-solid fa-book-open mr-1.5"></i> Biblioteca de Sabiduría
-                        </span>
-                        <h3 class="font-serif font-black text-xl text-[#3D0E35] mt-0.5">
-                            Versículos Bíblicos sobre este Tema
-                        </h3>
+                        <h3 class="font-serif font-black text-xl text-[#3D0E35]">Versículos Bíblicos del Tema</h3>
+                        <p class="text-xs text-[#3D0E35]/80">Pasajes bíblicos ordenados con descarga de tarjeta 1x1 para redes.</p>
                     </div>
                     <!-- BUSCADOR -->
                     <div class="relative w-full sm:w-64">
@@ -172,7 +148,7 @@
                     </div>
                 </div>
 
-                <!-- FILTROS POR CATEGORÍA -->
+                <!-- CATEGORÍAS -->
                 <div id="category-pills" class="flex flex-wrap gap-2">
                     <!-- Inyectado dinámicamente -->
                 </div>
@@ -181,35 +157,77 @@
                 <div id="verses-grid" class="grid grid-cols-1 md:grid-cols-2 gap-4">
                     <!-- Inyectado dinámicamente -->
                 </div>
-            </section>
+            </div>
 
-            <!-- BLOQUE 4: LIBROS RECOMENDADOS -->
-            <section class="space-y-4">
-                <h3 class="font-serif font-black text-lg sm:text-xl text-[#3D0E35] flex items-center gap-2">
-                    <i class="fa-solid fa-book text-[#D6248A]"></i>
-                    <span>Libros Recomendados</span>
-                </h3>
-                
+            <!-- 3. PESTAÑA: PENSAMIENTOS CRISTIANOS (CON PÁRRAFOS COMPLETOS) -->
+            <div id="subtab-content-pensamientos" class="tab-pane hidden space-y-6">
+                <div class="text-center max-w-xl mx-auto">
+                    <h3 class="font-serif font-black text-xl text-[#3D0E35]">Pensamientos de Líderes Cristianos Reales</h3>
+                    <p class="text-xs text-[#3D0E35]/80">Reflexiones profundas de John Wesley, C.S. Lewis, Charles Spurgeon, Dave Ramsey y más con párrafos completos de lectura.</p>
+                </div>
+
+                <div id="thoughts-container" class="space-y-6">
+                    <!-- Inyectado dinámicamente con desplegables -->
+                </div>
+            </div>
+
+            <!-- 4. PESTAÑA: LIBROS RECOMENDADOS -->
+            <div id="subtab-content-libros" class="tab-pane hidden space-y-6">
+                <div class="text-center max-w-xl mx-auto">
+                    <h3 class="font-serif font-black text-xl text-[#3D0E35]">Lecturas Esenciales</h3>
+                    <p class="text-xs text-[#3D0E35]/80">Libros recomendados con enlaces directos para profundizar.</p>
+                </div>
+
                 <div id="books-container" class="grid grid-cols-1 sm:grid-cols-2 gap-4">
                     <!-- Inyectado dinámicamente -->
                 </div>
-            </section>
+            </div>
 
-            <!-- BLOQUE 5: SESIÓN DIAGNÓSTICO 1 A 1 -->
-            <section class="bg-white rounded-3xl p-6 sm:p-8 border-2 border-[#E3D2EC] shadow-xs text-center space-y-4">
-                <div class="inline-flex items-center justify-center w-12 h-12 rounded-full bg-[#E3D2EC] text-[#3D0E35] text-xl font-bold mb-1">
-                    🎯
+            <!-- FORMULARIO DE REFLEXIÓN / PETICIÓN DE ORACIÓN AL PIE -->
+            <section class="bg-white rounded-3xl p-6 sm:p-8 border-2 border-[#E3D2EC] shadow-xs space-y-6">
+                <div class="text-center max-w-xl mx-auto space-y-1">
+                    <span class="text-xs font-black uppercase tracking-wider text-[#D6248A]">
+                        <i class="fa-solid fa-envelope-open-text mr-1"></i> Comparte tu Reflexión
+                    </span>
+                    <h3 class="font-serif font-black text-xl sm:text-2xl text-[#3D0E35]">
+                        Escribe qué entendiste o envía tu petición de oración
+                    </h3>
+                    <p class="text-xs text-[#3D0E35]/80">
+                        Envía un mensaje privado a Fari Alomía con tu aprendizaje de la lectura o tu motivo de oración confidencial.
+                    </p>
                 </div>
-                <h3 class="font-serif font-black text-xl text-[#3D0E35]">
-                    Sesión Inicial de Diagnóstico (1 a 1)
-                </h3>
-                <p class="text-xs sm:text-sm text-[#3D0E35]/80 max-w-lg mx-auto leading-relaxed">
-                    Una sesión de 60 minutos para evaluar tu situación actual, estructurar tus prioridades y crear un plan de acción basado en principios bíblicos.
-                </p>
-                <a href="https://wa.me/31682315021?text=Hola%20Fari,%20quiero%20agendar%20mi%20Sesión%20Inicial%20de%20Diagnóstico%201%20a%201" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 bg-[#25D366] hover:bg-[#20bd59] text-white text-xs sm:text-sm font-extrabold px-6 py-3 rounded-2xl shadow-xs transition transform hover:-translate-y-0.5">
-                    <i class="fa-brands fa-whatsapp text-lg"></i>
-                    <span>Agendar Sesión por WhatsApp</span>
-                </a>
+
+                <form onsubmit="handleReflectionSubmit(event)" class="max-w-2xl mx-auto space-y-4">
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        <div>
+                            <label class="block text-xs font-extrabold text-[#3D0E35] mb-1">Tu Nombre</label>
+                            <input type="text" id="user-name" required placeholder="Ej. Juan Pérez" class="w-full bg-[#F6F2F9] text-xs font-medium text-[#3D0E35] px-3.5 py-2.5 rounded-xl border border-[#E3D2EC] focus:outline-none focus:border-[#3D0E35] transition">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-extrabold text-[#3D0E35] mb-1">Tipo de Mensaje</label>
+                            <select id="message-type" class="w-full bg-[#F6F2F9] text-xs font-bold text-[#3D0E35] px-3.5 py-2.5 rounded-xl border border-[#E3D2EC] focus:outline-none focus:border-[#3D0E35] transition">
+                                <option value="Reflexión">Reflexión sobre lo leído</option>
+                                <option value="Petición de Oración">Petición de Oración Confidencial</option>
+                                <option value="Consulta">Consulta sobre Mentoría</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div>
+                        <label class="block text-xs font-extrabold text-[#3D0E35] mb-1">Tu Correo Electrónico</label>
+                        <input type="email" id="user-email" required placeholder="tu@email.com" class="w-full bg-[#F6F2F9] text-xs font-medium text-[#3D0E35] px-3.5 py-2.5 rounded-xl border border-[#E3D2EC] focus:outline-none focus:border-[#3D0E35] transition">
+                    </div>
+
+                    <div>
+                        <label class="block text-xs font-extrabold text-[#3D0E35] mb-1">Tu Mensaje o Reflexión</label>
+                        <textarea id="user-message" rows="4" required placeholder="Escribe aquí lo que Dios habló a tu corazón o tu petición..." class="w-full bg-[#F6F2F9] text-xs font-medium text-[#3D0E35] p-3.5 rounded-xl border border-[#E3D2EC] focus:outline-none focus:border-[#3D0E35] transition"></textarea>
+                    </div>
+
+                    <button type="submit" class="w-full bg-[#3D0E35] hover:bg-[#250821] text-white text-xs font-extrabold py-3.5 rounded-xl shadow-xs transition flex items-center justify-center gap-2">
+                        <i class="fa-solid fa-paper-plane"></i>
+                        <span>Enviar Mensaje a Fari Alomía</span>
+                    </button>
+                </form>
             </section>
 
         </main>
@@ -224,39 +242,55 @@
     <!-- CANVAS OCULTO PARA GENERAR TARJETA 1x1 -->
     <canvas id="quoteCanvas" width="1080" height="1080" class="hidden"></canvas>
 
-    <!-- INLINE DATA Y LÓGICA DE EXPLORADOR -->
+    <!-- DATOS INLINE CON PARÁBOLAS MÚLTIPLES Y PÁRRAFOS COMPLETOS DE PENSAMIENTOS -->
     <script>
         const INLINE_DATA = {
             "finanzas": {
                 "tema": "finanzas",
                 "titulo": "Finanzas & Diezmo",
-                "subtitulo": "Principios bíblicos de mayordomía, presupuesto consciente, salida de deudas y administración con propósito eterno.",
                 "badge": "Mayordomía & Economía Bíblica",
-                "parabola": {
-                    "titulo": "La Parábola de los Talentos",
-                    "pasaje": "Mateo 25:14-30",
-                    "texto": "Jesús enseña que Dios entrega recursos y talentos a cada persona según su capacidad. El siervo fiel multiplica lo confiado con inteligencia e iniciativa; el siervo temeroso esconde el dinero y lo pierde. Dios no premia la inactividad, sino la administración diligente y fructífera.",
-                    "aplicacionPractica": "Aplica esto evaluando qué recursos o habilidades tienes hoy en tus manos. Diseña un plan de presupuesto y multiplica tus ingresos sin permitir que el temor al fracaso paralice tu administración."
-                },
+                "bgImage": "https://images.unsplash.com/photo-1579621970563-ebec7560ff3e?w=1200&auto=format&fit=crop&q=80",
                 "versiculoDestacado": {
                     "texto": "Honra al Señor con tus bienes y con las primicias de todos tus frutos; y serán llenos tus graneros con abundancia.",
                     "cita": "Proverbios 3:9-10"
                 },
-                "fraseCelebre": {
-                    "texto": "Gana todo lo que puedas, ahorra todo lo que puedas, y da todo lo que puedas.",
-                    "autor": "John Wesley"
-                },
+                "parabolas": [
+                    {
+                        "titulo": "La Parábola de los Talentos (Jesús hablando)",
+                        "pasaje": "Mateo 25:14-30",
+                        "imagen": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?w=600&auto=format&fit=crop&q=80",
+                        "resumen": "Jesús enseña que Dios entrega recursos a cada persona según su capacidad. El siervo fiel multiplica lo confiado con iniciativa; el temeroso esconde su talento y lo pierde. Dios no premia el miedo ni la inactividad, sino la administración diligente.",
+                        "aplicacion": "Aplica esto evaluando qué recursos o habilidades tienes en tus manos hoy. Crea un plan de presupuesto consciente y multiplica tus ingresos sin dejar que el temor paralice tu administración."
+                    },
+                    {
+                        "titulo": "El Rico Insensato (Jesús hablando)",
+                        "pasaje": "Lucas 12:13-21",
+                        "imagen": "https://images.unsplash.com/photo-1559526324-4b87b5e36e44?w=600&auto=format&fit=crop&q=80",
+                        "resumen": "Jesús advierte sobre la codicia y la falsa seguridad en la riqueza acumulada solo para egoísmo. Un hombre rico planea construir graneros más grandes para descansar, pero Dios le dice: 'Necio, esta noche vienen a pedirte tu alma; y lo que has provisto, ¿de quién será?'.",
+                        "aplicacion": "La verdadera riqueza no se mide por lo que acumulas para ti mismo, sino por ser 'rico para con Dios' mediante la generosidad y el propósito eterno."
+                    }
+                ],
                 "versiculos": [
                     { "texto": "Honra al Señor con tus bienes y con las primicias de todos tus frutos; y serán llenos tus graneros con abundancia.", "cita": "Proverbios 3:9-10", "categoria": "Diezmo & Primicias" },
                     { "texto": "El rico se enseñorea de los pobres, y el que toma prestado es siervo del que presta.", "cita": "Proverbios 22:7", "categoria": "Deudas" },
                     { "texto": "Sé diligente en conocer el estado de tus ovejas, y mira con cuidado por tus rebaños.", "cita": "Proverbios 27:23", "categoria": "Presupuesto" },
-                    { "texto": "Traed todos los diezmos al alfolí y haya alimento en mi casa; y probadme ahora en esto, dice el Señor de los ejércitos.", "cita": "Malaquías 3:10", "categoria": "Diezmo & Promesas" },
+                    { "texto": "Traed todos los diezmos al alfolí y haya alimento en mi casa; y probadme ahora en esto, dice el Señor.", "cita": "Malaquías 3:10", "categoria": "Diezmo & Promesas" },
                     { "texto": "Las riquezas de vanidad disminuirán; pero el que recoge con mano laboriosa las aumentará.", "cita": "Proverbios 13:11", "categoria": "Ahorro & Trabajo" },
-                    { "texto": "No os hagáis tesoros en la tierra, donde la polilla y el orín corrompen... sino haceos tesoros en el cielo.", "cita": "Mateo 6:19-20", "categoria": "Propósito Eterno" },
-                    { "texto": "Porque la raíz de todos los males es el amor al dinero, el cual codiciando algunos, se extraviaron de la fe.", "cita": "1 Timoteo 6:10", "categoria": "Corazón & Actitud" },
-                    { "texto": "El hombre de verdad tendrá muchas bendiciones; mas el que se apresura a enriquecerse no quedará sin castigo.", "cita": "Proverbios 28:20", "categoria": "Paciencia & Ética" },
-                    { "texto": "Cada uno dé como propuso en su corazón: no con tristeza, ni por necesidad, porque Dios ama al dador alegre.", "cita": "2 Corintios 9:7", "categoria": "Generosidad" },
-                    { "texto": "Mi Dios, pues, suplirá todo lo que os falta conforme a sus riquezas en gloria en Cristo Jesús.", "cita": "Filipenses 4:19", "categoria": "Provisión Divina" }
+                    { "texto": "Cada uno dé como propuso en su corazón: no con tristeza, ni por necesidad, porque Dios ama al dador alegre.", "cita": "2 Corintios 9:7", "categoria": "Generosidad" }
+                ],
+                "pensamientos": [
+                    {
+                        "autor": "John Wesley",
+                        "titulo": "El uso cristiano del dinero (Sermón 50)",
+                        "extracto": "Gana todo lo que puedas, ahorra todo lo que puedas, y da todo lo que puedas.",
+                        "textoCompleto": "El dinero no es malo en sí mismo; es un instrumento extraordinario que Dios nos confía para hacer el bien. Debemos ganarlo con honestidad e industria, ahorrarlo evitando el lujo desperdiciado y los caprichos vanos, y darlo con libertad de corazón para aliviar la necesidad de los demás y extender el Reino de Dios en la tierra."
+                    },
+                    {
+                        "autor": "Dave Ramsey",
+                        "titulo": "El principio de la mayordomía real",
+                        "extracto": "No somos dueños de nada; somos administradores del dueño del universo.",
+                        "textoCompleto": "Cuando entiendes que Dios es el dueño absoluto de todo lo que posees en tu cuenta bancaria y tu negocio, tu perspectiva sobre el dinero cambia por completo. Ya no te preocupas con angustia posesiva, sino que administras con fidelidad, prudencia y visión bíblica a largo plazo."
+                    }
                 ],
                 "libros": [
                     { "titulo": "¿Cómo Llego a Fin de Mes?", "autor": "Dr. Andrés Panasiuk", "descripcion": "El manual fundamental para ordenar los gastos familiares, eliminar deudas y construir salud financiera basada en principios de sabiduría bíblica.", "link": "https://amazon.com" },
@@ -266,31 +300,47 @@
             "tiempo": {
                 "tema": "tiempo",
                 "titulo": "Tiempo & Planificación",
-                "subtitulo": "Estrategia frente a la prisa, venciendo la procrastinación, priorizando lo eterno y ordenando nuestros días con sabiduría.",
                 "badge": "Gestión del Tiempo & Enfoque",
-                "parabola": {
-                    "titulo": "La Construcción de la Torre",
-                    "pasaje": "Lucas 14:28-30",
-                    "texto": "Jesús resalta la importancia decisiva de la planificación previa: '¿Quién de vosotros, queriendo edificar una torre, no se sienta primero y calcula los costos, a ver si tiene lo que necesita para acabarla?'.",
-                    "aplicacionPractica": "Aplica esto sentándote a estructurar tu semana antes de que comience. Define tus metas con anticipación y calcula los recursos necesarios para que ningún proyecto quede a medio construir."
-                },
+                "bgImage": "https://images.unsplash.com/photo-1509198397868-475647b2a1e5?w=1200&auto=format&fit=crop&q=80",
                 "versiculoDestacado": {
                     "texto": "Enséñanos de tal modo a contar nuestros días, que traigamos al corazón sabiduría.",
                     "cita": "Salmos 90:12"
                 },
-                "fraseCelebre": {
-                    "texto": "El futuro es algo que cada uno alcanza a la velocidad de sesenta minutos por hora, haga lo que haga, sea quien sea.",
-                    "autor": "C.S. Lewis"
-                },
+                "parabolas": [
+                    {
+                        "titulo": "La Construcción de la Torre (Jesús hablando)",
+                        "pasaje": "Lucas 14:28-30",
+                        "imagen": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=600&auto=format&fit=crop&q=80",
+                        "resumen": "Jesús resalta la necesidad de la planificación estratégica: '¿Quién de vosotros, queriendo edificar una torre, no se sienta primero y calcula los costos, a ver si tiene lo que necesita para acabarla? No sea que después de haber puesto el cimiento no pueda terminarla'.",
+                        "aplicacion": "Aplica esto sentándote a estructurar tu semana con anticipación. Calcula los recursos necesarios para que tus proyectos se completen con excelencia."
+                    },
+                    {
+                        "titulo": "Las Diez Vírgenes y la Preparación (Jesús hablando)",
+                        "pasaje": "Mateo 25:1-13",
+                        "imagen": "https://images.unsplash.com/photo-1518495973542-4542c06a5843?w=600&auto=format&fit=crop&q=80",
+                        "resumen": "Jesús advierte sobre la anticipación y la prudencia en el tiempo: cinco vírgenes eran prudentes y llevaron aceite de reserva; las otras cinco insensatas lo dejaron para el final y se quedaron fuera. El tiempo se gestiona antes de la crisis, no durante ella.",
+                        "aplicacion": "Prepara tus sistemas y reservas de tiempo con prudencia. La procrastinación es enemiga de las oportunidades trascendentes."
+                    }
+                ],
                 "versiculos": [
                     { "texto": "Enséñanos de tal modo a contar nuestros días, que traigamos al corazón sabiduría.", "cita": "Salmos 90:12", "categoria": "Conciencia del Tiempo" },
-                    { "texto": "Mirad, pues, con dilgencia cómo andéis, no como necios sino como sabios, aprovechando bien el tiempo, porque los días son malos.", "cita": "Efesios 5:15-16", "categoria": "Aprovechar el Tiempo" },
+                    { "texto": "Mirad, pues, con diligencia cómo andéis, no como necios sino como sabios, aprovechando bien el tiempo.", "cita": "Efesios 5:15-16", "categoria": "Aprovechar el Tiempo" },
                     { "texto": "Todo tiene su tiempo, y todo lo que se quiere debajo del cielo tiene su hora.", "cita": "Eclesiastés 3:1", "categoria": "Temporadas" },
-                    { "texto": "La perezosa mano empobrece; mas la mano de los diligentes enriquece.", "cita": "Proverbios 10:4", "categoria": "Diligencia" },
-                    { "texto": "Los pensamientos del diligente ciertamente tienden a la abundancia; mas todo el que se apresura alocadamente, de cierto va a la pobreza.", "cita": "Proverbios 21:5", "categoria": "Planificación" },
-                    { "texto": "Ve a la hormiga, oh perezoso, mira sus caminos, y sé sabio; la cual no teniendo capitán... prepara en el verano su comida.", "cita": "Proverbios 6:6-8", "categoria": "Anticipación" },
-                    { "texto": "Por nada estéis afanosos, sino sean conocidas vuestras peticiones delante de Dios en toda oración.", "cita": "Filipenses 4:6", "categoria": "Paz vs Prisa" },
-                    { "texto": "Buscad primeramente el reino de Dios y su justicia, y todas estas cosas os serán añadidas.", "cita": "Mateo 6:33", "categoria": "Prioridades" }
+                    { "texto": "Los pensamientos del diligente ciertamente tienden a la abundancia; mas todo el que se apresura alocadamente va a la pobreza.", "cita": "Proverbios 21:5", "categoria": "Planificación" }
+                ],
+                "pensamientos": [
+                    {
+                        "autor": "C.S. Lewis",
+                        "titulo": "El peso del presente",
+                        "extracto": "El futuro es algo que cada uno alcanza a la velocidad de sesenta minutos por hora.",
+                        "textoCompleto": "Dios quiere que los hombres estén preocupados principalmente por dos cosas: por la eternidad misma, y por el presente. El presente es el punto en el que el tiempo toca la eternidad. Es en el momento presente donde se experimenta toda la gracia y donde se toman las decisiones de fe real."
+                    },
+                    {
+                        "autor": "Charles Spurgeon",
+                        "titulo": "El valor incalculable de cada hora",
+                        "extracto": "El tiempo es corto, la obra es grande y la eternidad es infinita.",
+                        "textoCompleto": "No pierdas las horas doradas de la mañana en vacilación ni pereza. Un día desperdiciado es una oportunidad perdida para glorificar a Dios y servir a tu prójimo. Administra tus minutos con celo santo, sabiendo que darás cuenta de cómo utilizaste el aliento de vida que se te concedió."
+                    }
                 ],
                 "libros": [
                     { "titulo": "Lo Que Importa Es Lo Primero", "autor": "Stephen Covey", "descripcion": "Cómo organizar tu vida guiándote por principios y prioridades profundas en lugar de reaccionar a las urgencias diarias.", "link": "https://amazon.com" },
@@ -300,69 +350,77 @@
             "negocios": {
                 "tema": "negocios",
                 "titulo": "Negocios & Emprendimiento",
-                "subtitulo": "Excelencia profesional, integridad comercial, liderazgo servidor y vocación económica como servicio directo a Dios.",
                 "badge": "Emprendimiento con Propósito",
-                "parabola": {
-                    "titulo": "La Perla de Gran Precio",
-                    "pasaje": "Mateo 13:45-46",
-                    "texto": "Un comerciante busca perlas finas y, al hallar una de gran valor, vende todo lo que tiene para comprarla. Representa el discernimiento estratégico para reconocer las oportunidades trascendentes e invertir en ellas.",
-                    "aplicacionPractica": "Cultiva la visión estratégica en tus negocios. Identifica la verdadera propuesta de valor que resuelve problemas reales con ética, calidad y propósito."
-                },
+                "bgImage": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=1200&auto=format&fit=crop&q=80",
                 "versiculoDestacado": {
                     "texto": "Y todo lo que hagáis, hacedlo de corazón, como para el Señor y no para los hombres.",
                     "cita": "Colosenses 3:23"
                 },
-                "fraseCelebre": {
-                    "texto": "Un zapatero cristiano cumple su deber no poniendo pequeñas cruces en los zapatos, sino haciendo el mejor calzado posible.",
-                    "autor": "Martin Lutero"
-                },
+                "parabolas": [
+                    {
+                        "titulo": "La Perla de Gran Precio (Jesús hablando)",
+                        "pasaje": "Mateo 13:45-46",
+                        "imagen": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=600&auto=format&fit=crop&q=80",
+                        "resumen": "Un comerciante busca perlas finas y, al hallar una de gran valor, vende todo lo que tiene para comprarla. Representa el discernimiento estratégico para reconocer las oportunidades trascendentes e invertir en ellas.",
+                        "aplicacion": "Cultiva la visión estratégica en tus emprendimientos. Identifica propuestas de valor sólidas que resuelvan problemas reales con excelencia y propósito."
+                    },
+                    {
+                        "titulo": "Los Trabajadores de la Viña (Jesús hablando)",
+                        "pasaje": "Mateo 20:1-16",
+                        "imagen": "https://images.unsplash.com/photo-1509198397868-475647b2a1e5?w=600&auto=format&fit=crop&q=80",
+                        "resumen": "Un señor de la viña contrata trabajadores a distintas horas del día y acuerda pagar lo justo a cada uno, mostrando soberanía, justicia en los pactos y generosidad superior.",
+                        "aplicacion": "Cumple siempre tus acuerdos comerciales con integridad intachable y trata a tus colaboradores con la dignidad y justicia que agradan a Dios."
+                    }
+                ],
                 "versiculos": [
                     { "texto": "Y todo lo que hagáis, hacedlo de corazón, como para el Señor y no para los hombres.", "cita": "Colosenses 3:23", "categoria": "Excelencia Profesional" },
                     { "texto": "Pesa falsa y medida falsa, ambas cosas son abominación al Señor.", "cita": "Proverbios 20:10", "categoria": "Integridad Comercial" },
-                    { "texto": "¿Has visto hombre solícito en su trabajo? Delante de los reyes estará; no estará delante de los de baja condición.", "cita": "Proverbios 22:29", "categoria": "Diligencia & Prestigio" },
-                    { "texto": "En todo trabajo hay fruto; mas las vanas palabras de los labios tan solo empobrecen.", "cita": "Proverbios 14:23", "categoria": "Acción vs Discurso" },
-                    { "texto": "Encomienda al Señor tus obras, y tus pensamientos serán afirmados.", "cita": "Proverbios 16:3", "categoria": "Proyectos & Dios" },
-                    { "texto": "Mejor es lo poco con justicia que la muchedumbre de frutos sin derecho.", "cita": "Proverbios 16:8", "categoria": "Ética Comercial" },
-                    { "texto": "Los planes bien pensados multiplican las ganancias; los apresurados conducen a la pobreza.", "cita": "Proverbios 21:5", "categoria": "Estrategia" },
-                    { "texto": "El que siembra escasamente, también segará escasamente; y el que siembra generosamente, generosamente también segará.", "cita": "2 Corintios 9:6", "categoria": "Inversión & Siembra" }
+                    { "texto": "¿Has visto hombre solícito en su trabajo? Delante de los reyes estará.", "cita": "Proverbios 22:29", "categoria": "Diligencia" }
+                ],
+                "pensamientos": [
+                    {
+                        "autor": "Martin Lutero",
+                        "titulo": "La santidad en el trabajo ordinario",
+                        "extracto": "Un zapatero cristiano cumple su deber haciendo el mejor calzado posible.",
+                        "textoCompleto": "No hay separación entre lo sagrado y lo secular en el trabajo de un creyente. Dios es glorificado cuando un comerciante vende con balanzas justas, cuando un artesano construye con calidad intachable y cuando un líder sirve a su equipo con humildad. Tu trabajo profesional es tu primer campo de servicio a Dios."
+                    }
                 ],
                 "libros": [
-                    { "titulo": "Empresa con Propósito", "autor": "Ken Blanchard", "descripcion": "Cómo integrar valores éticos sólidos y un liderazgo servicial en la cultura de tu empresa o emprendimiento.", "link": "https://amazon.com" },
-                    { "titulo": "El Mito del Emprendedor", "autor": "Michael E. Gerber", "descripcion": "Por qué la mayoría de los pequeños negocios no funcionan y qué hacer para construir un sistema que crezca con éxito.", "link": "https://amazon.com" }
+                    { "titulo": "Empresa con Propósito", "autor": "Ken Blanchard", "descripcion": "Cómo integrar valores éticos sólidos y un liderazgo servicial en la cultura de tu empresa o emprendimiento.", "link": "https://amazon.com" }
                 ]
             },
             "habitos": {
                 "tema": "habitos",
                 "titulo": "Hábitos & Disciplina",
-                "subtitulo": "Dominio propio, carácter perseverante, rutinas devocionales y la ley inexorable de la siembra y la cosecha diaria.",
                 "badge": "Dominio Propio & Consistencia",
-                "parabola": {
-                    "titulo": "La Casa sobre la Roca",
-                    "pasaje": "Mateo 7:24-27",
-                    "texto": "Jesús enseña que quien escucha sus palabras y las pone en práctica edifica su casa sobre la roca. Las tormentas vinieron, pero la casa se mantuvo firme porque tenía cimientos sólidos.",
-                    "aplicacionPractica": "Los hábitos son los cimientos sobre los que descansa tu vida. La consistencia diaria en pequeñas acciones edifica un carácter inquebrantable."
-                },
+                "bgImage": "https://images.unsplash.com/photo-1499209974431-9dddcece7f88?w=1200&auto=format&fit=crop&q=80",
                 "versiculoDestacado": {
                     "texto": "No nos cansemos, pues, de hacer bien; porque a su tiempo cosecharemos, si no desmayamos.",
                     "cita": "Gálatas 6:9"
                 },
-                "fraseCelebre": {
-                    "texto": "No te elevas al nivel de tus metas, desciendes al nivel de tus sistemas.",
-                    "autor": "James Clear"
-                },
+                "parabolas": [
+                    {
+                        "titulo": "La Casa sobre la Roca (Jesús hablando)",
+                        "pasaje": "Mateo 7:24-27",
+                        "imagen": "https://images.unsplash.com/photo-1518495973542-4542c06a5843?w=600&auto=format&fit=crop&q=80",
+                        "resumen": "Jesús enseña que quien escucha sus palabras y las pone en práctica edifica su casa sobre la roca. Las tormentas vinieron, pero la casa se mantuvo firme porque tenía cimientos sólidos.",
+                        "aplicacion": "Los hábitos son los cimientos sobre los que descansa tu vida. La consistencia diaria en pequeñas acciones edifica un carácter inquebrantable."
+                    }
+                ],
                 "versiculos": [
                     { "texto": "No nos cansemos, pues, de hacer bien; porque a su tiempo cosecharemos, si no desmayamos.", "cita": "Gálatas 6:9", "categoria": "Perseverancia" },
-                    { "texto": "Porque no nos ha dado Dios espíritu de cobardía, sino de poder, de amor y de dominio propio.", "cita": "2 Timoteo 1:7", "categoria": "Dominio Propio" },
-                    { "texto": "Como ciudad derribada y sin muro es el hombre cuyo espíritu no tiene rienda.", "cita": "Proverbios 25:28", "categoria": "Autocontrol" },
-                    { "texto": "Todo aquel que lucha, de todo se abstiene; ellos, a la verdad, para recibir una corona corruptible, pero nosotros, una incorruptible.", "cita": "1 Corintios 9:25", "categoria": "Disciplina" },
-                    { "texto": "No os engañéis; Dios no puede ser burlado: pues todo lo que el hombre sembrare, eso también segará.", "cita": "Gálatas 6:7", "categoria": "Ley de la Siembra" },
-                    { "texto": "Por tanto, hermanos míos amados, estad firmes y constantes, creciendo en la obra del Señor siempre.", "cita": "1 Corintios 15:58", "categoria": "Consistencia" },
-                    { "texto": "Disciplínate a ti mismo para la piedad; porque el ejercicio corporal para poco es provechoso, pero la piedad para todo aprovecha.", "cita": "1 Timoteo 4:7-8", "categoria": "Hábitos Espirituales" },
-                    { "texto": "Mejor es el que tarda en airarse que el fuerte; y el que se señorea de su espíritu que el que toma una ciudad.", "cita": "Proverbios 16:32", "categoria": "Carácter & Paz" }
+                    { "texto": "Porque no nos ha dado Dios espíritu de cobardía, sino de poder, de amor y de dominio propio.", "cita": "2 Timoteo 1:7", "categoria": "Dominio Propio" }
+                ],
+                "pensamientos": [
+                    {
+                        "autor": "James Clear",
+                        "titulo": "El poder de los sistemas sobre las metas",
+                        "extracto": "No te elevas al nivel de tus metas, desciendes al nivel de tus sistemas.",
+                        "textoCompleto": "Las metas son útiles para establecer la dirección, pero los sistemas son mejores para hacer progresos reales. Cuando cambias tus hábitos diarios e instalas rutinas constantes, los resultados a largo plazo se cuidan solos."
+                    }
                 ],
                 "libros": [
-                    { "titulo": "Hábitos Atómicos", "autor": "James Clear", "descripcion": "Un método probado para desarrollar buenos hábitos, eliminar los malos y mejorar un 1% cada día.", "link": "https://amazon.com" },
-                    { "titulo": "La Disciplina de la Gracia", "autor": "Jerry Bridges", "descripcion": "Cómo cultivar la santidad, el carácter y la constancia personal motivados por el amor y la gracia de Dios.", "link": "https://amazon.com" }
+                    { "titulo": "Hábitos Atómicos", "autor": "James Clear", "descripcion": "Un método probado para desarrollar buenos hábitos, eliminar los malos y mejorar un 1% cada día.", "link": "https://amazon.com" }
                 ]
             }
         };
@@ -381,26 +439,39 @@
         function renderTopicData(data) {
             document.getElementById('topic-badge').innerText = data.badge || 'Mentoría';
             document.getElementById('topic-title').innerText = data.titulo || '';
-            document.getElementById('topic-subtitle').innerText = data.subtitulo || '';
 
-            if (data.parabola) {
-                document.getElementById('parabola-titulo').innerText = data.parabola.titulo || '';
-                document.getElementById('parabola-pasaje').innerText = data.parabola.pasaje || '';
-                document.getElementById('parabola-texto').innerText = `"${data.parabola.texto || ''}"`;
-                document.getElementById('parabola-aplicacion').innerText = data.parabola.aplicacionPractica || '';
+            if (data.bgImage) {
+                document.getElementById('hero-bg').style.backgroundImage = `url('${data.bgImage}')`;
             }
 
             if (data.versiculoDestacado) {
-                document.getElementById('versiculo-texto').innerText = `"${data.versiculoDestacado.texto}"`;
-                document.getElementById('versiculo-cita').innerText = `— ${data.versiculoDestacado.cita}`;
+                document.getElementById('key-verse-text').innerText = `"${data.versiculoDestacado.texto}"`;
+                document.getElementById('key-verse-cite').innerText = `— ${data.versiculoDestacado.cita}`;
             }
 
-            if (data.fraseCelebre) {
-                document.getElementById('frase-texto').innerText = `"${data.fraseCelebre.texto}"`;
-                document.getElementById('frase-autor').innerText = `— ${data.fraseCelebre.autor}`;
+            // 1. RENDER PARÁBOLAS
+            const parabolasContainer = document.getElementById('parabolas-container');
+            const parabolas = data.parabolas || [];
+            if (parabolas.length > 0) {
+                parabolasContainer.innerHTML = parabolas.map(p => `
+                    <div class="bg-white p-6 rounded-3xl border border-[#E3D2EC] shadow-xs flex flex-col md:flex-row gap-6 items-start">
+                        ${p.imagen ? `<img src="${p.imagen}" alt="${escapeHtml(p.titulo)}" class="w-full md:w-48 h-40 object-cover rounded-2xl border border-[#E3D2EC] shrink-0">` : ''}
+                        <div class="space-y-3 flex-1">
+                            <div class="flex items-center justify-between">
+                                <span class="text-xs font-bold text-[#D6248A] bg-[#F6F2F9] px-3 py-1 rounded-md border border-[#E3D2EC]">${escapeHtml(p.pasaje)}</span>
+                            </div>
+                            <h4 class="font-serif font-black text-lg text-[#3D0E35]">${escapeHtml(p.titulo)}</h4>
+                            <p class="text-xs sm:text-sm text-[#3D0E35]/85 italic font-serif leading-relaxed bg-[#F6F2F9]/50 p-3.5 rounded-xl border-l-4 border-[#3D0E35]">"${escapeHtml(p.resumen)}"</p>
+                            <div class="bg-[#E3D2EC]/30 p-3.5 rounded-xl border border-[#E3D2EC] space-y-1">
+                                <span class="text-[11px] font-black uppercase text-[#3D0E35]">💡 Aplicación Práctica</span>
+                                <p class="text-xs text-[#3D0E35] font-medium leading-relaxed">${escapeHtml(p.aplicacion)}</p>
+                            </div>
+                        </div>
+                    </div>
+                `).join('');
             }
 
-            // Renderizado de Categorías de Versículos
+            // 2. RENDER VERSÍCULOS
             const verses = data.versiculos || [];
             const categories = ['Todas', ...new Set(verses.map(v => v.categoria))];
             
@@ -413,7 +484,37 @@
 
             renderVersesList(verses);
 
-            // Libros
+            // 3. RENDER PENSAMIENTOS (CON PÁRRAFOS COMPLETOS DESPLEGABLES)
+            const thoughtsContainer = document.getElementById('thoughts-container');
+            const thoughts = data.pensamientos || [];
+            if (thoughts.length > 0) {
+                thoughtsContainer.innerHTML = thoughts.map((t, idx) => `
+                    <div class="bg-white p-6 rounded-3xl border border-[#E3D2EC] shadow-xs space-y-4">
+                        <div class="flex items-center justify-between border-b border-[#E3D2EC]/60 pb-3">
+                            <div>
+                                <span class="text-[10px] font-black uppercase text-[#D6248A] tracking-wider">${escapeHtml(t.autor)}</span>
+                                <h4 class="font-serif font-black text-lg text-[#3D0E35] mt-0.5">${escapeHtml(t.titulo)}</h4>
+                            </div>
+                            <span class="text-xl">💡</span>
+                        </div>
+                        
+                        <p class="font-serif italic font-bold text-sm sm:text-base text-[#3D0E35] bg-[#F6F2F9] p-4 rounded-2xl border-l-4 border-[#D6248A]">
+                            "${escapeHtml(t.extracto)}"
+                        </p>
+
+                        <!-- PÁRRAFO COMPLETO DESPLEGABLE -->
+                        <div id="thought-full-${idx}" class="hidden pt-2 border-t border-[#E3D2EC]/60 text-xs sm:text-sm text-[#3D0E35]/85 leading-relaxed font-medium">
+                            <p>${escapeHtml(t.textoCompleto)}</p>
+                        </div>
+
+                        <button type="button" onclick="toggleThoughtReadMore(${idx})" id="thought-btn-${idx}" class="inline-flex items-center gap-1.5 text-xs font-extrabold text-[#3D0E35] hover:text-[#D6248A] transition pt-1">
+                            <span>Leer reflexión completa ↓</span>
+                        </button>
+                    </div>
+                `).join('');
+            }
+
+            // 4. RENDER LIBROS
             const booksContainer = document.getElementById('books-container');
             if (data.libros && data.libros.length > 0) {
                 booksContainer.innerHTML = data.libros.map(b => `
@@ -432,6 +533,34 @@
             }
         }
 
+        // CAMBIO DE SUB-PESTAÑAS
+        function switchSubTab(tabName) {
+            const tabs = ['parabolas', 'versiculos', 'pensamientos', 'libros'];
+            tabs.forEach(t => {
+                const btn = document.getElementById(`tab-btn-${t}`);
+                const pane = document.getElementById(`subtab-content-${t}`);
+                if (t === tabName) {
+                    btn.className = 'subtab-btn flex items-center gap-2 text-xs sm:text-sm font-extrabold px-4 py-2.5 rounded-2xl border transition bg-[#3D0E35] text-white border-[#3D0E35] shadow-xs';
+                    pane.classList.remove('hidden');
+                } else {
+                    btn.className = 'subtab-btn flex items-center gap-2 text-xs sm:text-sm font-extrabold px-4 py-2.5 rounded-2xl border transition bg-white text-[#3D0E35] border-[#E3D2EC] hover:border-[#3D0E35]';
+                    pane.classList.add('hidden');
+                }
+            });
+        }
+
+        function toggleThoughtReadMore(idx) {
+            const content = document.getElementById(`thought-full-${idx}`);
+            const btn = document.getElementById(`thought-btn-${idx}`);
+            if (content.classList.contains('hidden')) {
+                content.classList.remove('hidden');
+                btn.innerHTML = '<span>Ocultar reflexión ↑</span>';
+            } else {
+                content.classList.add('hidden');
+                btn.innerHTML = '<span>Leer reflexión completa ↓</span>';
+            }
+        }
+
         function renderVersesList(verses) {
             const container = document.getElementById('verses-grid');
             if (!verses || verses.length === 0) {
@@ -439,8 +568,8 @@
                 return;
             }
 
-            container.innerHTML = verses.map((v, idx) => `
-                <div class="bg-[#F6F2F9]/60 p-4.5 rounded-2xl border border-[#E3D2EC] flex flex-col justify-between space-y-3">
+            container.innerHTML = verses.map(v => `
+                <div class="bg-white p-4.5 rounded-2xl border border-[#E3D2EC] flex flex-col justify-between space-y-3 shadow-xs">
                     <div class="space-y-2">
                         <div class="flex items-center justify-between">
                             <span class="text-[10px] font-black uppercase tracking-wider bg-[#E3D2EC] text-[#3D0E35] px-2.5 py-0.5 rounded-md">${escapeHtml(v.categoria)}</span>
@@ -490,14 +619,22 @@
             renderVersesList(filtered);
         }
 
+        function handleReflectionSubmit(e) {
+            e.preventDefault();
+            const name = document.getElementById('user-name').value;
+            const type = document.getElementById('message-type').value;
+            const email = document.getElementById('user-email').value;
+            const message = document.getElementById('user-message').value;
+
+            const subject = encodeURIComponent(`[Website] ${type} - ${name}`);
+            const body = encodeURIComponent(`Hola Fari,\n\nMi nombre es ${name} (${email}).\nTipo de mensaje: ${type}\n\n${message}\n\nTema: ${currentTopicData.titulo}`);
+
+            window.location.href = `mailto:contacto@farialomia.site?subject=${subject}&body=${body}`;
+        }
+
         function escapeHtml(str) {
             if (!str) return '';
             return str.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;").replace(/'/g, "&#39;");
-        }
-
-        function downloadFeaturedQuote() {
-            if (!currentTopicData || !currentTopicData.versiculoDestacado) return;
-            downloadCustomVerseCard(currentTopicData.versiculoDestacado.texto, currentTopicData.versiculoDestacado.cita);
         }
 
         function downloadCustomVerseCard(text, cita) {
