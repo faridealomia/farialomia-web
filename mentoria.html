@@ -72,6 +72,31 @@
             </div>
         </header>
 
+        <!-- NAVEGACIÓN DE CATEGORÍAS & BOTÓN DE DONACIÓN PAYPAL -->
+        <nav class="bg-white border-b border-[#E3D2EC] py-2.5 px-4 sticky top-16 z-40 shadow-xs">
+            <div class="max-w-5xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-3">
+                <div class="flex items-center gap-1.5 overflow-x-auto w-full sm:w-auto py-1 no-scrollbar">
+                    <button type="button" onclick="switchTopicKey('finanzas')" id="topic-nav-finanzas" class="topic-nav-btn text-xs font-extrabold px-4 py-2 rounded-full transition bg-[#3D0E35] text-white shadow-xs shrink-0">
+                        💰 Finanzas
+                    </button>
+                    <button type="button" onclick="switchTopicKey('tiempo')" id="topic-nav-tiempo" class="topic-nav-btn text-xs font-extrabold px-4 py-2 rounded-full transition bg-[#F6F2F9] text-[#3D0E35] hover:bg-[#E3D2EC] shrink-0">
+                        ⏳ Gestión del Tiempo
+                    </button>
+                    <button type="button" onclick="switchTopicKey('negocios')" id="topic-nav-negocios" class="topic-nav-btn text-xs font-extrabold px-4 py-2 rounded-full transition bg-[#F6F2F9] text-[#3D0E35] hover:bg-[#E3D2EC] shrink-0">
+                        💼 Negocios con Propósito
+                    </button>
+                    <button type="button" onclick="switchTopicKey('habitos')" id="topic-nav-habitos" class="topic-nav-btn text-xs font-extrabold px-4 py-2 rounded-full transition bg-[#F6F2F9] text-[#3D0E35] hover:bg-[#E3D2EC] shrink-0">
+                        🌱 Hábitos Cristianos
+                    </button>
+                </div>
+
+                <a href="https://www.paypal.com/donate" target="_blank" rel="noopener noreferrer" title="Donar con PayPal para apoyar el ministerio" class="inline-flex items-center gap-2 px-4 py-2 text-xs font-black bg-[#FFC439] hover:bg-[#ffb300] text-[#003087] rounded-full shadow-xs transition transform hover:scale-105 shrink-0">
+                    <i class="fa-brands fa-paypal text-sm"></i>
+                    <span>💛 Donar con PayPal</span>
+                </a>
+            </div>
+        </nav>
+
         <!-- BANNER SUPERIOR CON FOTO DE FONDO Y VERSÍCULO CLAVE DEL DÍA -->
         <section id="hero-banner" class="relative bg-[#3D0E35] text-white py-12 px-4 sm:px-6 overflow-hidden">
             <div id="hero-bg" class="absolute inset-0 bg-cover bg-center opacity-25 mix-blend-overlay"></div>
@@ -140,16 +165,15 @@
 
             <!-- 2. PESTAÑA: VERSÍCULOS BÍBLICOS -->
             <div id="subtab-content-versiculos" class="tab-pane hidden space-y-6">
-                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 bg-white p-5 rounded-none border border-[#E3D2EC] shadow-xs">
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 bg-white p-5 rounded-2xl border border-[#E3D2EC] shadow-xs">
                     <div>
                         <h3 class="font-sans font-black text-xl text-[#3D0E35]">Versículos Bíblicos del Tema</h3>
-                        <p class="text-xs text-[#3D0E35]/80">Pasajes bíblicos ordenados con descarga de tarjeta 1x1 para redes.</p>
+                        <p class="text-xs text-[#3D0E35]/80">Pasajes bíblicos seleccionados estilo Dailyverses con imagen y compartir directo.</p>
                     </div>
-                    <!-- BUSCADOR -->
-                    <div class="relative w-full sm:w-64">
-                        <i class="fa-solid fa-magnifying-glass absolute left-3.5 top-1/2 -translate-y-1/2 text-xs text-[#3D0E35]/50"></i>
-                        <input type="text" id="verse-search" oninput="filterVerses()" placeholder="Buscar versículo..." class="w-full bg-[#F6F2F9] text-xs font-medium text-[#3D0E35] pl-9 pr-3 py-2 rounded-xl border border-[#E3D2EC] focus:outline-none focus:border-[#3D0E35] transition">
-                    </div>
+                    <a href="https://www.paypal.com/donate" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3.5 py-1.5 text-xs font-black bg-[#FFC439] hover:bg-[#ffb300] text-[#003087] rounded-full shadow-xs transition">
+                        <i class="fa-brands fa-paypal text-sm"></i>
+                        <span>Donar con PayPal</span>
+                    </a>
                 </div>
 
                 <!-- CATEGORÍAS -->
@@ -255,7 +279,7 @@
             </div>
 
             <!-- PREVISUALIZACIÓN TIPO TARJETA 1x1 -->
-            <div id="modal-verse-card-preview" class="bg-[#3D0E35] text-white p-6 rounded-none border-4 border-[#c9a84c] shadow-lg text-center space-y-4 relative overflow-hidden">
+            <div id="modal-verse-card-preview" class="text-white p-8 rounded-2xl border-4 border-[#c9a84c] shadow-2xl text-center space-y-4 relative overflow-hidden bg-cover bg-center" style="background-image: linear-gradient(rgba(37, 14, 53, 0.82), rgba(37, 14, 53, 0.82)), url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=1080&auto=format&fit=crop');">
                 <div class="text-[10px] font-black uppercase tracking-widest text-[#E3D2EC]">
                     FARI ALOMÍA • SABIDURÍA & FE
                 </div>
@@ -1334,51 +1358,64 @@
             }, 2500);
         }
 
+        
+        function switchTopicKey(key) {
+            if (!INLINE_DATA[key]) return;
+            currentTopicData = INLINE_DATA[key];
+            
+            // Update active topic navigation button
+            document.querySelectorAll('.topic-nav-btn').forEach(btn => {
+                btn.className = 'topic-nav-btn text-xs font-extrabold px-4 py-2 rounded-full transition bg-[#F6F2F9] text-[#3D0E35] hover:bg-[#E3D2EC] shrink-0';
+            });
+            const activeBtn = document.getElementById(`topic-nav-${key}`);
+            if (activeBtn) {
+                activeBtn.className = 'topic-nav-btn text-xs font-extrabold px-4 py-2 rounded-full transition bg-[#3D0E35] text-white shadow-xs shrink-0';
+            }
+
+            renderTopicData(currentTopicData);
+            
+            if (window.history && window.history.pushState) {
+                window.history.pushState(null, '', `?tema=${key}`);
+            }
+        }
+
         function renderVersesList(verses) {
             const container = document.getElementById('verses-grid');
             if (!verses || verses.length === 0) {
-                container.innerHTML = `<p class="col-span-2 text-xs text-center text-[#3D0E35]/60 py-6 font-bold bg-white rounded-none border border-[#E3D2EC]">No se encontraron versículos para esta búsqueda.</p>`;
+                container.innerHTML = `<p class="col-span-2 text-xs text-center text-[#3D0E35]/60 py-6 font-bold bg-white rounded-2xl border border-[#E3D2EC]">No se encontraron versículos para esta categoría.</p>`;
                 return;
             }
 
             container.innerHTML = verses.map(v => {
-                const safeTexto = escapeHtml(v.texto).replace(/'/g, "\\'");
-                const safeCita = escapeHtml(v.cita).replace(/'/g, "\\'");
+                const safeTexto = escapeHtml(v.texto).replace(/'/g, "\'");
+                const safeCita = escapeHtml(v.cita).replace(/'/g, "\'");
                 const waText = encodeURIComponent(`"${v.texto}" — ${v.cita} (vía farialomia.site)`);
 
                 return `
-                <div class="border-b border-[#E3D2EC] pb-6 pt-4 flex flex-col justify-between space-y-4 transition-all duration-300">
-                    <div class="space-y-3">
-                        <div class="flex items-center justify-between gap-2 border-b border-[#E3D2EC]/60 pb-3">
-                            <span class="text-[11px] font-black uppercase tracking-wider bg-[#E3D2EC] text-[#3D0E35] px-3 py-1 rounded-none">${escapeHtml(v.categoria)}</span>
-                            <span class="text-xs font-black text-[#D6248A] font-sans">${escapeHtml(v.cita)}</span>
-                        </div>
-                        <!-- TIPOGRAFÍA MODERNA, CRISP Y ALTAMENTE LEGIBLE -->
-                        <p class="font-sans font-medium text-sm sm:text-base text-[#220722] leading-relaxed pt-1">
+                <div class="border-b border-[#E3D2EC] pb-6 pt-4 flex flex-col justify-between space-y-3 transition-all duration-300 hover:bg-white/40 p-3 rounded-xl">
+                    <div class="space-y-2.5">
+                        <!-- TEXTO DEL VERSÍCULO (ESTILO DAILYVERSES) -->
+                        <p class="font-sans font-medium text-sm sm:text-base text-[#220722] leading-relaxed">
                             "${escapeHtml(v.texto)}"
                         </p>
+                        
+                        <!-- CITA Y ETIQUETA / CATEGORÍA DEBAJO DEL TEXTO -->
+                        <div class="flex items-center gap-2 flex-wrap pt-0.5">
+                            <span class="text-xs font-black text-[#D6248A] font-sans">${escapeHtml(v.cita)}</span>
+                            <span class="text-[10px] font-bold uppercase tracking-wider bg-[#E3D2EC] text-[#3D0E35] px-2.5 py-0.5 rounded-full">${escapeHtml(v.categoria)}</span>
+                        </div>
                     </div>
 
-                    <!-- BARRA DE ACCIONES ESTILO DAILYVERSES -->
-                    <div class="pt-3 border-t border-[#E3D2EC]/60 flex flex-wrap items-center justify-between gap-2">
-                        <div class="flex items-center gap-1.5">
-                            <button type="button" onclick="openVerseImageModal('${safeTexto}', '${safeCita}')" title="Ver / Previsualizar Imagen" class="p-2 text-xs font-extrabold text-[#3D0E35] hover:text-[#D6248A] bg-[#F6F2F9] hover:bg-[#E3D2EC] rounded-none border border-[#E3D2EC] transition flex items-center gap-1">
-                                <i class="fa-solid fa-camera"></i>
-                                <span class="hidden sm:inline text-[11px]">Ver Imagen</span>
-                            </button>
-                            <button type="button" onclick="copyVerseToClipboard('${safeTexto}', '${safeCita}')" title="Copiar Versículo" class="p-2 text-xs font-extrabold text-[#3D0E35] hover:text-[#D6248A] bg-[#F6F2F9] hover:bg-[#E3D2EC] rounded-none border border-[#E3D2EC] transition flex items-center gap-1">
-                                <i class="fa-solid fa-copy"></i>
-                                <span class="hidden sm:inline text-[11px]">Copiar</span>
-                            </button>
-                            <a href="https://api.whatsapp.com/send?text=${waText}" target="_blank" rel="noopener noreferrer" title="Compartir en WhatsApp" class="p-2 text-xs font-extrabold text-[#25D366] hover:bg-[#25D366]/10 bg-[#F6F2F9] rounded-none border border-[#E3D2EC] transition flex items-center gap-1">
-                                <i class="fa-brands fa-whatsapp text-sm"></i>
-                            </a>
-                        </div>
-
-                        <button type="button" onclick="downloadCustomVerseCard('${safeTexto}', '${safeCita}')" class="inline-flex items-center gap-1.5 text-xs font-extrabold text-[#3D0E35] hover:text-white bg-[#F6F2F9] hover:bg-[#3D0E35] px-3.5 py-1.5 rounded-full border border-[#E3D2EC] transition shadow-xs">
-                            <i class="fa-solid fa-download text-[10px]"></i>
-                            <span>Descargar 1x1</span>
+                    <!-- BARRA DE ACCIONES ESTILO DAILYVERSES (SÓLO VER IMAGEN Y WHATSAPP) -->
+                    <div class="pt-2 border-t border-[#E3D2EC]/60 flex items-center gap-2">
+                        <button type="button" onclick="openVerseImageModal('${safeTexto}', '${safeCita}')" title="Ver / Previsualizar Imagen" class="px-3.5 py-1.5 text-xs font-extrabold text-[#3D0E35] hover:text-[#D6248A] bg-[#F6F2F9] hover:bg-[#E3D2EC] rounded-full border border-[#E3D2EC] transition flex items-center gap-1.5 shadow-xs">
+                            <i class="fa-solid fa-camera text-[#D6248A]"></i>
+                            <span>Ver Imagen</span>
                         </button>
+                        <a href="https://api.whatsapp.com/send?text=${waText}" target="_blank" rel="noopener noreferrer" title="Compartir en WhatsApp" class="px-3.5 py-1.5 text-xs font-extrabold text-[#25D366] hover:bg-[#25D366]/10 bg-[#F6F2F9] rounded-full border border-[#E3D2EC] transition flex items-center gap-1.5 shadow-xs">
+                            <i class="fa-brands fa-whatsapp text-sm"></i>
+                            <span>WhatsApp</span>
+                        </a>
                     </div>
                 </div>
             `}).join('');
@@ -1389,9 +1426,9 @@
             const buttons = document.querySelectorAll('.category-pill');
             buttons.forEach(btn => {
                 if (btn.innerText.trim() === cat) {
-                    btn.className = 'category-pill text-xs font-bold px-3.5 py-2 rounded-none border transition bg-[#3D0E35] text-white border-[#3D0E35] shadow-xs';
+                    btn.className = 'category-pill text-xs font-bold px-3.5 py-2 rounded-full border transition bg-[#3D0E35] text-white border-[#3D0E35] shadow-xs';
                 } else {
-                    btn.className = 'category-pill text-xs font-bold px-3.5 py-2 rounded-none border transition bg-white text-[#3D0E35] border-[#E3D2EC] hover:border-[#3D0E35]';
+                    btn.className = 'category-pill text-xs font-bold px-3.5 py-2 rounded-full border transition bg-white text-[#3D0E35] border-[#E3D2EC] hover:border-[#3D0E35]';
                 }
             });
             filterVerses();
@@ -1399,52 +1436,107 @@
 
         function filterVerses() {
             if (!currentTopicData || !currentTopicData.versiculos) return;
-            const query = document.getElementById('verse-search').value.toLowerCase().trim();
-            
             let filtered = currentTopicData.versiculos;
 
             if (selectedCategory !== 'Todas') {
                 filtered = filtered.filter(v => v.categoria === selectedCategory);
             }
 
-            if (query) {
-                filtered = filtered.filter(v => 
-                    v.texto.toLowerCase().includes(query) || 
-                    v.cita.toLowerCase().includes(query) || 
-                    v.categoria.toLowerCase().includes(query)
-                );
-            }
-
             renderVersesList(filtered);
         }
 
-        function handleReflectionSubmit(e) {
+        async function handleReflectionSubmit(e) {
             e.preventDefault();
+            const btn = e.target.querySelector('button[type="submit"]');
+            const originalText = btn.innerHTML;
+            btn.disabled = true;
+            btn.innerHTML = '<i class="fa-solid fa-spinner fa-spin"></i> <span>Enviando mensaje...</span>';
+
             const name = document.getElementById('user-name').value;
             const type = document.getElementById('message-type').value;
             const email = document.getElementById('user-email').value;
             const message = document.getElementById('user-message').value;
 
-            const subject = encodeURIComponent(`[Website] ${type} - ${name}`);
-            const body = encodeURIComponent(`Hola Fari,\n\nMi nombre es ${name} (${email}).\nTipo de mensaje: ${type}\n\n${message}\n\nTema: ${currentTopicData.titulo}`);
+            const topicTitle = currentTopicData ? currentTopicData.titulo : 'Mentoría';
 
-            window.location.href = `mailto:contacto@farialomia.site?subject=${subject}&body=${body}`;
-        }
+            try {
+                const response = await fetch('https://api.web3forms.com/submit', {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json',
+                        'Accept': 'application/json'
+                    },
+                    body: JSON.stringify({
+                        access_key: '4c3b0365-8db8-4034-9721-e3be8e404bf7',
+                        name: name,
+                        email: email,
+                        subject: `[Mentoría & Fe] ${type} - ${name} (${topicTitle})`,
+                        message: `Tipo de mensaje: ${type}
+Tema: ${topicTitle}
 
-        function escapeHtml(str) {
-            if (!str) return '';
-            return str.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;").replace(/'/g, "&#39;");
+Mensaje:
+${message}`,
+                        from_name: 'Fari Alomía Website'
+                    })
+                });
+
+                const result = await response.json();
+                if (result.success) {
+                    showToast('¡Mensaje enviado con éxito a Fari Alomía!');
+                    e.target.reset();
+                } else {
+                    window.location.href = `mailto:contacto@farialomia.site?subject=${encodeURIComponent(`[Website] ${type} - ${name}`)}&body=${encodeURIComponent(`Hola Fari,
+
+Mi nombre es ${name} (${email}).
+Tipo de mensaje: ${type}
+
+${message}
+
+Tema: ${topicTitle}`)}`;
+                    showToast('Abriendo cliente de correo...');
+                }
+            } catch (err) {
+                window.location.href = `mailto:contacto@farialomia.site?subject=${encodeURIComponent(`[Website] ${type} - ${name}`)}&body=${encodeURIComponent(`Hola Fari,
+
+Mi nombre es ${name} (${email}).
+Tipo de mensaje: ${type}
+
+${message}
+
+Tema: ${topicTitle}`)}`;
+                showToast('Abriendo cliente de correo...');
+            } finally {
+                btn.disabled = false;
+                btn.innerHTML = originalText;
+            }
         }
 
         function downloadCustomVerseCard(text, cita) {
             const canvas = document.getElementById('quoteCanvas');
             const ctx = canvas.getContext('2d');
 
-            ctx.fillStyle = '#3D0E35';
-            ctx.fillRect(0, 0, 1080, 1080);
+            const bgImg = new Image();
+            bgImg.crossOrigin = "Anonymous";
+            bgImg.onload = () => {
+                ctx.drawImage(bgImg, 0, 0, 1080, 1080);
+                ctx.fillStyle = 'rgba(37, 14, 53, 0.78)';
+                ctx.fillRect(0, 0, 1080, 1080);
+                drawVerseCardText(ctx, text, cita);
+            };
+            bgImg.onerror = () => {
+                const grad = ctx.createLinearGradient(0, 0, 1080, 1080);
+                grad.addColorStop(0, '#3D0E35');
+                grad.addColorStop(1, '#220722');
+                ctx.fillStyle = grad;
+                ctx.fillRect(0, 0, 1080, 1080);
+                drawVerseCardText(ctx, text, cita);
+            };
+            bgImg.src = "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=1080&auto=format&fit=crop";
+        }
 
+        function drawVerseCardText(ctx, text, cita) {
             ctx.strokeStyle = '#c9a84c';
-            ctx.lineWidth = 12;
+            ctx.lineWidth = 10;
             ctx.strokeRect(50, 50, 980, 980);
 
             ctx.fillStyle = '#E3D2EC';
@@ -1472,6 +1564,7 @@
             ctx.font = '600 24px "Plus Jakarta Sans", sans-serif';
             ctx.fillText('farialomia.site', 540, 960);
 
+            const canvas = document.getElementById('quoteCanvas');
             const link = document.createElement('a');
             link.download = `fari-alomia-${cita.replace(/[^a-zA-Z0-9]/g, '_')}.png`;
             link.href = canvas.toDataURL('image/png');
