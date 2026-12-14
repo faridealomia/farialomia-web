@@ -239,8 +239,52 @@
         <p class="text-[11px] mt-1"><a href="./" class="underline hover:text-[#D6248A]">farialomia.site</a> &copy; 2026</p>
     </footer>
 
-    <!-- CANVAS OCULTO PARA GENERAR TARJETA 1x1 -->
-    <canvas id="quoteCanvas" width="1080" height="1080" class="hidden"></canvas>
+    <!-- MODAL PREVISUALIZADOR DE IMAGEN / CAPTURA DE PANTALLA (ESTILO DAILYVERSES) -->
+    <div id="verse-image-modal" class="fixed inset-0 z-50 bg-[#3D0E35]/85 hidden items-center justify-center p-4 backdrop-blur-sm" onclick="closeVerseModal()">
+        <div class="bg-white rounded-3xl max-w-lg w-full p-6 shadow-2xl border-2 border-[#D6248A] relative space-y-4" onclick="event.stopPropagation()">
+            <button onclick="closeVerseModal()" class="absolute top-4 right-4 w-8 h-8 bg-[#F6F2F9] hover:bg-[#E3D2EC] text-[#3D0E35] rounded-full flex items-center justify-center text-base font-bold transition">&times;</button>
+            <div class="text-center space-y-1">
+                <span class="text-[10px] font-black uppercase tracking-wider text-[#D6248A]">
+                    <i class="fa-solid fa-camera mr-1"></i> Imagen para Redes & Captura
+                </span>
+                <h3 id="modal-verse-title" class="text-lg font-serif font-black text-[#3D0E35]">Tarjeta del Versículo</h3>
+            </div>
+
+            <!-- PREVISUALIZACIÓN TIPO TARJETA 1x1 -->
+            <div id="modal-verse-card-preview" class="bg-[#3D0E35] text-white p-6 rounded-2xl border-4 border-[#c9a84c] shadow-lg text-center space-y-4 relative overflow-hidden">
+                <div class="text-[10px] font-black uppercase tracking-widest text-[#E3D2EC]">
+                    FARI ALOMÍA • SABIDURÍA & FE
+                </div>
+                <div class="w-16 h-0.5 bg-[#D6248A] mx-auto"></div>
+                <p id="modal-verse-text" class="font-serif italic font-bold text-base sm:text-lg text-white leading-relaxed">
+                    "--"
+                </p>
+                <cite id="modal-verse-cite" class="block text-xs font-extrabold text-[#D6248A] not-italic">
+                    --
+                </cite>
+                <div class="text-[9px] text-[#E3D2EC]/80 font-bold uppercase tracking-wider pt-2">
+                    farialomia.site
+                </div>
+            </div>
+
+            <div class="flex flex-col sm:flex-row gap-2 pt-2">
+                <button type="button" id="modal-download-btn" class="w-full bg-[#3D0E35] hover:bg-[#250821] text-white text-xs font-extrabold py-3 rounded-xl shadow-xs transition flex items-center justify-center gap-2">
+                    <i class="fa-solid fa-download"></i>
+                    <span>Descargar Imagen HD (1x1)</span>
+                </button>
+                <button type="button" id="modal-copy-btn" class="w-full sm:w-auto bg-[#F6F2F9] hover:bg-[#E3D2EC] text-[#3D0E35] text-xs font-extrabold py-3 px-4 rounded-xl transition flex items-center justify-center gap-2">
+                    <i class="fa-solid fa-copy"></i>
+                    <span>Copiar Texto</span>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- TOAST DE NOTIFICACIÓN FLOTANTE -->
+    <div id="toast-notification" class="fixed bottom-6 left-1/2 -translate-x-1/2 z-50 bg-[#3D0E35] text-white text-xs font-bold px-4 py-2.5 rounded-2xl shadow-xl border border-[#D6248A] hidden transition-all duration-300 flex items-center gap-2">
+        <i class="fa-solid fa-circle-check text-[#25D366]"></i>
+        <span id="toast-message">¡Copiado al portapapeles!</span>
+    </div>
 
     <!-- DATOS INLINE CON PARÁBOLAS MÚLTIPLES Y PÁRRAFOS COMPLETOS DE PENSAMIENTOS -->
     <script>
@@ -260,14 +304,16 @@
                         "pasaje": "Mateo 25:14-30",
                         "imagen": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?w=600&auto=format&fit=crop&q=80",
                         "resumen": "Jesús enseña que Dios entrega recursos a cada persona según su capacidad. El siervo fiel multiplica lo confiado con iniciativa; el temeroso esconde su talento y lo pierde. Dios no premia el miedo ni la inactividad, sino la administración diligente.",
-                        "aplicacion": "Aplica esto evaluando qué recursos o habilidades tienes en tus manos hoy. Crea un plan de presupuesto consciente y multiplica tus ingresos sin dejar que el temor paralice tu administración."
+                        "aplicacion": "Aplica esto evaluando qué recursos o habilidades tienes en tus manos hoy. Crea un plan de presupuesto consciente y multiplica tus ingresos sin dejar que el temor paralice tu administración.",
+                        "pasajeTextoCompleto": "14 Porque el reino de los cielos es como un hombre que yéndose lejos, llamó a sus siervos y les entregó sus bienes. 15 A uno dio cinco talentos, y a otro dos, y a otro uno, a cada uno conforme a su facultad; y luego se fue lejos. 16 Y el que había recibido cinco talentos fue y negoció con ellos, y ganó otros cinco talentos. 17 Asimismo el que había recibido dos, ganó también otros dos. 18 Pero el que había recibido uno fue y cavó en la tierra, y escondió el dinero de su señor. 19 Después de mucho tiempo vino el señor de aquellos siervos, y arregló cuentas con ellos. 20 Y llegando el que había recibido cinco talentos, trajo otros cinco talentos, diciendo: Señor, cinco talentos me entregaste; aquí tienes, he ganado otros cinco talentos sobre ellos. 21 Y su señor le dijo: Bien, buen siervo y fiel; sobre poco has sido fiel, sobre mucho te pondré; entra en el gozo de tu señor... 26 Respondiendo su señor, le dijo: Siervo malo y negligente... Quitadle, pues, el talento, y dadlo al que tiene diez talentos. 29 Porque al que tiene, le será dado, y tendrá más; y al que no tiene, aun lo que tiene le será quitado."
                     },
                     {
                         "titulo": "El Rico Insensato (Jesús hablando)",
                         "pasaje": "Lucas 12:13-21",
                         "imagen": "https://images.unsplash.com/photo-1559526324-4b87b5e36e44?w=600&auto=format&fit=crop&q=80",
                         "resumen": "Jesús advierte sobre la codicia y la falsa seguridad en la riqueza acumulada solo para egoísmo. Un hombre rico planea construir graneros más grandes para descansar, pero Dios le dice: 'Necio, esta noche vienen a pedirte tu alma; y lo que has provisto, ¿de quién será?'.",
-                        "aplicacion": "La verdadera riqueza no se mide por lo que acumulas para ti mismo, sino por ser 'rico para con Dios' mediante la generosidad y el propósito eterno."
+                        "aplicacion": "La verdadera riqueza no se mide por lo que acumulas para ti mismo, sino por ser 'rico para con Dios' mediante la generosidad y el propósito eterno.",
+                        "pasajeTextoCompleto": "16 También les refirió una parábola, diciendo: La heredad de un hombre rico había producido mucho. 17 Y él razonaba dentro de sí, diciendo: ¿Qué haré, porque no tengo dónde guardar mis frutos? 18 Y dijo: Esto haré: derribaré mis graneros, y los edificaré mayores, y allí guardaré todos mis frutos y mis bienes; 19 y diré a mi alma: Alma, muchos bienes tienes guardados para muchos años; repósate, come, bebe, regocíjate. 20 Pero Dios le dijo: Necio, esta noche vienen a pedirte tu alma; y lo que has provisto, ¿de quién será? 21 Así es el que hace para sí tesoro, y no es rico para con Dios."
                     }
                 ],
                 "versiculos": [
@@ -312,14 +358,16 @@
                         "pasaje": "Lucas 14:28-30",
                         "imagen": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=600&auto=format&fit=crop&q=80",
                         "resumen": "Jesús resalta la necesidad de la planificación estratégica: '¿Quién de vosotros, queriendo edificar una torre, no se sienta primero y calcula los costos, a ver si tiene lo que necesita para acabarla? No sea que después de haber puesto el cimiento no pueda terminarla'.",
-                        "aplicacion": "Aplica esto sentándote a estructurar tu semana con anticipación. Calcula los recursos necesarios para que tus proyectos se completen con excelencia."
+                        "aplicacion": "Aplica esto sentándote a estructurar tu semana con anticipación. Calcula los recursos necesarios para que tus proyectos se completen con excelencia.",
+                        "pasajeTextoCompleto": "28 Porque ¿quién de vosotros, queriendo edificar una torre, no se sienta primero y calcula los gastos, a ver si tiene lo que necesita para acabarla? 29 No sea que después que haya puesto el cimiento, y no pueda terminarla, todos los que lo vean comiencen a hacer burla de él, 30 diciendo: Este hombre comenzó a edificar, y no pudo acabar."
                     },
                     {
                         "titulo": "Las Diez Vírgenes y la Preparación (Jesús hablando)",
                         "pasaje": "Mateo 25:1-13",
                         "imagen": "https://images.unsplash.com/photo-1518495973542-4542c06a5843?w=600&auto=format&fit=crop&q=80",
                         "resumen": "Jesús advierte sobre la anticipación y la prudencia en el tiempo: cinco vírgenes eran prudentes y llevaron aceite de reserva; las otras cinco insensatas lo dejaron para el final y se quedaron fuera. El tiempo se gestiona antes de la crisis, no durante ella.",
-                        "aplicacion": "Prepara tus sistemas y reservas de tiempo con prudencia. La procrastinación es enemiga de las oportunidades trascendentes."
+                        "aplicacion": "Prepara tus sistemas y reservas de tiempo con prudencia. La procrastinación es enemiga de las oportunidades trascendentes.",
+                        "pasajeTextoCompleto": "1 Entonces el reino de los cielos será semejante a diez vírgenes que tomando sus lámparas, salieron a recibir al esposo. 2 Cinco de ellas eran prudentes y cinco insensatas. 3 Las insensatas, tomando sus lámparas, no tomaron consigo aceite; 4 mas las prudentes tomaron aceite en sus vasijas, juntamente con sus lámparas. 5 Y tardándose el esposo, cabecearon todas y se durmieron. 6 Y a la medianoche se oyó un clamor: ¡Aquí viene el esposo; salid a recibirle! 7 Entonces todas aquellas vírgenes se levantaron, y arreglaron sus lámparas. 8 Y las insensatas dijeron a las prudentes: Dadnos de vuestro aceite; porque nuestras lámparas se apagan. 9 Mas las prudentes respondieron diciendo: Para que no nos falte a nosotras y a vosotras, id más bien a los que venden, y comprad para vosotras mismas. 10 Pero mientras ellas iban a comprar, vino el esposo; y las que estaban preparadas entraron con él a las bodas; y se cerró la puerta. 11 Después vinieron también las otras vírgenes, diciendo: ¡Señor, señor, ábrenos! 12 Mas él, respondiendo, dijo: De cierto os digo, que no os conozco. 13 Velad, pues, porque no sabéis el día ni la hora en que el Hijo del Hombre ha de venir."
                     }
                 ],
                 "versiculos": [
@@ -362,14 +410,16 @@
                         "pasaje": "Mateo 13:45-46",
                         "imagen": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=600&auto=format&fit=crop&q=80",
                         "resumen": "Un comerciante busca perlas finas y, al hallar una de gran valor, vende todo lo que tiene para comprarla. Representa el discernimiento estratégico para reconocer las oportunidades trascendentes e invertir en ellas.",
-                        "aplicacion": "Cultiva la visión estratégica en tus emprendimientos. Identifica propuestas de valor sólidas que resuelvan problemas reales con excelencia y propósito."
+                        "aplicacion": "Cultiva la visión estratégica en tus emprendimientos. Identifica propuestas de valor sólidas que resuelvan problemas reales con excelencia y propósito.",
+                        "pasajeTextoCompleto": "45 También el reino de los cielos es semejante a un mercader que busca buenas perlas, 46 que habiendo hallado una perla preciosa, fue y vendió todo lo que tenía, y la compró."
                     },
                     {
                         "titulo": "Los Trabajadores de la Viña (Jesús hablando)",
                         "pasaje": "Mateo 20:1-16",
                         "imagen": "https://images.unsplash.com/photo-1509198397868-475647b2a1e5?w=600&auto=format&fit=crop&q=80",
                         "resumen": "Un señor de la viña contrata trabajadores a distintas horas del día y acuerda pagar lo justo a cada uno, mostrando soberanía, justicia en los pactos y generosidad superior.",
-                        "aplicacion": "Cumple siempre tus acuerdos comerciales con integridad intachable y trata a tus colaboradores con la dignidad y justicia que agradan a Dios."
+                        "aplicacion": "Cumple siempre tus acuerdos comerciales con integridad intachable y trata a tus colaboradores con la dignidad y justicia que agradan a Dios.",
+                        "pasajeTextoCompleto": "1 Porque el reino de los cielos es semejante a un hombre, padre de familia, que salió por la mañana a contratar obreros para su viña. 2 Y habiendo convenido con los obreros en un denario al día, los envió a su viña... 8 Cuando llegó la noche, el señor de la viña dijo a su mayordomo: Llama a los obreros y págales el jornal, comenzando desde los postreros hasta los primeros... 13 Él, respondiendo, dijo a uno de ellos: Amigo, no te hago agravio; ¿no conviniste conmigo en un denario? 14 Toma lo tuyo, y vete; pero quiero dar a este postrero, como a ti. 15 ¿No me es lícito hacer lo que quiero con lo mío? ¿O tienes tú ojo malo, porque yo soy bueno? 16 Así, los primeros serán postreros, y los postreros primeros; porque muchos son llamados, mas pocos escogidos."
                     }
                 ],
                 "versiculos": [
@@ -404,7 +454,8 @@
                         "pasaje": "Mateo 7:24-27",
                         "imagen": "https://images.unsplash.com/photo-1518495973542-4542c06a5843?w=600&auto=format&fit=crop&q=80",
                         "resumen": "Jesús enseña que quien escucha sus palabras y las pone en práctica edifica su casa sobre la roca. Las tormentas vinieron, pero la casa se mantuvo firme porque tenía cimientos sólidos.",
-                        "aplicacion": "Los hábitos son los cimientos sobre los que descansa tu vida. La consistencia diaria en pequeñas acciones edifica un carácter inquebrantable."
+                        "aplicacion": "Los hábitos son los cimientos sobre los que descansa tu vida. La consistencia diaria en pequeñas acciones edifica un carácter inquebrantable.",
+                        "pasajeTextoCompleto": "24 Cualquiera, pues, que me oye estas palabras, y las hace, le compararé a un hombre prudente, que edificó su casa sobre la roca. 25 Descendió lluvia, y vinieron ríos, y soplaron vientos, y golpearon contra aquella casa; y no cayó, porque estaba fundada sobre la roca. 26 Pero cualquiera que me oye estas palabras y no las hace, le compararé a un hombre insensato, que edificó su casa sobre la arena; 27 y descendió lluvia, y vinieron ríos, y soplaron vientos, y dieron con ímpetu contra aquella casa; y cayó, y fue grande su ruina."
                     }
                 ],
                 "versiculos": [
@@ -453,20 +504,36 @@
             const parabolasContainer = document.getElementById('parabolas-container');
             const parabolas = data.parabolas || [];
             if (parabolas.length > 0) {
-                parabolasContainer.innerHTML = parabolas.map(p => `
-                    <div class="bg-white p-6 rounded-3xl border border-[#E3D2EC] shadow-xs flex flex-col md:flex-row gap-6 items-start">
-                        ${p.imagen ? `<img src="${p.imagen}" alt="${escapeHtml(p.titulo)}" class="w-full md:w-48 h-40 object-cover rounded-2xl border border-[#E3D2EC] shrink-0">` : ''}
-                        <div class="space-y-3 flex-1">
-                            <div class="flex items-center justify-between">
-                                <span class="text-xs font-bold text-[#D6248A] bg-[#F6F2F9] px-3 py-1 rounded-md border border-[#E3D2EC]">${escapeHtml(p.pasaje)}</span>
-                            </div>
-                            <h4 class="font-serif font-black text-lg text-[#3D0E35]">${escapeHtml(p.titulo)}</h4>
-                            <p class="text-xs sm:text-sm text-[#3D0E35]/85 italic font-serif leading-relaxed bg-[#F6F2F9]/50 p-3.5 rounded-xl border-l-4 border-[#3D0E35]">"${escapeHtml(p.resumen)}"</p>
-                            <div class="bg-[#E3D2EC]/30 p-3.5 rounded-xl border border-[#E3D2EC] space-y-1">
-                                <span class="text-[11px] font-black uppercase text-[#3D0E35]">💡 Aplicación Práctica</span>
-                                <p class="text-xs text-[#3D0E35] font-medium leading-relaxed">${escapeHtml(p.aplicacion)}</p>
+                parabolasContainer.innerHTML = parabolas.map((p, idx) => `
+                    <div class="bg-white p-6 rounded-3xl border-2 border-[#E3D2EC] shadow-sm hover:shadow-md transition-all space-y-4">
+                        <div class="flex flex-col md:flex-row gap-6 items-start">
+                            ${p.imagen ? `<img src="${p.imagen}" alt="${escapeHtml(p.titulo)}" class="w-full md:w-48 h-40 object-cover rounded-2xl border border-[#E3D2EC] shrink-0">` : ''}
+                            <div class="space-y-3 flex-1">
+                                <div class="flex items-center justify-between">
+                                    <span class="text-xs font-bold text-[#D6248A] bg-[#F6F2F9] px-3 py-1 rounded-md border border-[#E3D2EC]">${escapeHtml(p.pasaje)}</span>
+                                </div>
+                                <h4 class="font-serif font-black text-lg text-[#3D0E35]">${escapeHtml(p.titulo)}</h4>
+                                <p class="text-xs sm:text-sm text-[#3D0E35]/85 italic font-serif leading-relaxed bg-[#F6F2F9]/50 p-3.5 rounded-xl border-l-4 border-[#3D0E35]">"${escapeHtml(p.resumen)}"</p>
+                                <div class="bg-[#E3D2EC]/30 p-3.5 rounded-xl border border-[#E3D2EC] space-y-1">
+                                    <span class="text-[11px] font-black uppercase text-[#3D0E35]">💡 Aplicación Práctica</span>
+                                    <p class="text-xs text-[#3D0E35] font-medium leading-relaxed">${escapeHtml(p.aplicacion)}</p>
+                                </div>
                             </div>
                         </div>
+
+                        <!-- DESPLEGABLE DE PASAJE BÍBLICO COMPLETO -->
+                        ${p.pasajeTextoCompleto ? `
+                            <div class="pt-2 border-t border-[#E3D2EC]">
+                                <button type="button" onclick="toggleParableFullText(${idx})" id="parable-btn-${idx}" class="inline-flex items-center gap-1.5 text-xs font-extrabold text-[#3D0E35] hover:text-[#D6248A] transition bg-[#F6F2F9] hover:bg-[#E3D2EC] px-3.5 py-2 rounded-xl border border-[#E3D2EC]">
+                                    <i class="fa-solid fa-book-open text-xs text-[#D6248A]"></i>
+                                    <span>📖 Leer pasaje bíblico completo (${escapeHtml(p.pasaje)}) ↓</span>
+                                </button>
+                                <div id="parable-full-${idx}" class="hidden mt-3 bg-[#F6F2F9] p-4.5 rounded-2xl border border-[#E3D2EC] text-xs sm:text-sm text-[#3D0E35] font-serif leading-relaxed space-y-2">
+                                    <span class="text-[10px] font-black uppercase text-[#D6248A] tracking-wider block font-sans">Texto Bíblico Completo — ${escapeHtml(p.pasaje)}</span>
+                                    <p class="italic">${escapeHtml(p.pasajeTextoCompleto)}</p>
+                                </div>
+                            </div>
+                        ` : ''}
                     </div>
                 `).join('');
             }
@@ -549,16 +616,57 @@
             });
         }
 
-        function toggleThoughtReadMore(idx) {
-            const content = document.getElementById(`thought-full-${idx}`);
-            const btn = document.getElementById(`thought-btn-${idx}`);
-            if (content.classList.contains('hidden')) {
-                content.classList.remove('hidden');
-                btn.innerHTML = '<span>Ocultar reflexión ↑</span>';
+        function toggleParableFullText(idx) {
+            const container = document.getElementById(`parable-full-${idx}`);
+            const btn = document.getElementById(`parable-btn-${idx}`);
+            if (container.classList.contains('hidden')) {
+                container.classList.remove('hidden');
+                btn.innerHTML = '<i class="fa-solid fa-book-open text-xs text-[#D6248A]"></i><span>📖 Ocultar pasaje bíblico ↑</span>';
             } else {
-                content.classList.add('hidden');
-                btn.innerHTML = '<span>Leer reflexión completa ↓</span>';
+                container.classList.add('hidden');
+                btn.innerHTML = '<i class="fa-solid fa-book-open text-xs text-[#D6248A]"></i><span>📖 Leer pasaje bíblico completo ↓</span>';
             }
+        }
+
+        function openVerseImageModal(texto, cita) {
+            document.getElementById('modal-verse-text').innerText = `"${texto}"`;
+            document.getElementById('modal-verse-cite').innerText = `— ${cita}`;
+            
+            const dlBtn = document.getElementById('modal-download-btn');
+            dlBtn.onclick = () => downloadCustomVerseCard(texto, cita);
+
+            const copyBtn = document.getElementById('modal-copy-btn');
+            copyBtn.onclick = () => copyVerseToClipboard(texto, cita);
+
+            const modal = document.getElementById('verse-image-modal');
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+        }
+
+        function closeVerseModal() {
+            const modal = document.getElementById('verse-image-modal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+        }
+
+        function copyVerseToClipboard(texto, cita) {
+            const fullText = `"${texto}" — ${cita} (vía farialomia.site)`;
+            navigator.clipboard.writeText(fullText).then(() => {
+                showToast('¡Versículo copiado al portapapeles!');
+            }).catch(() => {
+                showToast('Versículo copiado');
+            });
+        }
+
+        function showToast(msg) {
+            const toast = document.getElementById('toast-notification');
+            const msgEl = document.getElementById('toast-message');
+            if (!toast) return;
+            msgEl.innerText = msg;
+            toast.classList.remove('hidden');
+            setTimeout(() => {
+                toast.classList.add('hidden');
+            }, 2500);
         }
 
         function renderVersesList(verses) {
@@ -568,7 +676,12 @@
                 return;
             }
 
-            container.innerHTML = verses.map(v => `
+            container.innerHTML = verses.map(v => {
+                const safeTexto = escapeHtml(v.texto).replace(/'/g, "\\'");
+                const safeCita = escapeHtml(v.cita).replace(/'/g, "\\'");
+                const waText = encodeURIComponent(`"${v.texto}" — ${v.cita} (vía farialomia.site)`);
+
+                return `
                 <div class="bg-white p-6 rounded-3xl border-2 border-[#E3D2EC] hover:border-[#3D0E35] flex flex-col justify-between space-y-4 shadow-sm hover:shadow-md transition-all duration-300">
                     <div class="space-y-3">
                         <div class="flex items-center justify-between gap-2 border-b border-[#E3D2EC]/60 pb-3">
@@ -579,15 +692,30 @@
                             "${escapeHtml(v.texto)}"
                         </p>
                     </div>
-                    <div class="pt-3 border-t border-[#E3D2EC]/60 flex items-center justify-between">
-                        <span class="text-[10px] font-bold text-[#3D0E35]/60 uppercase tracking-widest"><i class="fa-solid fa-bookmark text-[#D6248A] mr-1"></i> Sabiduría Bíblica</span>
-                        <button type="button" onclick="downloadCustomVerseCard('${escapeHtml(v.texto).replace(/'/g, "\\'")}', '${escapeHtml(v.cita).replace(/'/g, "\\'")}')" class="inline-flex items-center gap-1.5 text-xs font-extrabold text-[#3D0E35] hover:text-white bg-[#F6F2F9] hover:bg-[#3D0E35] px-3.5 py-1.5 rounded-xl border border-[#E3D2EC] transition shadow-xs">
+
+                    <!-- BARRA DE ACCIONES ESTILO DAILYVERSES -->
+                    <div class="pt-3 border-t border-[#E3D2EC]/60 flex flex-wrap items-center justify-between gap-2">
+                        <div class="flex items-center gap-1.5">
+                            <button type="button" onclick="openVerseImageModal('${safeTexto}', '${safeCita}')" title="Ver / Previsualizar Imagen" class="p-2 text-xs font-extrabold text-[#3D0E35] hover:text-[#D6248A] bg-[#F6F2F9] hover:bg-[#E3D2EC] rounded-xl border border-[#E3D2EC] transition flex items-center gap-1">
+                                <i class="fa-solid fa-camera"></i>
+                                <span class="hidden sm:inline text-[11px]">Ver Imagen</span>
+                            </button>
+                            <button type="button" onclick="copyVerseToClipboard('${safeTexto}', '${safeCita}')" title="Copiar Versículo" class="p-2 text-xs font-extrabold text-[#3D0E35] hover:text-[#D6248A] bg-[#F6F2F9] hover:bg-[#E3D2EC] rounded-xl border border-[#E3D2EC] transition flex items-center gap-1">
+                                <i class="fa-solid fa-copy"></i>
+                                <span class="hidden sm:inline text-[11px]">Copiar</span>
+                            </button>
+                            <a href="https://api.whatsapp.com/send?text=${waText}" target="_blank" rel="noopener noreferrer" title="Compartir en WhatsApp" class="p-2 text-xs font-extrabold text-[#25D366] hover:bg-[#25D366]/10 bg-[#F6F2F9] rounded-xl border border-[#E3D2EC] transition flex items-center gap-1">
+                                <i class="fa-brands fa-whatsapp text-sm"></i>
+                            </a>
+                        </div>
+
+                        <button type="button" onclick="downloadCustomVerseCard('${safeTexto}', '${safeCita}')" class="inline-flex items-center gap-1.5 text-xs font-extrabold text-[#3D0E35] hover:text-white bg-[#F6F2F9] hover:bg-[#3D0E35] px-3.5 py-1.5 rounded-xl border border-[#E3D2EC] transition shadow-xs">
                             <i class="fa-solid fa-download text-[10px]"></i>
                             <span>Descargar 1x1</span>
                         </button>
                     </div>
                 </div>
-            `).join('');
+            `}).join('');
         }
 
         function selectCategory(cat) {
