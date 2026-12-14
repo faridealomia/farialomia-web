@@ -333,40 +333,6 @@
         const netlifyObserver = new MutationObserver(removeNetlifyBadge);
         netlifyObserver.observe(document.documentElement, { childList: true, subtree: true });
     </script>
-
-    <!-- GOOGLE TRANSLATE CLEAN OVERRIDE STYLES -->
-    <style id="google-translate-clean-css">
-        body {
-            top: 0px !important;
-            position: static !important;
-        }
-        .goog-te-banner-frame,
-        .goog-te-banner-frame.skiptranslate,
-        iframe.goog-te-banner-frame,
-        #goog-gt-tt,
-        .goog-te-balloon-frame,
-        .goog-tooltip,
-        .goog-tooltip font,
-        .goog-text-highlight,
-        .goog-te-spinner-pos {
-            display: none !important;
-            visibility: hidden !important;
-            opacity: 0 !important;
-            height: 0 !important;
-            width: 0 !important;
-            pointer-events: none !important;
-        }
-        #google_translate_element {
-            display: none !important;
-            visibility: hidden !important;
-            position: absolute !important;
-            top: -9999px !important;
-            left: -9999px !important;
-            width: 0 !important;
-            height: 0 !important;
-        }
-    </style>
-
 </head>
 <body class="font-sans antialiased text-[#3D0E35] selection:bg-[#D6248A] selection:text-[#3D0E35] min-h-screen flex flex-col">
 
@@ -2722,7 +2688,9 @@
                 // CAMBIO DE IDIOMA (ES/EN/NL)
         function switchLanguage(lang) {
             if (lang !== 'en' && lang !== 'es' && lang !== 'nl') lang = 'es';
-            try { localStorage.setItem('preferredLang', lang); } catch (e) {}
+            try {
+                localStorage.setItem('preferredLang', lang);
+            } catch (e) {}
 
             const elements = document.querySelectorAll('[data-es]');
             elements.forEach(el => {
@@ -2742,34 +2710,12 @@
                 const btn = document.getElementById('btn-' + l);
                 if (btn) {
                     if (l === lang) {
-                        btn.className = "px-2.5 py-0.5 rounded-full font-extrabold bg-[#D6248A] text-white flex items-center gap-1 transition shadow-sm cursor-pointer";
+                        btn.className = "px-2.5 py-0.5 rounded-full font-extrabold bg-[#D6248A]/10 text-[#3D0E35] flex items-center gap-1 transition shadow-sm cursor-pointer";
                     } else {
-                        btn.className = "px-2.5 py-0.5 rounded-full font-extrabold text-white/80 hover:text-white flex items-center gap-1 transition cursor-pointer";
+                        btn.className = "px-2.5 py-0.5 rounded-full font-extrabold text-[#3D0E35] hover:text-[#3D0E35] flex items-center gap-1 transition cursor-pointer";
                     }
                 }
             });
-
-            // Trigger Google Translate engine for full page translation
-            const targetPair = (lang === 'en') ? '/es/en' : (lang === 'nl' ? '/es/nl' : '/es/es');
-            const setCookie = (val) => {
-                document.cookie = "googtrans=" + val + "; path=/";
-                const host = window.location.hostname;
-                if (host) {
-                    document.cookie = "googtrans=" + val + "; path=/; domain=" + host;
-                    document.cookie = "googtrans=" + val + "; path=/; domain=." + host;
-                }
-            };
-
-            const select = document.querySelector('.goog-te-combo');
-            if (select) {
-                if (select.value !== lang) {
-                    select.value = lang;
-                    select.dispatchEvent(new Event('change'));
-                }
-                setCookie(targetPair);
-            } else {
-                setCookie(targetPair);
-            }
         }
 
         // NAVEGACIÓN ENTRE SECCIONES
@@ -3955,20 +3901,6 @@ Enviado desde farialomia.site`);
 </script>
 
 
-
-
-    <!-- GOOGLE TRANSLATE ENGINE & AUTO-SWITCHER -->
-    <div id="google_translate_element" style="display:none !important;"></div>
-    <script type="text/javascript">
-        function googleTranslateElementInit() {
-            new google.translate.TranslateElement({
-                pageLanguage: 'es',
-                includedLanguages: 'en,es',
-                autoDisplay: false
-            }, 'google_translate_element');
-        }
-    </script>
-    <script type="text/javascript" src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
 
 </body>
 </html>
