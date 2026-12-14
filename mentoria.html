@@ -55,55 +55,61 @@
             }
         }
     </script>
+
+    <style>
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+        .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    </style>
 </head>
 <body class="bg-[#F6F2F9] text-[#3D0E35] font-sans antialiased selection:bg-[#E3D2EC] selection:text-[#3D0E35] min-h-screen flex flex-col justify-between">
 
     <div>
         <!-- NAVBAR LIMPIA -->
-        <header class="sticky top-0 z-50 bg-[#F6F2F9]/90 backdrop-blur-md border-b border-[#E3D2EC]">
-            <div class="max-w-5xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
-                <a href="./#mentoring" class="inline-flex items-center gap-2 text-xs sm:text-sm font-extrabold text-[#3D0E35] hover:text-[#D6248A] transition bg-white/80 hover:bg-white px-3.5 py-1.5 rounded-full border border-[#E3D2EC] shadow-xs">
-                    <i class="fa-solid fa-arrow-left text-xs"></i>
-                    <span>← Volver a Mentoría en farialomia.site</span>
+        <header class="sticky top-0 z-50 bg-[#F6F2F9]/95 backdrop-blur-md border-b border-[#E3D2EC]">
+            <div class="max-w-5xl mx-auto px-3 sm:px-6 h-14 sm:h-16 flex items-center justify-between gap-2">
+                <a href="./#mentoring" class="inline-flex items-center gap-1.5 text-xs font-extrabold text-[#3D0E35] hover:text-[#D6248A] transition bg-white/90 hover:bg-white px-3 py-1.5 rounded-full border border-[#E3D2EC] shadow-xs">
+                    <i class="fa-solid fa-arrow-left text-[11px]"></i>
+                    <span class="hidden sm:inline">Volver a Mentoría en farialomia.site</span>
+                    <span class="sm:hidden">Volver</span>
                 </a>
-                <div class="flex items-center gap-3">
-                    <span class="text-xs font-black tracking-wider uppercase text-[#3D0E35]/60 hidden sm:inline">
+                <div class="flex items-center gap-2 sm:gap-3">
+                    <span class="text-xs font-black tracking-wider uppercase text-[#3D0E35]/60 hidden md:inline">
                         FARI ALOMÍA • Mentoría & Fe
                     </span>
                     <!-- TRADUCCIÓN EN EL MENÚ (ES / EN) -->
-                    <div class="flex items-center bg-[#E3D2EC]/60 p-1 rounded-full text-xs font-black border border-[#E3D2EC]">
-                        <button id="btn-es" type="button" onclick="switchLanguage('es')" class="px-2.5 py-1 rounded-full font-bold bg-[#3D0E35] text-white transition shadow-xs flex items-center gap-1">
-                            <span>🇪🇸</span> <span class="hidden sm:inline">ES</span>
+                    <div class="flex items-center bg-[#E3D2EC]/60 p-0.5 sm:p-1 rounded-full text-xs font-black border border-[#E3D2EC]">
+                        <button id="btn-es" type="button" onclick="switchLanguage('es')" class="px-2.5 py-0.5 sm:py-1 rounded-full font-bold bg-[#3D0E35] text-white transition shadow-xs flex items-center gap-1">
+                            <span>🇪🇸</span> <span class="text-[11px]">ES</span>
                         </button>
-                        <button id="btn-en" type="button" onclick="switchLanguage('en')" class="px-2.5 py-1 rounded-full font-bold text-[#3D0E35] hover:text-[#D6248A] transition flex items-center gap-1">
-                            <span>🇬🇧</span> <span class="hidden sm:inline">EN</span>
+                        <button id="btn-en" type="button" onclick="switchLanguage('en')" class="px-2.5 py-0.5 sm:py-1 rounded-full font-bold text-[#3D0E35] hover:text-[#D6248A] transition flex items-center gap-1">
+                            <span>🇬🇧</span> <span class="text-[11px]">EN</span>
                         </button>
                     </div>
                 </div>
             </div>
         </header>
 
-        <!-- NAVEGACIÓN DE CATEGORÍAS & BOTÓN DE DONACIÓN PAYPAL -->
-        <nav class="bg-white border-b border-[#E3D2EC] py-2.5 px-4 sticky top-16 z-40 shadow-xs">
-            <div class="max-w-5xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-3">
-                <div class="flex items-center gap-1.5 overflow-x-auto w-full sm:w-auto py-1 no-scrollbar">
-                    <button type="button" onclick="switchTopicKey('finanzas')" id="topic-nav-finanzas" class="topic-nav-btn text-xs font-extrabold px-4 py-2 rounded-full transition bg-[#3D0E35] text-white shadow-xs shrink-0">
+        <!-- NAVEGACIÓN DE CATEGORÍAS & BOTÓN DE DONACIÓN PAYPAL EN LÍNEA PANEADA -->
+        <nav class="bg-white/95 backdrop-blur-md border-b border-[#E3D2EC] py-2 px-3 sm:px-6 sticky top-14 sm:top-16 z-40 shadow-xs">
+            <div class="max-w-5xl mx-auto flex items-center justify-between gap-2 overflow-x-auto no-scrollbar py-0.5">
+                <div class="flex items-center gap-1.5 shrink-0">
+                    <button type="button" onclick="switchTopicKey('finanzas')" id="topic-nav-finanzas" class="topic-nav-btn text-xs font-extrabold px-3.5 py-1.5 rounded-full transition bg-[#3D0E35] text-white shadow-xs shrink-0">
                         💰 Finanzas
                     </button>
-                    <button type="button" onclick="switchTopicKey('tiempo')" id="topic-nav-tiempo" class="topic-nav-btn text-xs font-extrabold px-4 py-2 rounded-full transition bg-[#F6F2F9] text-[#3D0E35] hover:bg-[#E3D2EC] shrink-0">
+                    <button type="button" onclick="switchTopicKey('tiempo')" id="topic-nav-tiempo" class="topic-nav-btn text-xs font-extrabold px-3.5 py-1.5 rounded-full transition bg-[#F6F2F9] text-[#3D0E35] hover:bg-[#E3D2EC] shrink-0">
                         ⏳ Gestión del Tiempo
                     </button>
-                    <button type="button" onclick="switchTopicKey('negocios')" id="topic-nav-negocios" class="topic-nav-btn text-xs font-extrabold px-4 py-2 rounded-full transition bg-[#F6F2F9] text-[#3D0E35] hover:bg-[#E3D2EC] shrink-0">
+                    <button type="button" onclick="switchTopicKey('negocios')" id="topic-nav-negocios" class="topic-nav-btn text-xs font-extrabold px-3.5 py-1.5 rounded-full transition bg-[#F6F2F9] text-[#3D0E35] hover:bg-[#E3D2EC] shrink-0">
                         💼 Negocios con Propósito
                     </button>
-                    <button type="button" onclick="switchTopicKey('habitos')" id="topic-nav-habitos" class="topic-nav-btn text-xs font-extrabold px-4 py-2 rounded-full transition bg-[#F6F2F9] text-[#3D0E35] hover:bg-[#E3D2EC] shrink-0">
+                    <button type="button" onclick="switchTopicKey('habitos')" id="topic-nav-habitos" class="topic-nav-btn text-xs font-extrabold px-3.5 py-1.5 rounded-full transition bg-[#F6F2F9] text-[#3D0E35] hover:bg-[#E3D2EC] shrink-0">
                         🌱 Hábitos Cristianos
                     </button>
                 </div>
 
-                <a href="https://www.paypal.biz/FarideAlomia" target="_blank" rel="noopener noreferrer" title="Donar con PayPal para apoyar el ministerio" class="inline-flex items-center gap-2 px-4 py-2 text-xs font-black bg-[#FFC439] hover:bg-[#ffb300] text-[#003087] rounded-full shadow-xs transition transform hover:scale-105 shrink-0">
-                    <i class="fa-brands fa-paypal text-sm"></i>
-                    <span>💛 Donar con PayPal</span>
+                <a href="https://www.paypal.biz/FarideAlomia" target="_blank" rel="noopener noreferrer" title="Donar con PayPal para apoyar el ministerio" class="inline-flex items-center gap-1.5 px-3.5 py-1.5 text-xs font-black bg-[#FFC439] hover:bg-[#ffb300] text-[#003087] rounded-full shadow-xs transition transform hover:scale-105 shrink-0">
+                    <i class="fa-brands fa-paypal text-xs"></i>
+                    <span>💛 Donar</span>
                 </a>
             </div>
         </nav>
