@@ -181,16 +181,9 @@
 
             <!-- 2. PESTAÑA: VERSÍCULOS BÍBLICOS -->
             <div id="subtab-content-versiculos" class="tab-pane hidden space-y-6">
-                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 bg-white p-5 rounded-2xl border border-[#E3D2EC] shadow-xs">
-                    <div>
-                        <h3 class="font-sans font-black text-xl text-[#3D0E35]">Versículos Bíblicos del Tema</h3>
-                        <p class="text-xs text-[#3D0E35]/80">Pasajes bíblicos seleccionados estilo Dailyverses con imagen y compartir directo.</p>
-                    </div>
-                    
-                </div>
-
-                <!-- CATEGORÍAS -->
-                <div id="category-pills" class="flex flex-wrap gap-2">
+                <!-- CATEGORÍAS (FILTRADO) -->
+<!-- CATEGORÍAS -->
+                <div id="category-pills" class="flex flex-wrap gap-2 justify-center py-2"
                     <!-- Inyectado dinámicamente -->
                 </div>
 
@@ -2044,7 +2037,7 @@ const INLINE_DATA = {
                 return;
             }
 
-            container.innerHTML = verses.map(v => {
+            container.innerHTML = verses.map((v, idx) => {
                 const safeTexto = escapeHtml(v.texto).replace(/'/g, "\'");
                 const safeCita = escapeHtml(v.cita).replace(/'/g, "\'");
                 const waText = encodeURIComponent(`"${v.texto}" — ${v.cita} (vía farialomia.site)`);
@@ -2052,8 +2045,13 @@ const INLINE_DATA = {
                 // Formatear números de la cita en cursiva serif
                 const formattedCita = escapeHtml(v.cita).replace(/(\d+[:\d\-]*)/g, '<em class="italic font-serif">$1</em>');
 
+                // Color de fondo y borde de acento alternante estilo Dailyverses
+                const borderBgClass = (idx % 2 === 0) 
+                    ? 'bg-[#F8F4FA] border-l-4 border-l-[#3D0E35] border-y border-r border-[#E3D2EC]' 
+                    : 'bg-white border-l-4 border-l-[#D6248A] border-y border-r border-[#E3D2EC]';
+
                 return `
-                <div class="bg-white border-2 border-[#E3D2EC] hover:border-[#3D0E35] rounded-3xl p-5 sm:p-6 shadow-sm hover:shadow-md transition space-y-4 w-full">
+                <div class="${borderBgClass} rounded-2xl p-5 sm:p-6 shadow-2xs hover:shadow-md transition space-y-4 w-full">
                     <div class="space-y-3">
                         <!-- TEXTO DEL VERSÍCULO -->
                         <p class="font-sans font-medium text-base sm:text-lg text-[#220722] leading-relaxed">
@@ -2062,21 +2060,25 @@ const INLINE_DATA = {
                         
                         <!-- CITA Y CATEGORÍA -->
                         <div class="flex items-center gap-2 flex-wrap pt-1">
-                            <span class="text-xs font-black text-[#D6248A] font-sans">${formattedCita}</span>
-                            <span class="text-[10px] font-bold uppercase tracking-wider bg-[#F3E8FF] text-[#3D0E35] px-2.5 py-0.5 rounded-full border border-[#E3D2EC]">${escapeHtml(v.categoria)}</span>
+                            <span class="text-sm font-black text-[#3D0E35] font-sans">${formattedCita}</span>
+                            <span class="text-[10px] font-bold uppercase tracking-wider bg-[#3D0E35] text-white px-2.5 py-0.5 rounded-md shadow-2xs">${escapeHtml(v.categoria)}</span>
                         </div>
                     </div>
 
                     <!-- BARRA DE ACCIONES -->
-                    <div class="pt-3 border-t border-[#E3D2EC]/60 flex items-center gap-3">
-                        <button type="button" onclick="openVerseImageModal('${safeTexto}', '${safeCita}')" title="Ver / Previsualizar Imagen" class="px-4 py-2 text-xs font-extrabold text-[#3D0E35] hover:text-[#D6248A] bg-[#F6F2F9] hover:bg-[#E3D2EC] rounded-xl border border-[#E3D2EC] transition flex items-center gap-2 shadow-xs cursor-pointer">
+                    <div class="pt-3 border-t border-[#E3D2EC]/60 flex items-center gap-2.5 flex-wrap">
+                        <button type="button" onclick="openVerseImageModal('${safeTexto}', '${safeCita}')" title="Ver / Previsualizar Imagen" class="px-3.5 py-1.5 text-xs font-extrabold text-[#3D0E35] hover:text-[#D6248A] bg-white hover:bg-[#F6F2F9] rounded-full border border-[#E3D2EC] transition flex items-center gap-1.5 shadow-2xs cursor-pointer">
                             <i class="fa-solid fa-camera text-[#D6248A]"></i>
                             <span>Ver Imagen</span>
                         </button>
-                        <a href="https://api.whatsapp.com/send?text=${waText}" target="_blank" rel="noopener noreferrer" title="Compartir en WhatsApp" class="px-4 py-2 text-xs font-extrabold text-[#25D366] hover:text-[#128C7E] bg-[#25D366]/10 hover:bg-[#25D366]/20 rounded-xl border border-[#25D366]/30 transition flex items-center gap-2 shadow-xs">
-                            <i class="fa-brands fa-whatsapp text-sm text-[#25D366]"></i>
+                        <a href="https://api.whatsapp.com/send?text=${waText}" target="_blank" rel="noopener noreferrer" title="Compartir en WhatsApp" class="px-3.5 py-1.5 text-xs font-extrabold text-[#25D366] hover:text-[#1eb852] bg-white hover:bg-[#E8F8EE] rounded-full border border-[#E3D2EC] transition flex items-center gap-1.5 shadow-2xs">
+                            <i class="fa-brands fa-whatsapp text-[#25D366]"></i>
                             <span>WhatsApp</span>
                         </a>
+                        <button type="button" onclick="copyVerseToClipboard('${safeTexto}', '${safeCita}')" title="Copiar al portapapeles" class="px-3.5 py-1.5 text-xs font-extrabold text-[#3D0E35] hover:text-[#D6248A] bg-white hover:bg-[#F6F2F9] rounded-full border border-[#E3D2EC] transition flex items-center gap-1.5 shadow-2xs cursor-pointer">
+                            <i class="fa-solid fa-copy text-[#3D0E35]"></i>
+                            <span>Copiar</span>
+                        </button>
                     </div>
                 </div>
                 `;
