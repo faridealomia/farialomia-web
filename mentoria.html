@@ -18,7 +18,7 @@
     <!-- Meta Tags SEO & Open Graph -->
     <meta name="description" content="Mentoría Estratégica con Sabiduría Bíblica. Fari Alomía — Sabiduría • Fe • Negocios.">
     <meta property="og:title" content="Mentoría Estratégica | Fari Alomía">
-    <meta property="og:description" content="Parábolas de Jesús, Versículos Bíblicos y Libros Recomendados para tu crecimiento integral.">
+    <meta property="og:description" content="Parábolas de Jesús, Catálogo de Versículos Bíblicos y Libros Recomendados para tu crecimiento integral.">
     <meta property="og:image" content="https://farialomia.site/assets/og-image.jpg">
     <meta property="og:url" content="https://farialomia.site/mentoria.html">
     
@@ -81,7 +81,7 @@
             </p>
         </section>
 
-        <!-- CONTENIDO PRINCIPAL STREAMLINED (0ms LATENCIA) -->
+        <!-- CONTENIDO PRINCIPAL STREAMLINED -->
         <main class="max-w-4xl mx-auto px-4 sm:px-6 space-y-8 pb-12">
             
             <!-- BLOQUE 1: PARÁBOLA DE JESÚS -->
@@ -117,7 +117,7 @@
             <section class="bg-gradient-to-br from-[#3D0E35] to-[#250821] text-white rounded-3xl p-6 sm:p-8 shadow-sm space-y-6 relative overflow-hidden">
                 <div class="space-y-4">
                     <span class="inline-block bg-[#D6248A] text-white text-[10px] font-black uppercase tracking-widest px-3 py-0.5 rounded-full">
-                        Principio Bíblico & Reflexión
+                        Principio Bíblico Destacado
                     </span>
                     
                     <blockquote class="space-y-2">
@@ -141,20 +141,49 @@
                     </div>
                 </div>
 
-                <!-- BOTÓN GENERADOR 1x1 (CANVAS) -->
+                <!-- BOTÓN GENERADOR 1x1 DE ESTE VERSÍCULO -->
                 <div class="pt-2 flex flex-col sm:flex-row items-center justify-between gap-3 bg-white/10 p-4 rounded-2xl border border-white/15">
                     <div class="text-center sm:text-left">
-                        <p class="text-xs font-bold text-white">¿Te gustó esta cita?</p>
-                        <p class="text-[11px] text-[#E3D2EC]/80">Descarga una tarjeta de 1080x1080 px para WhatsApp o Instagram.</p>
+                        <p class="text-xs font-bold text-white">¿Quieres compartir esta cita?</p>
+                        <p class="text-[11px] text-[#E3D2EC]/80">Descarga una imagen de 1080x1080 px para WhatsApp o Stories.</p>
                     </div>
-                    <button onclick="downloadQuoteCard()" type="button" class="w-full sm:w-auto bg-[#D6248A] hover:bg-[#b01c70] text-white text-xs font-extrabold px-5 py-2.5 rounded-xl shadow-xs transition flex items-center justify-center gap-2 shrink-0">
+                    <button onclick="downloadFeaturedQuote()" type="button" class="w-full sm:w-auto bg-[#D6248A] hover:bg-[#b01c70] text-white text-xs font-extrabold px-5 py-2.5 rounded-xl shadow-xs transition flex items-center justify-center gap-2 shrink-0">
                         <i class="fa-solid fa-download"></i>
                         <span>Descargar Imagen 1x1</span>
                     </button>
                 </div>
             </section>
 
-            <!-- BLOQUE 3: LIBROS RECOMENDADOS -->
+            <!-- BLOQUE 3: CATÁLOGO COMPLETO DE VERSÍCULOS DEDICADOS (CON BUSCADOR) -->
+            <section class="bg-white rounded-3xl p-6 sm:p-8 border border-[#E3D2EC] shadow-xs space-y-6">
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-b border-[#E3D2EC]/60 pb-4">
+                    <div>
+                        <span class="text-xs font-black text-[#D6248A] uppercase tracking-wider">
+                            <i class="fa-solid fa-book-open mr-1.5"></i> Biblioteca de Sabiduría
+                        </span>
+                        <h3 class="font-serif font-black text-xl text-[#3D0E35] mt-0.5">
+                            Versículos Bíblicos sobre este Tema
+                        </h3>
+                    </div>
+                    <!-- BUSCADOR -->
+                    <div class="relative w-full sm:w-64">
+                        <i class="fa-solid fa-magnifying-glass absolute left-3.5 top-1/2 -translate-y-1/2 text-xs text-[#3D0E35]/50"></i>
+                        <input type="text" id="verse-search" oninput="filterVerses()" placeholder="Buscar versículo..." class="w-full bg-[#F6F2F9] text-xs font-medium text-[#3D0E35] pl-9 pr-3 py-2 rounded-xl border border-[#E3D2EC] focus:outline-none focus:border-[#3D0E35] transition">
+                    </div>
+                </div>
+
+                <!-- FILTROS POR CATEGORÍA -->
+                <div id="category-pills" class="flex flex-wrap gap-2">
+                    <!-- Inyectado dinámicamente -->
+                </div>
+
+                <!-- GRID DE VERSÍCULOS -->
+                <div id="verses-grid" class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                    <!-- Inyectado dinámicamente -->
+                </div>
+            </section>
+
+            <!-- BLOQUE 4: LIBROS RECOMENDADOS -->
             <section class="space-y-4">
                 <h3 class="font-serif font-black text-lg sm:text-xl text-[#3D0E35] flex items-center gap-2">
                     <i class="fa-solid fa-book text-[#D6248A]"></i>
@@ -162,11 +191,11 @@
                 </h3>
                 
                 <div id="books-container" class="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                    <!-- Inyectado dinámicamente sin latencia -->
+                    <!-- Inyectado dinámicamente -->
                 </div>
             </section>
 
-            <!-- BLOQUE 4: SESIÓN DIAGNÓSTICO 1 A 1 -->
+            <!-- BLOQUE 5: SESIÓN DIAGNÓSTICO 1 A 1 -->
             <section class="bg-white rounded-3xl p-6 sm:p-8 border-2 border-[#E3D2EC] shadow-xs text-center space-y-4">
                 <div class="inline-flex items-center justify-center w-12 h-12 rounded-full bg-[#E3D2EC] text-[#3D0E35] text-xl font-bold mb-1">
                     🎯
@@ -195,7 +224,7 @@
     <!-- CANVAS OCULTO PARA GENERAR TARJETA 1x1 -->
     <canvas id="quoteCanvas" width="1080" height="1080" class="hidden"></canvas>
 
-    <!-- INLINE DATA PARA CERO LATENCIA DE RED (INSTANTÁNEO) -->
+    <!-- INLINE DATA Y LÓGICA DE EXPLORADOR -->
     <script>
         const INLINE_DATA = {
             "finanzas": {
@@ -217,6 +246,18 @@
                     "texto": "Gana todo lo que puedas, ahorra todo lo que puedas, y da todo lo que puedas.",
                     "autor": "John Wesley"
                 },
+                "versiculos": [
+                    { "texto": "Honra al Señor con tus bienes y con las primicias de todos tus frutos; y serán llenos tus graneros con abundancia.", "cita": "Proverbios 3:9-10", "categoria": "Diezmo & Primicias" },
+                    { "texto": "El rico se enseñorea de los pobres, y el que toma prestado es siervo del que presta.", "cita": "Proverbios 22:7", "categoria": "Deudas" },
+                    { "texto": "Sé diligente en conocer el estado de tus ovejas, y mira con cuidado por tus rebaños.", "cita": "Proverbios 27:23", "categoria": "Presupuesto" },
+                    { "texto": "Traed todos los diezmos al alfolí y haya alimento en mi casa; y probadme ahora en esto, dice el Señor de los ejércitos.", "cita": "Malaquías 3:10", "categoria": "Diezmo & Promesas" },
+                    { "texto": "Las riquezas de vanidad disminuirán; pero el que recoge con mano laboriosa las aumentará.", "cita": "Proverbios 13:11", "categoria": "Ahorro & Trabajo" },
+                    { "texto": "No os hagáis tesoros en la tierra, donde la polilla y el orín corrompen... sino haceos tesoros en el cielo.", "cita": "Mateo 6:19-20", "categoria": "Propósito Eterno" },
+                    { "texto": "Porque la raíz de todos los males es el amor al dinero, el cual codiciando algunos, se extraviaron de la fe.", "cita": "1 Timoteo 6:10", "categoria": "Corazón & Actitud" },
+                    { "texto": "El hombre de verdad tendrá muchas bendiciones; mas el que se apresura a enriquecerse no quedará sin castigo.", "cita": "Proverbios 28:20", "categoria": "Paciencia & Ética" },
+                    { "texto": "Cada uno dé como propuso en su corazón: no con tristeza, ni por necesidad, porque Dios ama al dador alegre.", "cita": "2 Corintios 9:7", "categoria": "Generosidad" },
+                    { "texto": "Mi Dios, pues, suplirá todo lo que os falta conforme a sus riquezas en gloria en Cristo Jesús.", "cita": "Filipenses 4:19", "categoria": "Provisión Divina" }
+                ],
                 "libros": [
                     { "titulo": "¿Cómo Llego a Fin de Mes?", "autor": "Dr. Andrés Panasiuk", "descripcion": "El manual fundamental para ordenar los gastos familiares, eliminar deudas y construir salud financiera basada en principios de sabiduría bíblica.", "link": "https://amazon.com" },
                     { "titulo": "La Transformación Total de su Dinero", "autor": "Dave Ramsey", "descripcion": "Un plan probado paso a paso para salir de deudas, armar un fondo de emergencia sólido y construir riqueza con libertad.", "link": "https://amazon.com" }
@@ -241,6 +282,16 @@
                     "texto": "El futuro es algo que cada uno alcanza a la velocidad de sesenta minutos por hora, haga lo que haga, sea quien sea.",
                     "autor": "C.S. Lewis"
                 },
+                "versiculos": [
+                    { "texto": "Enséñanos de tal modo a contar nuestros días, que traigamos al corazón sabiduría.", "cita": "Salmos 90:12", "categoria": "Conciencia del Tiempo" },
+                    { "texto": "Mirad, pues, con dilgencia cómo andéis, no como necios sino como sabios, aprovechando bien el tiempo, porque los días son malos.", "cita": "Efesios 5:15-16", "categoria": "Aprovechar el Tiempo" },
+                    { "texto": "Todo tiene su tiempo, y todo lo que se quiere debajo del cielo tiene su hora.", "cita": "Eclesiastés 3:1", "categoria": "Temporadas" },
+                    { "texto": "La perezosa mano empobrece; mas la mano de los diligentes enriquece.", "cita": "Proverbios 10:4", "categoria": "Diligencia" },
+                    { "texto": "Los pensamientos del diligente ciertamente tienden a la abundancia; mas todo el que se apresura alocadamente, de cierto va a la pobreza.", "cita": "Proverbios 21:5", "categoria": "Planificación" },
+                    { "texto": "Ve a la hormiga, oh perezoso, mira sus caminos, y sé sabio; la cual no teniendo capitán... prepara en el verano su comida.", "cita": "Proverbios 6:6-8", "categoria": "Anticipación" },
+                    { "texto": "Por nada estéis afanosos, sino sean conocidas vuestras peticiones delante de Dios en toda oración.", "cita": "Filipenses 4:6", "categoria": "Paz vs Prisa" },
+                    { "texto": "Buscad primeramente el reino de Dios y su justicia, y todas estas cosas os serán añadidas.", "cita": "Mateo 6:33", "categoria": "Prioridades" }
+                ],
                 "libros": [
                     { "titulo": "Lo Que Importa Es Lo Primero", "autor": "Stephen Covey", "descripcion": "Cómo organizar tu vida guiándote por principios y prioridades profundas en lugar de reaccionar a las urgencias diarias.", "link": "https://amazon.com" },
                     { "titulo": "Tráguese ese Sapo", "autor": "Brian Tracy", "descripcion": "21 formas efectivas para dejar de procrastinar y hacer más en menos tiempo enfrentando las tareas más desafiantes primero.", "link": "https://amazon.com" }
@@ -265,6 +316,16 @@
                     "texto": "Un zapatero cristiano cumple su deber no poniendo pequeñas cruces en los zapatos, sino haciendo el mejor calzado posible.",
                     "autor": "Martin Lutero"
                 },
+                "versiculos": [
+                    { "texto": "Y todo lo que hagáis, hacedlo de corazón, como para el Señor y no para los hombres.", "cita": "Colosenses 3:23", "categoria": "Excelencia Profesional" },
+                    { "texto": "Pesa falsa y medida falsa, ambas cosas son abominación al Señor.", "cita": "Proverbios 20:10", "categoria": "Integridad Comercial" },
+                    { "texto": "¿Has visto hombre solícito en su trabajo? Delante de los reyes estará; no estará delante de los de baja condición.", "cita": "Proverbios 22:29", "categoria": "Diligencia & Prestigio" },
+                    { "texto": "En todo trabajo hay fruto; mas las vanas palabras de los labios tan solo empobrecen.", "cita": "Proverbios 14:23", "categoria": "Acción vs Discurso" },
+                    { "texto": "Encomienda al Señor tus obras, y tus pensamientos serán afirmados.", "cita": "Proverbios 16:3", "categoria": "Proyectos & Dios" },
+                    { "texto": "Mejor es lo poco con justicia que la muchedumbre de frutos sin derecho.", "cita": "Proverbios 16:8", "categoria": "Ética Comercial" },
+                    { "texto": "Los planes bien pensados multiplican las ganancias; los apresurados conducen a la pobreza.", "cita": "Proverbios 21:5", "categoria": "Estrategia" },
+                    { "texto": "El que siembra escasamente, también segará escasamente; y el que siembra generosamente, generosamente también segará.", "cita": "2 Corintios 9:6", "categoria": "Inversión & Siembra" }
+                ],
                 "libros": [
                     { "titulo": "Empresa con Propósito", "autor": "Ken Blanchard", "descripcion": "Cómo integrar valores éticos sólidos y un liderazgo servicial en la cultura de tu empresa o emprendimiento.", "link": "https://amazon.com" },
                     { "titulo": "El Mito del Emprendedor", "autor": "Michael E. Gerber", "descripcion": "Por qué la mayoría de los pequeños negocios no funcionan y qué hacer para construir un sistema que crezca con éxito.", "link": "https://amazon.com" }
@@ -289,6 +350,16 @@
                     "texto": "No te elevas al nivel de tus metas, desciendes al nivel de tus sistemas.",
                     "autor": "James Clear"
                 },
+                "versiculos": [
+                    { "texto": "No nos cansemos, pues, de hacer bien; porque a su tiempo cosecharemos, si no desmayamos.", "cita": "Gálatas 6:9", "categoria": "Perseverancia" },
+                    { "texto": "Porque no nos ha dado Dios espíritu de cobardía, sino de poder, de amor y de dominio propio.", "cita": "2 Timoteo 1:7", "categoria": "Dominio Propio" },
+                    { "texto": "Como ciudad derribada y sin muro es el hombre cuyo espíritu no tiene rienda.", "cita": "Proverbios 25:28", "categoria": "Autocontrol" },
+                    { "texto": "Todo aquel que lucha, de todo se abstiene; ellos, a la verdad, para recibir una corona corruptible, pero nosotros, una incorruptible.", "cita": "1 Corintios 9:25", "categoria": "Disciplina" },
+                    { "texto": "No os engañéis; Dios no puede ser burlado: pues todo lo que el hombre sembrare, eso también segará.", "cita": "Gálatas 6:7", "categoria": "Ley de la Siembra" },
+                    { "texto": "Por tanto, hermanos míos amados, estad firmes y constantes, creciendo en la obra del Señor siempre.", "cita": "1 Corintios 15:58", "categoria": "Consistencia" },
+                    { "texto": "Disciplínate a ti mismo para la piedad; porque el ejercicio corporal para poco es provechoso, pero la piedad para todo aprovecha.", "cita": "1 Timoteo 4:7-8", "categoria": "Hábitos Espirituales" },
+                    { "texto": "Mejor es el que tarda en airarse que el fuerte; y el que se señorea de su espíritu que el que toma una ciudad.", "cita": "Proverbios 16:32", "categoria": "Carácter & Paz" }
+                ],
                 "libros": [
                     { "titulo": "Hábitos Atómicos", "autor": "James Clear", "descripcion": "Un método probado para desarrollar buenos hábitos, eliminar los malos y mejorar un 1% cada día.", "link": "https://amazon.com" },
                     { "titulo": "La Disciplina de la Gracia", "autor": "Jerry Bridges", "descripcion": "Cómo cultivar la santidad, el carácter y la constancia personal motivados por el amor y la gracia de Dios.", "link": "https://amazon.com" }
@@ -297,12 +368,12 @@
         };
 
         let currentTopicData = null;
+        let selectedCategory = 'Todas';
 
         document.addEventListener('DOMContentLoaded', () => {
             const urlParams = new URLSearchParams(window.location.search);
             const topicKey = urlParams.get('tema') || 'finanzas';
             
-            // Renderizado síncrono e instantáneo (0ms)
             currentTopicData = INLINE_DATA[topicKey] || INLINE_DATA['finanzas'];
             renderTopicData(currentTopicData);
         });
@@ -329,6 +400,20 @@
                 document.getElementById('frase-autor').innerText = `— ${data.fraseCelebre.autor}`;
             }
 
+            // Renderizado de Categorías de Versículos
+            const verses = data.versiculos || [];
+            const categories = ['Todas', ...new Set(verses.map(v => v.categoria))];
+            
+            const categoryPills = document.getElementById('category-pills');
+            categoryPills.innerHTML = categories.map(cat => `
+                <button type="button" onclick="selectCategory('${escapeHtml(cat)}')" class="category-pill text-xs font-bold px-3 py-1.5 rounded-xl border transition ${cat === 'Todas' ? 'bg-[#3D0E35] text-white border-[#3D0E35]' : 'bg-[#F6F2F9] text-[#3D0E35] border-[#E3D2EC] hover:border-[#3D0E35]'}">
+                    ${escapeHtml(cat)}
+                </button>
+            `).join('');
+
+            renderVersesList(verses);
+
+            // Libros
             const booksContainer = document.getElementById('books-container');
             if (data.libros && data.libros.length > 0) {
                 booksContainer.innerHTML = data.libros.map(b => `
@@ -347,14 +432,75 @@
             }
         }
 
-        function escapeHtml(str) {
-            if (!str) return '';
-            return str.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+        function renderVersesList(verses) {
+            const container = document.getElementById('verses-grid');
+            if (!verses || verses.length === 0) {
+                container.innerHTML = `<p class="col-span-2 text-xs text-center text-[#3D0E35]/60 py-4">No se encontraron versículos para esta búsqueda.</p>`;
+                return;
+            }
+
+            container.innerHTML = verses.map((v, idx) => `
+                <div class="bg-[#F6F2F9]/60 p-4.5 rounded-2xl border border-[#E3D2EC] flex flex-col justify-between space-y-3">
+                    <div class="space-y-2">
+                        <div class="flex items-center justify-between">
+                            <span class="text-[10px] font-black uppercase tracking-wider bg-[#E3D2EC] text-[#3D0E35] px-2.5 py-0.5 rounded-md">${escapeHtml(v.categoria)}</span>
+                            <span class="text-xs font-black text-[#D6248A]">${escapeHtml(v.cita)}</span>
+                        </div>
+                        <p class="font-serif italic text-xs sm:text-sm text-[#3D0E35] leading-relaxed">"${escapeHtml(v.texto)}"</p>
+                    </div>
+                    <button type="button" onclick="downloadCustomVerseCard('${escapeHtml(v.texto)}', '${escapeHtml(v.cita)}')" class="self-end inline-flex items-center gap-1.5 text-[11px] font-extrabold text-[#3D0E35] hover:text-[#D6248A] transition pt-1">
+                        <i class="fa-solid fa-download text-[10px]"></i>
+                        <span>Descargar 1x1</span>
+                    </button>
+                </div>
+            `).join('');
         }
 
-        function downloadQuoteCard() {
-            if (!currentTopicData || !currentTopicData.versiculoDestacado) return;
+        function selectCategory(cat) {
+            selectedCategory = cat;
+            const buttons = document.querySelectorAll('.category-pill');
+            buttons.forEach(btn => {
+                if (btn.innerText.trim() === cat) {
+                    btn.className = 'category-pill text-xs font-bold px-3 py-1.5 rounded-xl border transition bg-[#3D0E35] text-white border-[#3D0E35]';
+                } else {
+                    btn.className = 'category-pill text-xs font-bold px-3 py-1.5 rounded-xl border transition bg-[#F6F2F9] text-[#3D0E35] border-[#E3D2EC] hover:border-[#3D0E35]';
+                }
+            });
+            filterVerses();
+        }
+
+        function filterVerses() {
+            if (!currentTopicData || !currentTopicData.versiculos) return;
+            const query = document.getElementById('verse-search').value.toLowerCase().trim();
             
+            let filtered = currentTopicData.versiculos;
+
+            if (selectedCategory !== 'Todas') {
+                filtered = filtered.filter(v => v.categoria === selectedCategory);
+            }
+
+            if (query) {
+                filtered = filtered.filter(v => 
+                    v.texto.toLowerCase().includes(query) || 
+                    v.cita.toLowerCase().includes(query) || 
+                    v.categoria.toLowerCase().includes(query)
+                );
+            }
+
+            renderVersesList(filtered);
+        }
+
+        function escapeHtml(str) {
+            if (!str) return '';
+            return str.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;").replace(/'/g, "&#39;");
+        }
+
+        function downloadFeaturedQuote() {
+            if (!currentTopicData || !currentTopicData.versiculoDestacado) return;
+            downloadCustomVerseCard(currentTopicData.versiculoDestacado.texto, currentTopicData.versiculoDestacado.cita);
+        }
+
+        function downloadCustomVerseCard(text, cita) {
             const canvas = document.getElementById('quoteCanvas');
             const ctx = canvas.getContext('2d');
 
@@ -378,21 +524,20 @@
             ctx.stroke();
 
             ctx.fillStyle = '#FFFFFF';
-            ctx.font = 'italic 700 42px "Playfair Display", serif';
+            ctx.font = 'italic 700 40px "Playfair Display", serif';
             
-            const verseText = `"${currentTopicData.versiculoDestacado.texto}"`;
-            wrapText(ctx, verseText, 540, 420, 840, 58);
+            wrapText(ctx, `"${text}"`, 540, 420, 840, 56);
 
             ctx.fillStyle = '#D6248A';
             ctx.font = '800 36px "Plus Jakarta Sans", sans-serif';
-            ctx.fillText(`— ${currentTopicData.versiculoDestacado.cita}`, 540, 780);
+            ctx.fillText(`— ${cita}`, 540, 780);
 
             ctx.fillStyle = '#E3D2EC';
             ctx.font = '600 24px "Plus Jakarta Sans", sans-serif';
             ctx.fillText('farialomia.site', 540, 960);
 
             const link = document.createElement('a');
-            link.download = `fari-alomia-${currentTopicData.tema || 'mentoria'}.png`;
+            link.download = `fari-alomia-${cita.replace(/[^a-zA-Z0-9]/g, '_')}.png`;
             link.href = canvas.toDataURL('image/png');
             link.click();
         }
