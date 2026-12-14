@@ -1,6 +1,17 @@
 <!DOCTYPE html>
 <html lang="es" class="scroll-smooth">
 <head>
+    <link rel="preconnect" href="https://cdn.tailwindcss.com">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://img.youtube.com">
+    <link rel="dns-prefetch" href="https://cdn.tailwindcss.com">
+    <script>
+        if (window.location.pathname.endsWith('/index.html')) {
+            const cleanPath = window.location.pathname.replace(/\/index\.html$/, '/') + window.location.search + window.location.hash;
+            window.history.replaceState(null, '', cleanPath);
+        }
+    </script>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Mentoría Estratégica & Principios de Vida | Fari Alomía</title>
@@ -58,11 +69,11 @@
     <!-- BARRA SUPERIOR DE NAVEGACIÓN -->
     <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-[#E3D2EC] shadow-sm">
         <div class="max-w-6xl mx-auto px-4 py-3.5 flex items-center justify-between">
-            <a href="index.html#sec-mentoring" class="inline-flex items-center gap-2 text-xs sm:text-sm font-black text-[#3D0E35] hover:text-[#D6248A] transition bg-[#F6F2F9] hover:bg-[#E3D2EC] px-4 py-2 rounded-2xl border border-[#E3D2EC]">
+            <a href="./#sec-mentoring" class="inline-flex items-center gap-2 text-xs sm:text-sm font-black text-[#3D0E35] hover:text-[#D6248A] transition bg-[#F6F2F9] hover:bg-[#E3D2EC] px-4 py-2 rounded-2xl border border-[#E3D2EC]">
                 <i class="fa-solid fa-arrow-left"></i> Volver a Mentoría en farialomia.site
             </a>
             
-            <a href="index.html" class="flex items-center gap-2">
+            <a href="./" class="flex items-center gap-2">
                 <span class="font-serif font-black text-base sm:text-lg text-[#3D0E35] tracking-tight">FARI ALOMÍA</span>
                 <span class="hidden sm:inline-block text-[10px] font-extrabold uppercase bg-[#D6248A]/10 text-[#D6248A] px-2.5 py-0.5 rounded-full border border-[#D6248A]/20">SABIDURÍA • FE • NEGOCIOS</span>
             </a>
@@ -123,7 +134,7 @@
 
                 <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
                     <div class="lg:col-span-5 aspect-video sm:aspect-4/3 rounded-2xl overflow-hidden shadow-md border border-[#E3D2EC]">
-                        <img id="parabola-img" src="" alt="Parábola" class="w-full h-full object-cover">
+                        <img id="parabola-img" src="" alt="Parábola" class="w-full h-full object-cover" loading="lazy" decoding="async">
                     </div>
 
                     <div class="lg:col-span-7 space-y-4">
@@ -254,7 +265,7 @@
             <!-- FOOTER SIMPLE Y ELEGANTE -->
             <footer class="pt-8 border-t border-[#E3D2EC] text-center space-y-3">
                 <div class="flex items-center justify-center gap-2">
-                    <a href="index.html#sec-mentoring" class="text-xs font-black text-[#3D0E35] hover:text-[#D6248A] transition">← Volver a Mentoría</a>
+                    <a href="./#sec-mentoring" class="text-xs font-black text-[#3D0E35] hover:text-[#D6248A] transition">← Volver a Mentoría</a>
                     <span class="text-gray-300">•</span>
                     <a href="https://wa.me/31616853685" target="_blank" class="text-xs font-extrabold text-[#25D366] hover:underline flex items-center gap-1">
                         <i class="fa-brands fa-whatsapp"></i> WhatsApp
@@ -301,7 +312,7 @@
                         <i class="fa-solid fa-triangle-exclamation text-red-500 text-3xl"></i>
                         <h3 class="font-serif font-bold text-lg text-[#3D0E35]">Tema no encontrado</h3>
                         <p class="text-xs text-[#3D0E35]/80">No pudimos cargar la sección solicitada. Vuelve a la página principal de mentoría.</p>
-                        <a href="index.html#sec-mentoring" class="inline-block bg-[#3D0E35] text-white text-xs font-bold px-6 py-2.5 rounded-xl">Volver a Mentoría</a>
+                        <a href="./#sec-mentoring" class="inline-block bg-[#3D0E35] text-white text-xs font-bold px-6 py-2.5 rounded-xl">Volver a Mentoría</a>
                     </div>
                 `;
             }
