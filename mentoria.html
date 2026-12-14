@@ -360,7 +360,7 @@
                                     {
                                                 "titulo": "Aprender a Vivir en Abundancia y en Escasez (Enseñanza de Pablo)",
                                                 "pasaje": "Filipenses 4:11-13",
-                                                "imagen": "https://images.unsplash.com/photo-1509198397868-475647b2a1e5?w=600&auto=format&fit=crop&q=80",
+                                                "imagen": "https://images.unsplash.com/photo-1526304640581-d334cdbbf45e?w=600&auto=format&fit=crop&q=80",
                                                 "aplicacion": "Desarrolla madurez financiera y paz interior. Tu valor y tu gozo no dependen del saldo bancario del momento, sino de la confianza en Dios y la autodisciplina consciente.",
                                                 "pasajeTextoCompleto": "11 No lo digo porque tenga escasez, pues he aprendido a contentarme, cualquiera que sea mi situación. 12 Sé vivir humildemente, y sé tener abundancia; en todo y por todo estoy enseñado, así para estar saciado como para tener hambre, así para tener abundancia como para padecer necesidad. 13 Todo lo puedo en Cristo que me fortalece."
                                     },
@@ -1207,36 +1207,52 @@
             const parabolas = data.parabolas || [];
             if (parabolas.length > 0) {
                 parabolasContainer.innerHTML = parabolas.map((p, idx) => `
-                    <div class="border-b border-[#E3D2EC] pb-8 pt-4 transition-all space-y-4">
-                        <div class="flex flex-col md:flex-row gap-6 items-start">
-                            <div class="space-y-3 flex-1 w-full order-2 md:order-1">
-                                <div class="flex items-center gap-2">
-                                    <span class="text-xs font-black text-[#D6248A] tracking-wider font-sans uppercase bg-[#E3D2EC]/60 text-[#3D0E35] px-3 py-1 rounded-full text-[11px] font-black">${escapeHtml(p.pasaje)}</span>
+                    <div class="bg-white border-2 border-[#E3D2EC] hover:border-[#3D0E35] rounded-3xl p-5 sm:p-6 shadow-sm hover:shadow-md transition space-y-4 my-4">
+                        <div class="flex flex-col md:flex-row items-stretch gap-6">
+                            <!-- LEFT SIDE: IMAGE WITH OVERLAID VERSE BADGE & NUMBER BADGE -->
+                            ${p.imagen ? `
+                                <div class="relative w-full md:w-64 h-48 sm:h-56 shrink-0 rounded-2xl overflow-hidden bg-[#3D0E35]/5 border border-[#E3D2EC] shadow-inner">
+                                    <img src="${p.imagen}" alt="${escapeHtml(p.titulo)}" class="w-full h-full object-cover">
+                                    <span class="absolute top-3 left-3 bg-[#3D0E35]/90 backdrop-blur-xs text-white text-[10px] sm:text-[11px] font-black uppercase px-3 py-1 rounded-full shadow-md tracking-wider font-sans">
+                                        📖 ${escapeHtml(p.pasaje)}
+                                    </span>
+                                    <span class="absolute bottom-3 right-3 bg-[#FF7A00] text-white text-[10px] font-black px-2.5 py-0.5 rounded-md shadow-md font-sans">
+                                        #0${idx + 1}
+                                    </span>
                                 </div>
-                                
-                                <h4 class="font-sans font-black text-xl sm:text-2xl text-[#3D0E35] leading-snug">${escapeHtml(p.titulo)}</h4>
-                                
-                                <!-- 1. PRIMERO: BOTÓN DESPLEGABLE PARA LEER PASAJE BÍBLICO COMPLETO -->
-                                ${p.pasajeTextoCompleto ? `
-                                    <div class="pt-1">
-                                        <button type="button" onclick="toggleParableFullText(${idx})" id="parable-btn-${idx}" class="inline-flex items-center gap-2 text-xs font-extrabold text-[#3D0E35] hover:text-[#D6248A] transition bg-[#F6F2F9] hover:bg-[#E3D2EC] px-4 py-2 rounded-full border border-[#E3D2EC] shadow-xs">
-                                            <i class="fa-solid fa-book-open text-xs text-[#D6248A]"></i>
-                                            <span>📖 Leer pasaje bíblico (${escapeHtml(p.pasaje)}) ↓</span>
-                                        </button>
-                                        <div id="parable-full-${idx}" class="hidden mt-3 border-l-3 border-[#3D0E35] pl-4 py-2 space-y-1.5 bg-[#F6F2F9]/50">
-                                            <span class="text-[10px] font-black uppercase text-[#D6248A] tracking-wider block font-sans" data-es="Texto Bíblico — ${escapeHtml(p.pasaje)}" data-en="Scripture Text — ${escapeHtml(p.pasaje)}">Texto Bíblico — ${escapeHtml(p.pasaje)}</span>
-                                            <p class="font-sans font-medium text-xs sm:text-sm text-[#220722] leading-relaxed">${escapeHtml(p.pasajeTextoCompleto)}</p>
-                                        </div>
-                                    </div>
-                                ` : ''}
+                            ` : ''}
 
-                                <!-- 2. SEGUNDO: APLICACIÓN PRÁCTICA -->
-                                <div class="border-l-3 border-[#D6248A] pl-4 py-1 space-y-1 mt-3">
-                                    <span class="inline-block bg-[#D6248A]/10 text-[#D6248A] px-3 py-1 rounded-full text-[11px] font-black uppercase tracking-wider font-sans mb-1" data-es="💡 Aplicación Práctica" data-en="💡 Practical Application">💡 Aplicación Práctica</span>
+                            <!-- RIGHT SIDE: DETAILS -->
+                            <div class="flex-1 flex flex-col justify-between space-y-4">
+                                <div class="space-y-3">
+                                    <div class="flex items-center gap-2">
+                                        <span class="text-[10px] font-black text-[#D6248A] bg-[#E3D2EC]/60 px-2.5 py-0.5 rounded-md uppercase font-sans">Enseñanza #${idx + 1}</span>
+                                    </div>
+
+                                    <h4 class="font-sans font-black text-[#3D0E35] text-lg sm:text-xl leading-snug">${escapeHtml(p.titulo)}</h4>
+                                    
+                                    <!-- BOTÓN DESPLEGABLE LEER PASAJE -->
+                                    ${p.pasajeTextoCompleto ? `
+                                        <div>
+                                            <button type="button" onclick="toggleParableFullText(${idx})" id="parable-btn-${idx}" class="inline-flex items-center gap-2 text-xs font-extrabold text-[#3D0E35] hover:text-[#D6248A] transition bg-[#F6F2F9] hover:bg-[#E3D2EC] px-4 py-2 rounded-xl border border-[#E3D2EC] shadow-xs cursor-pointer">
+                                                <i class="fa-solid fa-book-open text-xs text-[#D6248A]"></i>
+                                                <span>📖 Leer pasaje bíblico completo ↓</span>
+                                            </button>
+                                            <div id="parable-full-${idx}" class="hidden mt-3 border-l-4 border-[#3D0E35] p-3.5 rounded-r-2xl bg-[#F6F2F9] text-xs sm:text-sm text-[#220722] font-serif italic leading-relaxed shadow-inner">
+                                                "${escapeHtml(p.pasajeTextoCompleto)}"
+                                            </div>
+                                        </div>
+                                    ` : ''}
+                                </div>
+
+                                <!-- APLICACIÓN PRÁCTICA PILL & TEXT -->
+                                <div class="pt-3 border-t border-[#E3D2EC]/80 space-y-2">
+                                    <span class="inline-flex items-center gap-1.5 bg-[#FF7A00]/15 text-[#FF7A00] border border-[#FF7A00]/30 px-3.5 py-1 rounded-full text-xs font-black uppercase tracking-wider font-sans">
+                                        💡 Aplicación Práctica
+                                    </span>
                                     <p class="font-sans font-medium text-xs sm:text-sm text-[#3D0E35] leading-relaxed">${escapeHtml(p.aplicacion)}</p>
                                 </div>
                             </div>
-                            ${p.imagen ? `<img src="${p.imagen}" alt="${escapeHtml(p.titulo)}" class="w-full md:w-56 h-44 sm:h-48 object-cover shrink-0 order-1 md:order-2 rounded-2xl border border-[#E3D2EC]">` : ''}
                         </div>
                     </div>
                 `).join('');
