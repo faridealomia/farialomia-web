@@ -84,7 +84,7 @@
                 </h1>
                 
                 <!-- CARD VERSÍCULO CLAVE DEL DÍA -->
-                <div class="bg-white/10 backdrop-blur-md p-6 sm:p-8 rounded-none border border-white/15 max-w-3xl mx-auto space-y-3 shadow-md">
+                <div class="border-t border-b border-white/20 py-6 max-w-3xl mx-auto space-y-3">
                     <span class="text-[10px] font-black uppercase tracking-widest text-[#E3D2EC]">
                         Versículo Clave del Día
                     </span>
@@ -188,7 +188,7 @@
             </div>
 
             <!-- FORMULARIO DE REFLEXIÓN / PETICIÓN DE ORACIÓN AL PIE -->
-            <section class="bg-white rounded-none p-6 sm:p-8 border-2 border-[#E3D2EC] shadow-xs space-y-6">
+            <section class="border-t-2 border-b-2 border-[#E3D2EC] py-10 space-y-6">
                 <div class="text-center max-w-xl mx-auto space-y-1">
                     <span class="text-xs font-black uppercase tracking-wider text-[#D6248A]">
                         <i class="fa-solid fa-envelope-open-text mr-1"></i> Comparte tu Reflexión
@@ -1154,36 +1154,36 @@
             const parabolas = data.parabolas || [];
             if (parabolas.length > 0) {
                 parabolasContainer.innerHTML = parabolas.map((p, idx) => `
-                    <div class="bg-white p-6 sm:p-7 rounded-none border-2 border-[#E3D2EC] shadow-xs hover:shadow-md transition-all space-y-4">
+                    <div class="border-b border-[#E3D2EC] pb-8 pt-4 transition-all space-y-4">
                         <div class="flex flex-col md:flex-row gap-6 items-start">
-                            ${p.imagen ? `<img src="${p.imagen}" alt="${escapeHtml(p.titulo)}" class="w-full md:w-52 h-44 object-cover rounded-none border border-[#E3D2EC] shrink-0">` : ''}
-                            <div class="space-y-3.5 flex-1 w-full">
-                                <div class="flex items-center justify-between gap-2 border-b border-[#E3D2EC]/60 pb-2.5">
-                                    <span class="text-xs font-black text-[#D6248A] bg-[#F6F2F9] px-3 py-1 rounded-none border border-[#E3D2EC] font-sans">${escapeHtml(p.pasaje)}</span>
+                            <div class="space-y-3 flex-1 w-full order-2 md:order-1">
+                                <div class="flex items-center gap-2">
+                                    <span class="text-xs font-black text-[#D6248A] tracking-wider font-sans uppercase">${escapeHtml(p.pasaje)}</span>
                                 </div>
                                 
-                                <h4 class="font-sans font-black text-lg sm:text-xl text-[#3D0E35] leading-snug">${escapeHtml(p.titulo)}</h4>
+                                <h4 class="font-sans font-black text-xl sm:text-2xl text-[#3D0E35] leading-snug">${escapeHtml(p.titulo)}</h4>
                                 
                                 <!-- 1. PRIMERO: BOTÓN DESPLEGABLE PARA LEER PASAJE BÍBLICO COMPLETO -->
                                 ${p.pasajeTextoCompleto ? `
                                     <div class="pt-1">
-                                        <button type="button" onclick="toggleParableFullText(${idx})" id="parable-btn-${idx}" class="inline-flex items-center gap-2 text-xs font-extrabold text-[#3D0E35] hover:text-[#D6248A] transition bg-[#F6F2F9] hover:bg-[#E3D2EC] px-4 py-2.5 rounded-none border border-[#E3D2EC] shadow-xs">
+                                        <button type="button" onclick="toggleParableFullText(${idx})" id="parable-btn-${idx}" class="inline-flex items-center gap-2 text-xs font-extrabold text-[#3D0E35] hover:text-[#D6248A] transition py-1.5 border-b border-[#3D0E35] hover:border-[#D6248A]">
                                             <i class="fa-solid fa-book-open text-xs text-[#D6248A]"></i>
                                             <span>📖 Leer pasaje bíblico (${escapeHtml(p.pasaje)}) ↓</span>
                                         </button>
-                                        <div id="parable-full-${idx}" class="hidden mt-3 border-l-4 border-[#3D0E35] pl-4 py-2 space-y-1.5">
+                                        <div id="parable-full-${idx}" class="hidden mt-3 border-l-3 border-[#3D0E35] pl-4 py-2 space-y-1.5 bg-[#F6F2F9]/50">
                                             <span class="text-[10px] font-black uppercase text-[#D6248A] tracking-wider block font-sans" data-es="Texto Bíblico — ${escapeHtml(p.pasaje)}" data-en="Scripture Text — ${escapeHtml(p.pasaje)}">Texto Bíblico — ${escapeHtml(p.pasaje)}</span>
                                             <p class="font-sans font-medium text-xs sm:text-sm text-[#220722] leading-relaxed">${escapeHtml(p.pasajeTextoCompleto)}</p>
                                         </div>
                                     </div>
                                 ` : ''}
 
-                                <!-- 2. SEGUNDO: APLICACIÓN PRÁCTICA (ESTILO LÍNEA LATERAL ABIERTA, SIN CAJA ENCERRADA) -->
-                                <div class="border-l-4 border-[#D6248A] pl-4 py-1 space-y-1">
+                                <!-- 2. SEGUNDO: APLICACIÓN PRÁCTICA -->
+                                <div class="border-l-3 border-[#D6248A] pl-4 py-1 space-y-1 mt-3">
                                     <span class="text-[11px] font-black uppercase text-[#D6248A] tracking-wider font-sans block" data-es="💡 Aplicación Práctica" data-en="💡 Practical Application">💡 Aplicación Práctica</span>
                                     <p class="font-sans font-medium text-xs sm:text-sm text-[#3D0E35] leading-relaxed">${escapeHtml(p.aplicacion)}</p>
                                 </div>
                             </div>
+                            ${p.imagen ? `<img src="${p.imagen}" alt="${escapeHtml(p.titulo)}" class="w-full md:w-56 h-44 sm:h-48 object-cover shrink-0 order-1 md:order-2 border border-[#E3D2EC]">` : ''}
                         </div>
                     </div>
                 `).join('');
@@ -1207,7 +1207,7 @@
             const thoughts = data.pensamientos || [];
             if (thoughts.length > 0) {
                 thoughtsContainer.innerHTML = thoughts.map((t, idx) => `
-                    <div class="bg-white p-6 rounded-none border border-[#E3D2EC] shadow-xs space-y-4">
+                    <div class="border-b border-[#E3D2EC] pb-8 pt-4 space-y-4">
                         <div class="flex items-center justify-between border-b border-[#E3D2EC]/60 pb-3">
                             <div>
                                 <span class="text-[10px] font-black uppercase text-[#D6248A] tracking-wider font-sans">${escapeHtml(t.autor)}</span>
@@ -1238,7 +1238,7 @@
             const booksContainer = document.getElementById('books-container');
             if (data.libros && data.libros.length > 0) {
                 booksContainer.innerHTML = data.libros.map(b => `
-                    <div class="bg-white p-5 rounded-none border border-[#E3D2EC] shadow-xs flex flex-col justify-between space-y-3">
+                    <div class="border-b border-[#E3D2EC] pb-6 pt-4 flex flex-col justify-between space-y-3">
                         <div>
                             <span class="text-[10px] font-black uppercase text-[#D6248A] tracking-wider">${escapeHtml(b.autor)}</span>
                             <h4 class="font-sans font-black text-base text-[#3D0E35] mt-0.5">${escapeHtml(b.titulo)}</h4>
@@ -1347,7 +1347,7 @@
                 const waText = encodeURIComponent(`"${v.texto}" — ${v.cita} (vía farialomia.site)`);
 
                 return `
-                <div class="bg-white p-6 rounded-none border-2 border-[#E3D2EC] hover:border-[#3D0E35] flex flex-col justify-between space-y-4 shadow-sm hover:shadow-md transition-all duration-300">
+                <div class="border-b border-[#E3D2EC] pb-6 pt-4 flex flex-col justify-between space-y-4 transition-all duration-300">
                     <div class="space-y-3">
                         <div class="flex items-center justify-between gap-2 border-b border-[#E3D2EC]/60 pb-3">
                             <span class="text-[11px] font-black uppercase tracking-wider bg-[#E3D2EC] text-[#3D0E35] px-3 py-1 rounded-none">${escapeHtml(v.categoria)}</span>
