@@ -1230,30 +1230,22 @@
             if (parabolas.length > 0) {
                 parabolasContainer.innerHTML = parabolas.map((p, idx) => `
                     <div class="bg-white border-2 border-[#E3D2EC] hover:border-[#3D0E35] rounded-3xl p-5 sm:p-6 shadow-sm hover:shadow-md transition space-y-4 my-4">
-                        <div class="flex flex-col md:flex-row items-stretch gap-6">
-                            <!-- LEFT SIDE: IMAGE WITH OVERLAID VERSE BADGE & NUMBER BADGE -->
-                            ${p.imagen ? `
-                                <div class="relative w-full md:w-64 h-48 sm:h-56 shrink-0 rounded-2xl overflow-hidden bg-[#3D0E35]/5 border border-[#E3D2EC] shadow-inner">
-                                    <img src="${p.imagen}" alt="${escapeHtml(p.titulo)}" class="w-full h-full object-cover">
-                                    <span class="absolute bottom-3 right-3 bg-[#FF7A00] text-white text-[10px] font-black italic font-serif px-2.5 py-0.5 rounded-md shadow-md font-sans">
-                                        #0${idx + 1}
-                                    </span>
-                                </div>
-                            ` : ''}
-
-                            <!-- RIGHT SIDE: DETAILS -->
-                            <div class="flex-1 flex flex-col justify-between space-y-4">
+                        <div class="flex flex-col md:flex-row items-center md:items-start gap-6">
+                            
+                            <!-- LEFT SIDE: TEXT, TITLE & SCRIPTURE FIRST -->
+                            <div class="flex-1 flex flex-col justify-between space-y-4 w-full">
                                 <div class="space-y-3">
-                                    <div class="flex items-center gap-2">
-                                        <span class="text-[10px] font-black text-[#D6248A] bg-[#E3D2EC]/60 px-2.5 py-0.5 rounded-md uppercase font-sans italic font-serif">Enseñanza #${idx + 1}</span>
+                                    <div class="flex items-center gap-2 flex-wrap">
+                                        <span class="text-[10px] font-black text-[#3D0E35] bg-[#F3E8FF] px-3 py-1 rounded-full uppercase tracking-wider font-sans border border-[#E3D2EC]">Enseñanza #${idx + 1}</span>
+                                        ${p.pasaje ? `<span class="text-[10px] font-black text-[#D6248A] bg-[#F6F2F9] px-3 py-1 rounded-full font-sans border border-[#E3D2EC]">${escapeHtml(p.pasaje)}</span>` : ''}
                                     </div>
 
-                                    <h4 class="font-sans font-black text-[#3D0E35] text-lg sm:text-xl leading-snug">${escapeHtml(p.titulo)}</h4>
+                                    <h4 class="font-sans font-black text-[#3D0E35] text-xl sm:text-2xl leading-tight">${escapeHtml(p.titulo)}</h4>
                                     
-                                    <!-- BOTÓN DESPLEGABLE LEER PASAJE -->
+                                    <!-- BOTÓN DESPLEGABLE LEER PASAJE BÍBLICO -->
                                     ${p.pasajeTextoCompleto ? `
                                         <div>
-                                            <button type="button" onclick="toggleParableFullText(${idx})" id="parable-btn-${idx}" class="inline-flex items-center gap-2 text-xs font-extrabold text-[#3D0E35] hover:text-[#D6248A] transition bg-[#F6F2F9] hover:bg-[#E3D2EC] px-4 py-2 rounded-xl border border-[#E3D2EC] shadow-xs cursor-pointer font-sans">
+                                            <button type="button" onclick="toggleParableFullText(${idx})" id="parable-btn-${idx}" class="inline-flex items-center gap-2 text-xs sm:text-sm font-extrabold text-[#3D0E35] hover:text-white transition bg-[#F3E8FF] hover:bg-[#3D0E35] px-4 py-2.5 rounded-xl border border-[#E3D2EC] shadow-xs cursor-pointer font-sans">
                                                 <i class="fa-solid fa-book-open text-xs text-[#D6248A]"></i>
                                                 <span class="font-sans">📖 Leer pasaje bíblico <em class="italic font-serif">(${escapeHtml(p.pasaje)})</em> ↓</span>
                                             </button>
@@ -1266,12 +1258,20 @@
 
                                 <!-- APLICACIÓN PRÁCTICA PILL & TEXT -->
                                 <div class="pt-3 border-t border-[#E3D2EC]/80 space-y-2">
-                                    <span class="inline-flex items-center gap-1.5 bg-[#FF7A00]/15 text-[#FF7A00] border border-[#FF7A00]/30 px-3.5 py-1 rounded-full text-xs font-black uppercase tracking-wider font-sans">
+                                    <span class="inline-flex items-center gap-1.5 bg-[#FFF8F0] text-[#D96B00] border border-[#FF7A00]/30 px-3.5 py-1 rounded-full text-xs font-black uppercase tracking-wider font-sans">
                                         💡 Aplicación Práctica
                                     </span>
                                     <p class="font-sans font-medium text-xs sm:text-sm text-[#3D0E35] leading-relaxed">${escapeHtml(p.aplicacion)}</p>
                                 </div>
                             </div>
+
+                            <!-- RIGHT SIDE: CLEAN COMPLEMENTARY IMAGE -->
+                            ${p.imagen ? `
+                                <div class="relative w-full md:w-52 h-40 sm:h-44 shrink-0 rounded-2xl overflow-hidden bg-[#3D0E35]/5 border border-[#E3D2EC] shadow-sm hover:shadow-md transition duration-300 md:order-last">
+                                    <img src="${p.imagen}" alt="${escapeHtml(p.titulo)}" class="w-full h-full object-cover hover:scale-105 transition duration-500">
+                                </div>
+                            ` : ''}
+
                         </div>
                     </div>
                 `).join('');
