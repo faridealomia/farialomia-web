@@ -1237,7 +1237,12 @@
                                 <div class="space-y-3">
                                     <div class="flex items-center gap-2 flex-wrap">
                                         <span class="text-[10px] font-black text-[#3D0E35] bg-[#F3E8FF] px-3 py-1 rounded-full uppercase tracking-wider font-sans border border-[#E3D2EC]">Enseñanza #${idx + 1}</span>
-                                        ${p.pasaje ? `<span class="text-[10px] font-black text-[#D6248A] bg-[#F6F2F9] px-3 py-1 rounded-full font-sans border border-[#E3D2EC]">${escapeHtml(p.pasaje)}</span>` : ''}
+                                        ${p.pasaje ? `
+                                            <span class="text-xs font-black text-white bg-[#D6248A] px-3.5 py-1 rounded-full font-sans shadow-xs flex items-center gap-1.5">
+                                                <i class="fa-solid fa-bible text-white text-xs"></i>
+                                                <span>${escapeHtml(p.pasaje)}</span>
+                                            </span>
+                                        ` : ''}
                                     </div>
 
                                     <h4 class="font-sans font-black text-[#3D0E35] text-xl sm:text-2xl leading-tight">${escapeHtml(p.titulo)}</h4>
@@ -1245,9 +1250,9 @@
                                     <!-- BOTÓN DESPLEGABLE LEER PASAJE BÍBLICO -->
                                     ${p.pasajeTextoCompleto ? `
                                         <div>
-                                            <button type="button" onclick="toggleParableFullText(${idx})" id="parable-btn-${idx}" class="inline-flex items-center gap-2 text-xs sm:text-sm font-extrabold text-[#3D0E35] hover:text-white transition bg-[#F3E8FF] hover:bg-[#3D0E35] px-4 py-2.5 rounded-xl border border-[#E3D2EC] shadow-xs cursor-pointer font-sans">
+                                            <button type="button" onclick="toggleParableFullText(${idx})" id="parable-btn-${idx}" data-pasaje="${escapeHtml(p.pasaje || '')}" class="inline-flex items-center gap-2 text-xs sm:text-sm font-extrabold text-[#3D0E35] hover:text-white transition bg-[#F3E8FF] hover:bg-[#3D0E35] px-4 py-2.5 rounded-xl border border-[#E3D2EC] shadow-xs cursor-pointer font-sans">
                                                 <i class="fa-solid fa-book-open text-xs text-[#D6248A]"></i>
-                                                <span class="font-sans">📖 Leer pasaje bíblico <em class="italic font-serif">(${escapeHtml(p.pasaje)})</em> ↓</span>
+                                                <span class="font-sans">📖 Leer pasaje bíblico <strong class="text-[#D6248A] font-extrabold font-serif">(${escapeHtml(p.pasaje)})</strong> ↓</span>
                                             </button>
                                             <div id="parable-full-${idx}" class="hidden mt-3 border-l-4 border-[#3D0E35] p-3.5 rounded-r-2xl bg-[#F6F2F9] text-xs sm:text-sm text-[#220722] font-sans font-medium leading-relaxed shadow-inner">
                                                 "${escapeHtml(p.pasajeTextoCompleto)}"
@@ -1360,12 +1365,15 @@
         function toggleParableFullText(idx) {
             const container = document.getElementById(`parable-full-${idx}`);
             const btn = document.getElementById(`parable-btn-${idx}`);
+            const pasaje = btn ? (btn.getAttribute('data-pasaje') || '') : '';
+            const pasajeText = pasaje ? ` <strong class="text-[#D6248A] font-extrabold font-serif">(${escapeHtml(pasaje)})</strong>` : '';
+
             if (container.classList.contains('hidden')) {
                 container.classList.remove('hidden');
-                btn.innerHTML = '<i class="fa-solid fa-book-open text-xs text-[#D6248A]"></i><span>📖 Ocultar pasaje bíblico ↑</span>';
+                btn.innerHTML = `<i class="fa-solid fa-book-open text-xs text-[#D6248A]"></i><span>📖 Ocultar pasaje bíblico${pasajeText} ↑</span>`;
             } else {
                 container.classList.add('hidden');
-                btn.innerHTML = '<i class="fa-solid fa-book-open text-xs text-[#D6248A]"></i><span>📖 Leer pasaje bíblico completo ↓</span>';
+                btn.innerHTML = `<i class="fa-solid fa-book-open text-xs text-[#D6248A]"></i><span>📖 Leer pasaje bíblico${pasajeText} ↓</span>`;
             }
         }
 
