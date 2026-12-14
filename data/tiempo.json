@@ -1,0 +1,45 @@
+{
+  "tema": "tiempo",
+  "titulo": "Tiempo & Planificación",
+  "subtitulo": "Estrategia frente a la prisa, venciendo la procrastinación, priorizando lo eterno y ordenando nuestros días con sabiduría.",
+  "badge": "Gestión del Tiempo & Enfoque",
+  "bgImage": "https://images.unsplash.com/photo-1509198397868-475647b2a1e5?w=1200&auto=format&fit=crop&q=80",
+  "parabola": {
+    "titulo": "La Construcción de la Torre",
+    "pasaje": "Lucas 14:28-30",
+    "imagen": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=600&auto=format&fit=crop&q=80",
+    "texto": "Jesús resalta la importancia decisiva de la planificación previa: '¿Quién de vosotros, queriendo edificar una torre, no se sienta primero y calcula los costos, a ver si tiene lo que necesita para acabarla? No sea que después de haber puesto el cimiento, no pueda terminarla y todos se burlen'.",
+    "aplicacionPractica": "Aplica esto sentándote a estructurar tu semana antes de que comience. Define tus metas con anticipación y calcula los recursos necesarios para que ningún proyecto quede a medio construir por falta de enfoque."
+  },
+  "versiculoDestacado": {
+    "texto": "Enseñanos de tal modo a contar nuestros días, que traigamos al corazón sabiduría.",
+    "cita": "Salmos 90:12"
+  },
+  "fraseCelebre": {
+    "texto": "Haz lo que debes hacer hoy, y mañana no tendrás que lamentarte por el ayer.",
+    "autor": "C.S. Lewis",
+    "contexto": "Escritor y teólogo cristiano sobre la disciplina diaria y la importancia del momento presente."
+  },
+  "versiculos": [
+    { "texto": "Mirad, pues, con cuidado cómo andáis, no como necios sino como sabios, aprovechando bien el tiempo, porque los días son malos.", "cita": "Efesios 5:15-16", "categoria": "Sabiduría & Días" },
+    { "texto": "Enseñanos de tal modo a contar nuestros días, que traigamos al corazón sabiduría.", "cita": "Salmos 90:12", "categoria": "Perspectiva de Vida" },
+    { "texto": "Todo tiene su tiempo, y todo lo que se quiere debajo del cielo tiene su hora.", "cita": "Eclesiastés 3:1", "categoria": "Estaciones de la Vida" },
+    { "texto": "El corazón del hombre piensa su camino; mas el Señor encamina sus pasos.", "cita": "Proverbios 16:9", "categoria": "Planificación & Dios" },
+    { "texto": "Los pensamientos del diligente ciertamente tienden a la abundancia; mas todo el que se apresura alocadamente, de cierto va a la pobreza.", "cita": "Proverbios 21:5", "categoria": "Diligencia" },
+    { "texto": "Ve a la hormiga, oh perezoso, mira sus caminos, y sé sabio; la cual no teniendo capitán, ni gobernador, prepara en el verano su comida.", "cita": "Proverbios 6:6-8", "categoria": "Previsión & Hábitos" }
+  ],
+  "libros": [
+    {
+      "titulo": "Haz que el Tiempo Rinda",
+      "autor": "John C. Maxwell",
+      "descripcion": "Principios prácticos de liderazgo personal para priorizar tu agenda diaria en función de tu propósito y tus metas más elevadas.",
+      "link": "https://amazon.com"
+    },
+    {
+      "titulo": "El Enfoque Múltiple (Crazy Busy)",
+      "autor": "Kevin DeYoung",
+      "descripcion": "Una mirada bíblica y liberadora para vencer el activismo estéril y recuperar el ritmo de vida que honra a Dios.",
+      "link": "https://amazon.com"
+    }
+  ]
+}

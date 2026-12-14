@@ -1,0 +1,45 @@
+{
+  "tema": "habitos",
+  "titulo": "Hábitos & Disciplina",
+  "subtitulo": "Dominio propio, carácter perseverante, rutinas devocionales y la ley inexorable de la siembra y la cosecha diaria.",
+  "badge": "Dominio Propio & Consistencia",
+  "bgImage": "https://images.unsplash.com/photo-1499209974431-9dddcece7f88?w=1200&auto=format&fit=crop&q=80",
+  "parabola": {
+    "titulo": "La Casa sobre la Roca",
+    "pasaje": "Mateo 7:24-27",
+    "imagen": "https://images.unsplash.com/photo-1518495973542-4542c06a5843?w=600&auto=format&fit=crop&q=80",
+    "texto": "Jesús enseña que cualquiera que oye sus palabras y las hace, es como un hombre prudente que edificó su casa sobre la roca. Descendió lluvia y vinieron ríos, pero la casa no cayó porque estaba fundada sobre la roca. Quien oye y no hace, edifica sobre la arena y su ruina es grande.",
+    "aplicacionPractica": "Los hábitos son los cimientos sobre los que descansa tu vida. No basta con desear el éxito o leer sobre disciplina; la consistencia diaria en pequeñas acciones edifica el carácter inquebrantable."
+  },
+  "versiculoDestacado": {
+    "texto": "No nos cansemos, pues, de hacer bien; porque a su tiempo cosecharemos, si no desmayamos.",
+    "cita": "Gálatas 6:9"
+  },
+  "fraseCelebre": {
+    "texto": "No te elevas al nivel de tus metas, desciendes al nivel de tus sistemas.",
+    "autor": "James Clear",
+    "contexto": "Autor sobre la formación de hábitos atómicos y pequeños cambios sostenidos en el tiempo."
+  },
+  "versiculos": [
+    { "texto": "No nos cansemos, pues, de hacer bien; because a su tiempo cosecharemos, si no desmayamos.", "cita": "Gálatas 6:9", "categoria": "Perseverancia" },
+    { "texto": "Porque no nos ha dado Dios espíritu de cobardía, sino de poder, de amor y de dominio propio.", "cita": "2 Timoteo 1:7", "categoria": "Dominio Propio" },
+    { "texto": "Como ciudad derribada y sin muro es el hombre cuyo espíritu no tiene rienda.", "cita": "Proverbios 25:28", "categoria": "Autocontrol" },
+    { "texto": "Todo aquel que lucha, de todo se abstiene; ellos, a la verdad, para recibir una corona corruptible, pero nosotros, una incorruptible.", "cita": "1 Corintios 9:25", "categoria": "Disciplina & Enfoque" },
+    { "texto": "No os engañéis; Dios no puede ser burlado: pues todo lo que el hombre sembrare, eso también segará.", "cita": "Gálatas 6:7", "categoria": "Ley de la Siembra" },
+    { "texto": "Por tanto, hermanos míos amados, estad firmes y constantes, creciendo en la obra del Señor siempre.", "cita": "1 Corintios 15:58", "categoria": "Consistencia" }
+  ],
+  "libros": [
+    {
+      "titulo": "Hábitos Atómicos",
+      "autor": "James Clear",
+      "descripcion": "Un método probado para desarrollar buenos hábitos, eliminar los malos y mejorar un 1% cada día.",
+      "link": "https://amazon.com"
+    },
+    {
+      "titulo": "La Disciplina de la Gracia",
+      "autor": "Jerry Bridges",
+      "descripcion": "Cómo cultivar la santidad, el carácter y la constancia personal motivados por el amor y la gracia de Dios.",
+      "link": "https://amazon.com"
+    }
+  ]
+}

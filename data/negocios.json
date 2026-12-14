@@ -1,0 +1,45 @@
+{
+  "tema": "negocios",
+  "titulo": "Negocios & Emprendimiento",
+  "subtitulo": "Excelencia profesional, integridad comercial, innovación ética y el trabajo como vocación de servicio a Dios.",
+  "badge": "Emprendimiento & Excelencia",
+  "bgImage": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=1200&auto=format&fit=crop&q=80",
+  "parabola": {
+    "titulo": "La Perla de Gran Precio",
+    "pasaje": "Mateo 13:45-46",
+    "imagen": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=600&auto=format&fit=crop&q=80",
+    "texto": "Jesús compara el Reino con un comerciante que busca perlas finas. Al encontrar una de gran valor, va y vende todo lo que tiene para comprarla. En los negocios, la claridad en el valor supremo te permite tomar decisiones de inversión arriesgadas pero con absoluta certeza estratégica.",
+    "aplicacionPractica": "Aplica esto identificando la propuesta de valor única de tu negocio o profesión. Entrega una calidad insuperable y no comprometas la excelencia ni la integridad por ganancias de corto plazo."
+  },
+  "versiculoDestacado": {
+    "texto": "Cualquiera que sea vuestra tarea, hacedla de corazón, como para el Señor y no para los hombres, sabiendo que del Señor recibiréis la recompensa.",
+    "cita": "Colosenses 3:23-24"
+  },
+  "fraseCelebre": {
+    "texto": "Tu trabajo es una forma de adoración cuando lo realizas con la máxima calidad para la gloria de Dios.",
+    "autor": "Martin Lutero",
+    "contexto": "Reformador sobre la vocación secular y la santidad en las profesiones ordinarias."
+  },
+  "versiculos": [
+    { "texto": "Cualquiera que sea vuestra tarea, hacedla de corazón, como para el Señor y no para los hombres.", "cita": "Colosenses 3:23", "categoria": "Excelencia Profesional" },
+    { "texto": "Pesa falsa y medida falsa, ambas cosas son abominación al Señor.", "cita": "Proverbios 20:10", "categoria": "Integridad Comercial" },
+    { "texto": "¿Has visto hombre solícito en su trabajo? Delante de los reyes estará; no estará delante de los de baja condición.", "cita": "Proverbios 22:29", "categoria": "Diligencia & Prestigio" },
+    { "texto": "En todo trabajo hay fruto; mas las vanas palabras de los labios tan solo empobrecen.", "cita": "Proverbios 14:23", "categoria": "Acción vs Discurso" },
+    { "texto": "Encomienda al Señor tus obras, y tus pensamientos serán afirmados.", "cita": "Proverbios 16:3", "categoria": "Proyectos & Dios" },
+    { "texto": "Mejor es lo poco con justicia que la muchedumbre de frutos sin derecho.", "cita": "Proverbios 16:8", "categoria": "Ética Comercial" }
+  ],
+  "libros": [
+    {
+      "titulo": "Empresa con Propósito",
+      "autor": "Ken Blanchard & Norman Augustine",
+      "descripcion": "Cómo integrar valores éticos sólidos y un liderazgo servicial en la cultura de tu empresa o emprendimiento.",
+      "link": "https://amazon.com"
+    },
+    {
+      "titulo": "El Arte de Emprender con Valores",
+      "autor": "Howard Hendricks",
+      "descripcion": "Estrategias para consolidar reputación, credibilidad y rentabilidad sostenible en el mundo de los negocios.",
+      "link": "https://amazon.com"
+    }
+  ]
+}

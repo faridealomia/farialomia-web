@@ -1,0 +1,47 @@
+{
+  "tema": "finanzas",
+  "titulo": "Finanzas & Diezmo",
+  "subtitulo": "Principios bíblicos de mayordomía, presupuesto consciente, salida de deudas y administración con propósito eterno.",
+  "badge": "Mayordomía & Economía Bíblica",
+  "bgImage": "https://images.unsplash.com/photo-1579621970563-ebec7560ff3e?w=1200&auto=format&fit=crop&q=80",
+  "parabola": {
+    "titulo": "La Parábola de los Talentos",
+    "pasaje": "Mateo 25:14-30",
+    "imagen": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?w=600&auto=format&fit=crop&q=80",
+    "texto": "Jesús enseña que Dios entrega recursos y talentos a cada persona según su capacidad. El siervo fiel multiplica lo confiado con diligencia e iniciativa; el siervo temeroso esconde el dinero y lo pierde. Dios no premia el miedo ni la inactividad, sino la administración diligente, ética y fructífera.",
+    "aplicacionPractica": "Aplica esto evaluando qué recursos, capital o habilidades tienes hoy en tus manos. Diseña un plan de presupuesto y multiplica tus ingresos sin permitir que la timidez o el temor al fracaso paralicen tu administración."
+  },
+  "versiculoDestacado": {
+    "texto": "Honra al Señor con tus bienes y con las primicias de todos tus frutos; y serán llenos tus graneros con abundancia, y tus lagares rebosarán de mosto.",
+    "cita": "Proverbios 3:9-10"
+  },
+  "fraseCelebre": {
+    "texto": "Gana todo lo que puedas, ahorra todo lo que puedas, y da todo lo que puedas.",
+    "autor": "John Wesley",
+    "contexto": "Teólogo y fundador del metodismo, sobre el uso sabio y generoso del dinero en el cristiano."
+  },
+  "versiculos": [
+    { "texto": "Honra al Señor con tus bienes y con las primicias de todos tus frutos; y serán llenos tus graneros con abundancia.", "cita": "Proverbios 3:9-10", "categoria": "Diezmo & Primicias" },
+    { "texto": "El rico se enseñorea de los pobres, y el que toma prestado es siervo del que presta.", "cita": "Proverbios 22:7", "categoria": "Deudas" },
+    { "texto": "Sé diligente en conocer el estado de tus ovejas, y mira con cuidado por tus rebaños.", "cita": "Proverbios 27:23", "categoria": "Presupuesto & Control" },
+    { "texto": "Traed todos los diezmos al alfolí y haya alimento en mi casa; y probadme ahora en esto, dice el Señor de los ejércitos.", "cita": "Malaquías 3:10", "categoria": "Diezmo & Promesas" },
+    { "texto": "Las riquezas de vanidad disminuirán; pero el que recoge con mano laboriosa las aumentará.", "cita": "Proverbios 13:11", "categoria": "Trabajo & Ahorro" },
+    { "texto": "No os hagáis tesoros en la tierra, donde la polilla y el orín corrompen... sino haceos tesoros en el cielo.", "cita": "Mateo 6:19-20", "categoria": "Propósito Eterno" },
+    { "texto": "Porque la raíz de todos los males es el amor al dinero, el cual codiciando algunos, se extraviaron de la fe.", "cita": "1 Timoteo 6:10", "categoria": "Corazón & Actitud" },
+    { "texto": "El hombre de verdad tendrá muchas bendiciones; mas el que se apresura a enriquecerse no quedará sin castigo.", "cita": "Proverbios 28:20", "categoria": "Paciencia & Ética" }
+  ],
+  "libros": [
+    {
+      "titulo": "¿Cómo Llego a Fin de Mes?",
+      "autor": "Dr. Andrés Panasiuk",
+      "descripcion": "El manual fundamental para ordenar los gastos familiares, eliminar deudas y construir salud financiera basada en principios de sabiduría bíblica.",
+      "link": "https://amazon.com"
+    },
+    {
+      "titulo": "La Transformación Total de su Dinero",
+      "autor": "Dave Ramsey",
+      "descripcion": "Un plan probado paso a paso para salir de deudas, armar un fondo de emergencia sólido y construir riqueza con libertad.",
+      "link": "https://amazon.com"
+    }
+  ]
+}
