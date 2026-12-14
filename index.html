@@ -1391,60 +1391,109 @@
         <section id="sec-mentoring" class="page-section">
             <div class="py-6 md:py-10 px-4 max-w-7xl mx-auto space-y-12">
                 
-                <!-- 1. ENCABEZADO & 3 ÚLTIMOS VIDEOS -->
-                <div class="space-y-5">
+                <!-- 1. ENCABEZADO & VIDEOS EN CARRUSEL HORIZONTAL DESLIZABLE (FONDO NARANJA) -->
+                <div class="bg-[#FF7A00] text-white p-6 sm:p-8 rounded-3xl shadow-xl space-y-6 overflow-hidden relative">
                     <div class="space-y-2">
-                        <span class="inline-flex items-center gap-2 bg-[#E3D2EC] text-[#3D0E35] font-black text-xs px-3.5 py-1 rounded-full uppercase tracking-wider" data-es="Aplica Bien — Vida en Orden" data-en="Aplica Bien — Life in Order">
-                            <i class="fa-solid fa-compass text-xs text-[#3D0E35]"></i>
+                        <span class="inline-flex items-center gap-2 bg-white/20 text-white font-black text-xs px-3.5 py-1 rounded-full uppercase tracking-wider backdrop-blur-xs" data-es="Aplica Bien — Vida en Orden" data-en="Aplica Bien — Life in Order">
+                            <i class="fa-solid fa-compass text-xs text-white"></i>
                             <span data-es="Aplica Bien — Vida en Orden" data-en="Aplica Bien — Life in Order">Aplica Bien — Vida en Orden</span>
                         </span>
-                        <h2 class="text-2xl sm:text-3xl lg:text-4xl font-serif font-black text-[#3D0E35] leading-tight" data-es="Mentoría Estratégica" data-en="Strategic Mentoring">
+                        <h2 class="text-2xl sm:text-3xl lg:text-4xl font-serif font-black text-white leading-tight" data-es="Mentoría Estratégica" data-en="Strategic Mentoring">
                             Mentoría Estratégica
                         </h2>
                     </div>
                     
-                    <!-- 3 ÚLTIMOS VIDEOS DE @APLICABIEN -->
-                    <div class="space-y-2 py-1">
+                    <!-- ENCABEZADO DE VIDEOS -->
+                    <div class="space-y-3">
                         <div class="flex items-center justify-between">
-                            <span class="text-xs font-black text-[#FF7A00] uppercase tracking-wider flex items-center gap-1.5 font-sans" data-es="🎬 3 Últimos Videos de @AplicaBien" data-en="🎬 3 Latest Videos from @AplicaBien">
-                                <i class="fa-brands fa-youtube text-[#FF7A00]"></i> 3 Últimos Videos de @AplicaBien
+                            <span class="text-xs font-black text-white uppercase tracking-wider flex items-center gap-1.5 font-sans" data-es="🎬 Últimos Videos de @AplicaBien (Desliza para ver más →)" data-en="🎬 Latest Videos from @AplicaBien">
+                                <i class="fa-brands fa-youtube text-white text-base"></i> <span data-es="Últimos Videos de @AplicaBien (Desliza →)" data-en="Latest Videos from @AplicaBien">Últimos Videos de @AplicaBien (Desliza →)</span>
                             </span>
-                            <a href="https://www.youtube.com/@AplicaBien" target="_blank" class="text-[11px] font-extrabold text-[#3D0E35] hover:text-[#FF7A00] flex items-center gap-1 transition">
+                            <a href="https://www.youtube.com/@AplicaBien" target="_blank" class="text-xs font-black text-white bg-white/20 hover:bg-white hover:text-[#FF7A00] px-3.5 py-1.5 rounded-full transition shadow-xs flex items-center gap-1 shrink-0">
                                 <span data-es="Ver canal →" data-en="View channel →">Ver canal →</span>
                             </a>
                         </div>
 
-                        <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 py-1">
+                        <!-- CARRUSEL HORIZONTAL DESLIZABLE TANTO EN PC COMO EN MÓVIL -->
+                        <div class="flex overflow-x-auto gap-4 sm:gap-6 no-scrollbar pt-2 pb-4 snap-x snap-mandatory scroll-smooth items-stretch">
                             <!-- VIDEO 1 -->
-                            <div class="bg-white border border-[#E3D2EC] hover:border-[#FF7A00] rounded-2xl p-2.5 shadow-xs hover:shadow-md transition group">
-                                <div class="relative pt-[56.25%] rounded-xl overflow-hidden bg-black shadow-inner">
-                                    <iframe class="absolute top-0 left-0 w-full h-full" src="https://www.youtube.com/embed/RalWniLRYh8?rel=0" title="No Te Rindas Solo Cambia Esto y Serás Bendecido" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+                            <div class="group cursor-pointer flex flex-col space-y-2.5 flex-shrink-0 w-[260px] sm:w-[310px] snap-start bg-white/10 hover:bg-white/20 p-3 rounded-2xl border border-white/20 transition-all duration-300 shadow-md" onclick="playInlineVideo(this.querySelector('.aspect-video'), 'RalWniLRYh8', event)">
+                                <div class="aspect-video w-full bg-black/40 rounded-xl overflow-hidden relative shadow-inner group-hover:shadow-lg transition">
+                                    <img src="https://img.youtube.com/vi/RalWniLRYh8/hqdefault.jpg" onerror="this.onerror=null;this.src='https://img.youtube.com/vi/RalWniLRYh8/mqdefault.jpg'" alt="No Te Rindas Solo Cambia Esto y Serás Bendecido" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" loading="lazy">
+                                    <div class="absolute inset-0 bg-black/30 group-hover:bg-black/20 transition flex items-center justify-center">
+                                        <div class="w-11 h-11 bg-white text-[#FF7A00] rounded-full flex items-center justify-center shadow-xl group-hover:scale-110 transition">
+                                            <i class="fa-solid fa-play ml-0.5 text-sm"></i>
+                                        </div>
+                                    </div>
                                 </div>
-                                <h4 class="font-serif font-black text-[#3D0E35] text-xs sm:text-sm mt-2 truncate group-hover:text-[#FF7A00] transition">No Te Rindas Solo Cambia Esto</h4>
+                                <div class="space-y-1">
+                                    <h4 class="text-xs sm:text-sm font-black text-white line-clamp-1 leading-snug group-hover:text-yellow-200 transition">No Te Rindas Solo Cambia Esto</h4>
+                                    <p class="text-[10px] font-extrabold uppercase tracking-wider text-white/80 flex items-center gap-1 font-sans">
+                                        <i class="fa-brands fa-youtube text-xs text-white"></i> <span>Aplica Bien • Reproducir ▶</span>
+                                    </p>
+                                </div>
                             </div>
 
                             <!-- VIDEO 2 -->
-                            <div class="bg-white border border-[#E3D2EC] hover:border-[#FF7A00] rounded-2xl p-2.5 shadow-xs hover:shadow-md transition group">
-                                <div class="relative pt-[56.25%] rounded-xl overflow-hidden bg-black shadow-inner">
-                                    <iframe class="absolute top-0 left-0 w-full h-full" src="https://www.youtube.com/embed/C457N_66WJk?rel=0" title="El RETO DE EVANGELIZAR correctamente" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+                            <div class="group cursor-pointer flex flex-col space-y-2.5 flex-shrink-0 w-[260px] sm:w-[310px] snap-start bg-white/10 hover:bg-white/20 p-3 rounded-2xl border border-white/20 transition-all duration-300 shadow-md" onclick="playInlineVideo(this.querySelector('.aspect-video'), 'C457N_66WJk', event)">
+                                <div class="aspect-video w-full bg-black/40 rounded-xl overflow-hidden relative shadow-inner group-hover:shadow-lg transition">
+                                    <img src="https://img.youtube.com/vi/C457N_66WJk/hqdefault.jpg" onerror="this.onerror=null;this.src='https://img.youtube.com/vi/C457N_66WJk/mqdefault.jpg'" alt="El RETO DE EVANGELIZAR correctamente" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" loading="lazy">
+                                    <div class="absolute inset-0 bg-black/30 group-hover:bg-black/20 transition flex items-center justify-center">
+                                        <div class="w-11 h-11 bg-white text-[#FF7A00] rounded-full flex items-center justify-center shadow-xl group-hover:scale-110 transition">
+                                            <i class="fa-solid fa-play ml-0.5 text-sm"></i>
+                                        </div>
+                                    </div>
                                 </div>
-                                <h4 class="font-serif font-black text-[#3D0E35] text-xs sm:text-sm mt-2 truncate group-hover:text-[#FF7A00] transition">El RETO DE EVANGELIZAR</h4>
+                                <div class="space-y-1">
+                                    <h4 class="text-xs sm:text-sm font-black text-white line-clamp-1 leading-snug group-hover:text-yellow-200 transition">El RETO DE EVANGELIZAR</h4>
+                                    <p class="text-[10px] font-extrabold uppercase tracking-wider text-white/80 flex items-center gap-1 font-sans">
+                                        <i class="fa-brands fa-youtube text-xs text-white"></i> <span>Aplica Bien • Reproducir ▶</span>
+                                    </p>
+                                </div>
                             </div>
 
                             <!-- VIDEO 3 -->
-                            <div class="bg-white border border-[#E3D2EC] hover:border-[#FF7A00] rounded-2xl p-2.5 shadow-xs hover:shadow-md transition group">
-                                <div class="relative pt-[56.25%] rounded-xl overflow-hidden bg-black shadow-inner">
-                                    <iframe class="absolute top-0 left-0 w-full h-full" src="https://www.youtube.com/embed/_ubLq0uU4VE?rel=0" title="Aplica Estos 3 Pasos y tus Hábitos Cambiarán" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+                            <div class="group cursor-pointer flex flex-col space-y-2.5 flex-shrink-0 w-[260px] sm:w-[310px] snap-start bg-white/10 hover:bg-white/20 p-3 rounded-2xl border border-white/20 transition-all duration-300 shadow-md" onclick="playInlineVideo(this.querySelector('.aspect-video'), '_ubLq0uU4VE', event)">
+                                <div class="aspect-video w-full bg-black/40 rounded-xl overflow-hidden relative shadow-inner group-hover:shadow-lg transition">
+                                    <img src="https://img.youtube.com/vi/_ubLq0uU4VE/hqdefault.jpg" onerror="this.onerror=null;this.src='https://img.youtube.com/vi/_ubLq0uU4VE/mqdefault.jpg'" alt="Aplica Estos 3 Pasos y tus Hábitos Cambiarán" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" loading="lazy">
+                                    <div class="absolute inset-0 bg-black/30 group-hover:bg-black/20 transition flex items-center justify-center">
+                                        <div class="w-11 h-11 bg-white text-[#FF7A00] rounded-full flex items-center justify-center shadow-xl group-hover:scale-110 transition">
+                                            <i class="fa-solid fa-play ml-0.5 text-sm"></i>
+                                        </div>
+                                    </div>
                                 </div>
-                                <h4 class="font-serif font-black text-[#3D0E35] text-xs sm:text-sm mt-2 truncate group-hover:text-[#FF7A00] transition">3 Pasos y tus Hábitos Cambiarán</h4>
+                                <div class="space-y-1">
+                                    <h4 class="text-xs sm:text-sm font-black text-white line-clamp-1 leading-snug group-hover:text-yellow-200 transition">3 Pasos y tus Hábitos Cambiarán</h4>
+                                    <p class="text-[10px] font-extrabold uppercase tracking-wider text-white/80 flex items-center gap-1 font-sans">
+                                        <i class="fa-brands fa-youtube text-xs text-white"></i> <span>Aplica Bien • Reproducir ▶</span>
+                                    </p>
+                                </div>
+                            </div>
+
+                            <!-- VIDEO 4 -->
+                            <div class="group cursor-pointer flex flex-col space-y-2.5 flex-shrink-0 w-[260px] sm:w-[310px] snap-start bg-white/10 hover:bg-white/20 p-3 rounded-2xl border border-white/20 transition-all duration-300 shadow-md" onclick="playInlineVideo(this.querySelector('.aspect-video'), '4MRwwUbAGSU', event)">
+                                <div class="aspect-video w-full bg-black/40 rounded-xl overflow-hidden relative shadow-inner group-hover:shadow-lg transition">
+                                    <img src="https://img.youtube.com/vi/4MRwwUbAGSU/hqdefault.jpg" onerror="this.onerror=null;this.src='https://img.youtube.com/vi/4MRwwUbAGSU/mqdefault.jpg'" alt="Tan Triste y Tan Lejos" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" loading="lazy">
+                                    <div class="absolute inset-0 bg-black/30 group-hover:bg-black/20 transition flex items-center justify-center">
+                                        <div class="w-11 h-11 bg-white text-[#FF7A00] rounded-full flex items-center justify-center shadow-xl group-hover:scale-110 transition">
+                                            <i class="fa-solid fa-play ml-0.5 text-sm"></i>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="space-y-1">
+                                    <h4 class="text-xs sm:text-sm font-black text-white line-clamp-1 leading-snug group-hover:text-yellow-200 transition">Tan Triste y Tan Lejos</h4>
+                                    <p class="text-[10px] font-extrabold uppercase tracking-wider text-white/80 flex items-center gap-1 font-sans">
+                                        <i class="fa-brands fa-youtube text-xs text-white"></i> <span>Aplica Bien • Reproducir ▶</span>
+                                    </p>
+                                </div>
                             </div>
                         </div>
                     </div>
 
-                    <!-- CITA BÍBLICA -->
-                    <blockquote class="text-xs sm:text-sm italic font-semibold text-[#3D0E35]/90 bg-[#F6F2F9] p-3.5 rounded-2xl border border-[#E3D2EC] flex items-start gap-2.5 max-w-full shadow-xs">
-                        <span class="text-base leading-none">📌</span>
-                        <span>"Pon en manos del Señor tus obras, y tus proyectos se cumplirán." — <strong class="not-italic font-bold">Proverbios 16:3</strong></span>
+                    <!-- CITA BÍBLICA DENTRO DEL CONTENEDOR NARANJA -->
+                    <blockquote class="text-xs sm:text-sm italic font-medium text-white/95 bg-black/20 p-4 rounded-2xl border border-white/20 flex items-start gap-2.5 max-w-full shadow-inner">
+                        <span class="text-base shrink-0">📌</span>
+                        <span><strong class="font-black font-sans not-italic text-white">"Pon en manos del Señor tus obras, y tus proyectos se cumplirán."</strong> — Proverbios 16:3</span>
                     </blockquote>
                 </div>
 
