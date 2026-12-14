@@ -2033,6 +2033,34 @@ const INLINE_DATA = {
                 return;
             }
 
+            const colorSchemes = [
+                {
+                    cardClass: 'bg-[#F6F0F8] border-l-4 border-l-[#3D0E35] border-y border-r border-[#E5D7EE]',
+                    citeColor: 'text-[#3D0E35]',
+                    badgeClass: 'bg-[#3D0E35] text-white'
+                },
+                {
+                    cardClass: 'bg-[#F0F5FA] border-l-4 border-l-[#2B6CB0] border-y border-r border-[#D2E3F3]',
+                    citeColor: 'text-[#2B6CB0]',
+                    badgeClass: 'bg-[#2B6CB0] text-white'
+                },
+                {
+                    cardClass: 'bg-[#F0F8F4] border-l-4 border-l-[#2F855A] border-y border-r border-[#D0EAE1]',
+                    citeColor: 'text-[#2F855A]',
+                    badgeClass: 'bg-[#2F855A] text-white'
+                },
+                {
+                    cardClass: 'bg-[#FAF4EE] border-l-4 border-l-[#DD6B20] border-y border-r border-[#F3E3D3]',
+                    citeColor: 'text-[#DD6B20]',
+                    badgeClass: 'bg-[#DD6B20] text-white'
+                },
+                {
+                    cardClass: 'bg-[#FAF0F5] border-l-4 border-l-[#D6248A] border-y border-r border-[#F3D3E5]',
+                    citeColor: 'text-[#D6248A]',
+                    badgeClass: 'bg-[#D6248A] text-white'
+                }
+            ];
+
             container.innerHTML = verses.map((v, idx) => {
                 const safeTexto = escapeHtml(v.texto).replace(/'/g, "\'");
                 const safeCita = escapeHtml(v.cita).replace(/'/g, "\'");
@@ -2041,13 +2069,11 @@ const INLINE_DATA = {
                 // Formatear números de la cita en cursiva serif
                 const formattedCita = escapeHtml(v.cita).replace(/(\d+[:\d\-]*)/g, '<em class="italic font-serif">$1</em>');
 
-                // Color de fondo y borde de acento alternante estilo Dailyverses
-                const borderBgClass = (idx % 2 === 0) 
-                    ? 'bg-[#F8F4FA] border-l-4 border-l-[#3D0E35] border-y border-r border-[#E3D2EC]' 
-                    : 'bg-white border-l-4 border-l-[#D6248A] border-y border-r border-[#E3D2EC]';
+                // Esquema de color suave por versículo
+                const scheme = colorSchemes[idx % colorSchemes.length];
 
                 return `
-                <div class="${borderBgClass} rounded-2xl p-5 sm:p-6 shadow-2xs hover:shadow-md transition space-y-4 w-full">
+                <div class="${scheme.cardClass} rounded-2xl p-5 sm:p-6 shadow-2xs hover:shadow-md transition space-y-4 w-full">
                     <div class="space-y-3">
                         <!-- TEXTO DEL VERSÍCULO -->
                         <p class="font-sans font-medium text-base sm:text-lg text-[#220722] leading-relaxed">
@@ -2056,22 +2082,22 @@ const INLINE_DATA = {
                         
                         <!-- CITA Y CATEGORÍA -->
                         <div class="flex items-center gap-2 flex-wrap pt-1">
-                            <span class="text-sm font-black text-[#3D0E35] font-sans">${formattedCita}</span>
-                            <span class="text-[10px] font-bold uppercase tracking-wider bg-[#3D0E35] text-white px-2.5 py-0.5 rounded-md shadow-2xs">${escapeHtml(v.categoria)}</span>
+                            <span class="text-sm font-black ${scheme.citeColor} font-sans">${formattedCita}</span>
+                            <span class="text-[10px] font-bold uppercase tracking-wider ${scheme.badgeClass} px-2.5 py-0.5 rounded-md shadow-2xs">${escapeHtml(v.categoria)}</span>
                         </div>
                     </div>
 
                     <!-- BARRA DE ACCIONES -->
-                    <div class="pt-3 border-t border-[#E3D2EC]/60 flex items-center gap-2.5 flex-wrap">
-                        <button type="button" onclick="openVerseImageModal('${safeTexto}', '${safeCita}')" title="Ver / Previsualizar Imagen" class="px-3.5 py-1.5 text-xs font-extrabold text-[#3D0E35] hover:text-[#D6248A] bg-white hover:bg-[#F6F2F9] rounded-full border border-[#E3D2EC] transition flex items-center gap-1.5 shadow-2xs cursor-pointer">
+                    <div class="pt-3 border-t border-black/5 flex items-center gap-2.5 flex-wrap">
+                        <button type="button" onclick="openVerseImageModal('${safeTexto}', '${safeCita}')" title="Ver / Previsualizar Imagen" class="px-3.5 py-1.5 text-xs font-extrabold text-[#3D0E35] hover:text-[#D6248A] bg-white hover:bg-[#F6F2F9] rounded-full border border-black/10 transition flex items-center gap-1.5 shadow-2xs cursor-pointer">
                             <i class="fa-solid fa-camera text-[#D6248A]"></i>
                             <span>Ver Imagen</span>
                         </button>
-                        <a href="https://api.whatsapp.com/send?text=${waText}" target="_blank" rel="noopener noreferrer" title="Compartir en WhatsApp" class="px-3.5 py-1.5 text-xs font-extrabold text-[#25D366] hover:text-[#1eb852] bg-white hover:bg-[#E8F8EE] rounded-full border border-[#E3D2EC] transition flex items-center gap-1.5 shadow-2xs">
+                        <a href="https://api.whatsapp.com/send?text=${waText}" target="_blank" rel="noopener noreferrer" title="Compartir en WhatsApp" class="px-3.5 py-1.5 text-xs font-extrabold text-[#25D366] hover:text-[#1eb852] bg-white hover:bg-[#E8F8EE] rounded-full border border-black/10 transition flex items-center gap-1.5 shadow-2xs">
                             <i class="fa-brands fa-whatsapp text-[#25D366]"></i>
                             <span>WhatsApp</span>
                         </a>
-                        <button type="button" onclick="copyVerseToClipboard('${safeTexto}', '${safeCita}')" title="Copiar al portapapeles" class="px-3.5 py-1.5 text-xs font-extrabold text-[#3D0E35] hover:text-[#D6248A] bg-white hover:bg-[#F6F2F9] rounded-full border border-[#E3D2EC] transition flex items-center gap-1.5 shadow-2xs cursor-pointer">
+                        <button type="button" onclick="copyVerseToClipboard('${safeTexto}', '${safeCita}')" title="Copiar al portapapeles" class="px-3.5 py-1.5 text-xs font-extrabold text-[#3D0E35] hover:text-[#D6248A] bg-white hover:bg-[#F6F2F9] rounded-full border border-black/10 transition flex items-center gap-1.5 shadow-2xs cursor-pointer">
                             <i class="fa-solid fa-copy text-[#3D0E35]"></i>
                             <span>Copiar</span>
                         </button>
