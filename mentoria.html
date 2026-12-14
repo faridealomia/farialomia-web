@@ -62,7 +62,7 @@
         <!-- NAVBAR LIMPIA -->
         <header class="sticky top-0 z-50 bg-[#F6F2F9]/90 backdrop-blur-md border-b border-[#E3D2EC]">
             <div class="max-w-5xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
-                <a href="./#mentoring" class="inline-flex items-center gap-2 text-xs sm:text-sm font-extrabold text-[#3D0E35] hover:text-[#D6248A] transition bg-white/80 hover:bg-white px-3.5 py-1.5 rounded-none border border-[#E3D2EC] shadow-xs">
+                <a href="./#mentoring" class="inline-flex items-center gap-2 text-xs sm:text-sm font-extrabold text-[#3D0E35] hover:text-[#D6248A] transition bg-white/80 hover:bg-white px-3.5 py-1.5 rounded-full border border-[#E3D2EC] shadow-xs">
                     <i class="fa-solid fa-arrow-left text-xs"></i>
                     <span>← Volver a Mentoría en farialomia.site</span>
                 </a>
@@ -76,7 +76,7 @@
         <section id="hero-banner" class="relative bg-[#3D0E35] text-white py-12 px-4 sm:px-6 overflow-hidden">
             <div id="hero-bg" class="absolute inset-0 bg-cover bg-center opacity-25 mix-blend-overlay"></div>
             <div class="relative max-w-4xl mx-auto text-center space-y-4">
-                <span id="topic-badge" class="inline-block bg-[#D6248A] text-white text-[11px] font-black uppercase tracking-widest px-3.5 py-1 rounded-none shadow-xs">
+                <span id="topic-badge" class="inline-block bg-[#D6248A] text-white text-[11px] font-black uppercase tracking-widest px-3.5 py-1 rounded-full shadow-xs">
                     Mentoría
                 </span>
                 <h1 id="topic-title" class="font-sans font-black text-2xl sm:text-4xl leading-tight">
@@ -101,22 +101,22 @@
         <!-- NAVEGACIÓN POR SUB-PESTAÑAS INTERACTIVAS -->
         <section class="max-w-5xl mx-auto px-4 sm:px-6 pt-8 pb-4">
             <div class="flex flex-wrap items-center justify-center gap-2 border-b border-[#E3D2EC] pb-4">
-                <button type="button" id="tab-btn-parabolas" onclick="switchSubTab('parabolas')" class="subtab-btn flex items-center gap-2 text-xs sm:text-sm font-extrabold px-4 py-2.5 rounded-none border transition bg-[#3D0E35] text-white border-[#3D0E35]">
+                <button type="button" id="tab-btn-parabolas" onclick="switchSubTab('parabolas')" class="subtab-btn flex items-center gap-2 text-xs sm:text-sm font-extrabold px-4 py-2.5 rounded-full border transition bg-[#3D0E35] text-white border-[#3D0E35]">
                     <i class="fa-solid fa-book-bible"></i>
                     <span>Parábolas de Jesús</span>
                 </button>
 
-                <button type="button" id="tab-btn-versiculos" onclick="switchSubTab('versiculos')" class="subtab-btn flex items-center gap-2 text-xs sm:text-sm font-extrabold px-4 py-2.5 rounded-none border transition bg-white text-[#3D0E35] border-[#E3D2EC] hover:border-[#3D0E35]">
+                <button type="button" id="tab-btn-versiculos" onclick="switchSubTab('versiculos')" class="subtab-btn flex items-center gap-2 text-xs sm:text-sm font-extrabold px-4 py-2.5 rounded-full border transition bg-white text-[#3D0E35] border-[#E3D2EC] hover:border-[#3D0E35]">
                     <i class="fa-solid fa-scroll"></i>
                     <span>Versículos Bíblicos</span>
                 </button>
 
-                <button type="button" id="tab-btn-pensamientos" onclick="switchSubTab('pensamientos')" class="subtab-btn flex items-center gap-2 text-xs sm:text-sm font-extrabold px-4 py-2.5 rounded-none border transition bg-white text-[#3D0E35] border-[#E3D2EC] hover:border-[#3D0E35]">
+                <button type="button" id="tab-btn-pensamientos" onclick="switchSubTab('pensamientos')" class="subtab-btn flex items-center gap-2 text-xs sm:text-sm font-extrabold px-4 py-2.5 rounded-full border transition bg-white text-[#3D0E35] border-[#E3D2EC] hover:border-[#3D0E35]">
                     <i class="fa-solid fa-[#3D0E35] fa-lightbulb"></i>
                     <span>Pensamientos Cristianos</span>
                 </button>
 
-                <button type="button" id="tab-btn-libros" onclick="switchSubTab('libros')" class="subtab-btn flex items-center gap-2 text-xs sm:text-sm font-extrabold px-4 py-2.5 rounded-none border transition bg-white text-[#3D0E35] border-[#E3D2EC] hover:border-[#3D0E35]">
+                <button type="button" id="tab-btn-libros" onclick="switchSubTab('libros')" class="subtab-btn flex items-center gap-2 text-xs sm:text-sm font-extrabold px-4 py-2.5 rounded-full border transition bg-white text-[#3D0E35] border-[#E3D2EC] hover:border-[#3D0E35]">
                     <i class="fa-solid fa-book"></i>
                     <span>Libros Recomendados</span>
                 </button>
@@ -148,7 +148,7 @@
                     <!-- BUSCADOR -->
                     <div class="relative w-full sm:w-64">
                         <i class="fa-solid fa-magnifying-glass absolute left-3.5 top-1/2 -translate-y-1/2 text-xs text-[#3D0E35]/50"></i>
-                        <input type="text" id="verse-search" oninput="filterVerses()" placeholder="Buscar versículo..." class="w-full bg-[#F6F2F9] text-xs font-medium text-[#3D0E35] pl-9 pr-3 py-2 rounded-none border border-[#E3D2EC] focus:outline-none focus:border-[#3D0E35] transition">
+                        <input type="text" id="verse-search" oninput="filterVerses()" placeholder="Buscar versículo..." class="w-full bg-[#F6F2F9] text-xs font-medium text-[#3D0E35] pl-9 pr-3 py-2 rounded-xl border border-[#E3D2EC] focus:outline-none focus:border-[#3D0E35] transition">
                     </div>
                 </div>
 
@@ -205,11 +205,11 @@
                     <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
                         <div>
                             <label class="block text-xs font-extrabold text-[#3D0E35] mb-1">Tu Nombre</label>
-                            <input type="text" id="user-name" required placeholder="Ej. Juan Pérez" class="w-full bg-[#F6F2F9] text-xs font-medium text-[#3D0E35] px-3.5 py-2.5 rounded-none border border-[#E3D2EC] focus:outline-none focus:border-[#3D0E35] transition">
+                            <input type="text" id="user-name" required placeholder="Ej. Juan Pérez" class="w-full bg-[#F6F2F9] text-xs font-medium text-[#3D0E35] px-3.5 py-2.5 rounded-xl border border-[#E3D2EC] focus:outline-none focus:border-[#3D0E35] transition">
                         </div>
                         <div>
                             <label class="block text-xs font-extrabold text-[#3D0E35] mb-1">Tipo de Mensaje</label>
-                            <select id="message-type" class="w-full bg-[#F6F2F9] text-xs font-bold text-[#3D0E35] px-3.5 py-2.5 rounded-none border border-[#E3D2EC] focus:outline-none focus:border-[#3D0E35] transition">
+                            <select id="message-type" class="w-full bg-[#F6F2F9] text-xs font-bold text-[#3D0E35] px-3.5 py-2.5 rounded-xl border border-[#E3D2EC] focus:outline-none focus:border-[#3D0E35] transition">
                                 <option value="Reflexión">Reflexión sobre lo leído</option>
                                 <option value="Petición de Oración">Petición de Oración Confidencial</option>
                                 <option value="Consulta">Consulta sobre Mentoría</option>
@@ -219,15 +219,15 @@
 
                     <div>
                         <label class="block text-xs font-extrabold text-[#3D0E35] mb-1">Tu Correo Electrónico</label>
-                        <input type="email" id="user-email" required placeholder="tu@email.com" class="w-full bg-[#F6F2F9] text-xs font-medium text-[#3D0E35] px-3.5 py-2.5 rounded-none border border-[#E3D2EC] focus:outline-none focus:border-[#3D0E35] transition">
+                        <input type="email" id="user-email" required placeholder="tu@email.com" class="w-full bg-[#F6F2F9] text-xs font-medium text-[#3D0E35] px-3.5 py-2.5 rounded-xl border border-[#E3D2EC] focus:outline-none focus:border-[#3D0E35] transition">
                     </div>
 
                     <div>
                         <label class="block text-xs font-extrabold text-[#3D0E35] mb-1">Tu Mensaje o Reflexión</label>
-                        <textarea id="user-message" rows="4" required placeholder="Escribe aquí lo que Dios habló a tu corazón o tu petición..." class="w-full bg-[#F6F2F9] text-xs font-medium text-[#3D0E35] p-3.5 rounded-none border border-[#E3D2EC] focus:outline-none focus:border-[#3D0E35] transition"></textarea>
+                        <textarea id="user-message" rows="4" required placeholder="Escribe aquí lo que Dios habló a tu corazón o tu petición..." class="w-full bg-[#F6F2F9] text-xs font-medium text-[#3D0E35] p-3.5 rounded-xl border border-[#E3D2EC] focus:outline-none focus:border-[#3D0E35] transition"></textarea>
                     </div>
 
-                    <button type="submit" class="w-full bg-[#3D0E35] hover:bg-[#250821] text-white text-xs font-extrabold py-3.5 rounded-none shadow-xs transition flex items-center justify-center gap-2">
+                    <button type="submit" class="w-full bg-[#3D0E35] hover:bg-[#250821] text-white text-xs font-extrabold py-3.5 rounded-xl shadow-xs transition flex items-center justify-center gap-2">
                         <i class="fa-solid fa-paper-plane"></i>
                         <span>Enviar Mensaje a Fari Alomía</span>
                     </button>
@@ -246,7 +246,7 @@
     <!-- MODAL PREVISUALIZADOR DE IMAGEN / CAPTURA DE PANTALLA (ESTILO DAILYVERSES) -->
     <div id="verse-image-modal" class="fixed inset-0 z-50 bg-[#3D0E35]/85 hidden items-center justify-center p-4 backdrop-blur-sm" onclick="closeVerseModal()">
         <div class="bg-white rounded-none max-w-lg w-full p-6 shadow-2xl border-2 border-[#D6248A] relative space-y-4" onclick="event.stopPropagation()">
-            <button onclick="closeVerseModal()" class="absolute top-4 right-4 w-8 h-8 bg-[#F6F2F9] hover:bg-[#E3D2EC] text-[#3D0E35] rounded-none flex items-center justify-center text-base font-bold transition">&times;</button>
+            <button onclick="closeVerseModal()" class="absolute top-4 right-4 w-8 h-8 bg-[#F6F2F9] hover:bg-[#E3D2EC] text-[#3D0E35] rounded-full flex items-center justify-center text-base font-bold transition">&times;</button>
             <div class="text-center space-y-1">
                 <span class="text-[10px] font-black uppercase tracking-wider text-[#D6248A]">
                     <i class="fa-solid fa-camera mr-1"></i> Imagen para Redes & Captura
@@ -272,11 +272,11 @@
             </div>
 
             <div class="flex flex-col sm:flex-row gap-2 pt-2">
-                <button type="button" id="modal-download-btn" class="w-full bg-[#3D0E35] hover:bg-[#250821] text-white text-xs font-extrabold py-3 rounded-none shadow-xs transition flex items-center justify-center gap-2">
+                <button type="button" id="modal-download-btn" class="w-full bg-[#3D0E35] hover:bg-[#250821] text-white text-xs font-extrabold py-3 rounded-xl shadow-xs transition flex items-center justify-center gap-2">
                     <i class="fa-solid fa-download"></i>
                     <span>Descargar Imagen HD (1x1)</span>
                 </button>
-                <button type="button" id="modal-copy-btn" class="w-full sm:w-auto bg-[#F6F2F9] hover:bg-[#E3D2EC] text-[#3D0E35] text-xs font-extrabold py-3 px-4 rounded-none transition flex items-center justify-center gap-2">
+                <button type="button" id="modal-copy-btn" class="w-full sm:w-auto bg-[#F6F2F9] hover:bg-[#E3D2EC] text-[#3D0E35] text-xs font-extrabold py-3 px-4 rounded-xl transition flex items-center justify-center gap-2">
                     <i class="fa-solid fa-copy"></i>
                     <span>Copiar Texto</span>
                 </button>
@@ -1158,7 +1158,7 @@
                         <div class="flex flex-col md:flex-row gap-6 items-start">
                             <div class="space-y-3 flex-1 w-full order-2 md:order-1">
                                 <div class="flex items-center gap-2">
-                                    <span class="text-xs font-black text-[#D6248A] tracking-wider font-sans uppercase">${escapeHtml(p.pasaje)}</span>
+                                    <span class="text-xs font-black text-[#D6248A] tracking-wider font-sans uppercase bg-[#E3D2EC]/60 text-[#3D0E35] px-3 py-1 rounded-full text-[11px] font-black">${escapeHtml(p.pasaje)}</span>
                                 </div>
                                 
                                 <h4 class="font-sans font-black text-xl sm:text-2xl text-[#3D0E35] leading-snug">${escapeHtml(p.titulo)}</h4>
@@ -1166,7 +1166,7 @@
                                 <!-- 1. PRIMERO: BOTÓN DESPLEGABLE PARA LEER PASAJE BÍBLICO COMPLETO -->
                                 ${p.pasajeTextoCompleto ? `
                                     <div class="pt-1">
-                                        <button type="button" onclick="toggleParableFullText(${idx})" id="parable-btn-${idx}" class="inline-flex items-center gap-2 text-xs font-extrabold text-[#3D0E35] hover:text-[#D6248A] transition py-1.5 border-b border-[#3D0E35] hover:border-[#D6248A]">
+                                        <button type="button" onclick="toggleParableFullText(${idx})" id="parable-btn-${idx}" class="inline-flex items-center gap-2 text-xs font-extrabold text-[#3D0E35] hover:text-[#D6248A] transition bg-[#F6F2F9] hover:bg-[#E3D2EC] px-4 py-2 rounded-full border border-[#E3D2EC] shadow-xs">
                                             <i class="fa-solid fa-book-open text-xs text-[#D6248A]"></i>
                                             <span>📖 Leer pasaje bíblico (${escapeHtml(p.pasaje)}) ↓</span>
                                         </button>
@@ -1179,11 +1179,11 @@
 
                                 <!-- 2. SEGUNDO: APLICACIÓN PRÁCTICA -->
                                 <div class="border-l-3 border-[#D6248A] pl-4 py-1 space-y-1 mt-3">
-                                    <span class="text-[11px] font-black uppercase text-[#D6248A] tracking-wider font-sans block" data-es="💡 Aplicación Práctica" data-en="💡 Practical Application">💡 Aplicación Práctica</span>
+                                    <span class="inline-block bg-[#D6248A]/10 text-[#D6248A] px-3 py-1 rounded-full text-[11px] font-black uppercase tracking-wider font-sans mb-1" data-es="💡 Aplicación Práctica" data-en="💡 Practical Application">💡 Aplicación Práctica</span>
                                     <p class="font-sans font-medium text-xs sm:text-sm text-[#3D0E35] leading-relaxed">${escapeHtml(p.aplicacion)}</p>
                                 </div>
                             </div>
-                            ${p.imagen ? `<img src="${p.imagen}" alt="${escapeHtml(p.titulo)}" class="w-full md:w-56 h-44 sm:h-48 object-cover shrink-0 order-1 md:order-2 border border-[#E3D2EC]">` : ''}
+                            ${p.imagen ? `<img src="${p.imagen}" alt="${escapeHtml(p.titulo)}" class="w-full md:w-56 h-44 sm:h-48 object-cover shrink-0 order-1 md:order-2 rounded-2xl border border-[#E3D2EC]">` : ''}
                         </div>
                     </div>
                 `).join('');
@@ -1195,7 +1195,7 @@
             
             const categoryPills = document.getElementById('category-pills');
             categoryPills.innerHTML = categories.map(cat => `
-                <button type="button" onclick="selectCategory('${escapeHtml(cat)}')" class="category-pill text-xs font-bold px-3.5 py-2 rounded-none border transition ${cat === 'Todas' ? 'bg-[#3D0E35] text-white border-[#3D0E35] shadow-xs' : 'bg-white text-[#3D0E35] border-[#E3D2EC] hover:border-[#3D0E35]'}">
+                <button type="button" onclick="selectCategory('${escapeHtml(cat)}')" class="category-pill text-xs font-bold px-3.5 py-2 rounded-full border transition ${cat === 'Todas' ? 'bg-[#3D0E35] text-white border-[#3D0E35] shadow-xs' : 'bg-white text-[#3D0E35] border-[#E3D2EC] hover:border-[#3D0E35]'}">
                     ${escapeHtml(cat)}
                 </button>
             `).join('');
@@ -1375,7 +1375,7 @@
                             </a>
                         </div>
 
-                        <button type="button" onclick="downloadCustomVerseCard('${safeTexto}', '${safeCita}')" class="inline-flex items-center gap-1.5 text-xs font-extrabold text-[#3D0E35] hover:text-white bg-[#F6F2F9] hover:bg-[#3D0E35] px-3.5 py-1.5 rounded-none border border-[#E3D2EC] transition shadow-xs">
+                        <button type="button" onclick="downloadCustomVerseCard('${safeTexto}', '${safeCita}')" class="inline-flex items-center gap-1.5 text-xs font-extrabold text-[#3D0E35] hover:text-white bg-[#F6F2F9] hover:bg-[#3D0E35] px-3.5 py-1.5 rounded-full border border-[#E3D2EC] transition shadow-xs">
                             <i class="fa-solid fa-download text-[10px]"></i>
                             <span>Descargar 1x1</span>
                         </button>
