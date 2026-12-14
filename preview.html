@@ -1392,86 +1392,102 @@
             <div class="py-6 md:py-10 px-4 max-w-7xl mx-auto space-y-12">
                 
                 <!-- 1. ENCABEZADO Y SESIÓN INICIAL DE DIAGNÓSTICO (LAYOUT DE 2 COLUMNAS) -->
-                <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-stretch">
                     
-                    <!-- COLUMNA IZQUIERDA: PROPUESTA DE VALOR & CITA BÍBLICA -->
-                    <div class="lg:col-span-7 flex flex-col justify-center space-y-5">
-                        <div class="space-y-3">
-                            <span class="inline-flex items-center gap-2 bg-[#E3D2EC] text-[#3D0E35] font-black text-xs px-4 py-1.5 rounded-full uppercase tracking-wider" data-es="Aplica Bien — Vida en Orden" data-en="Aplica Bien — Life in Order">
+                    <!-- COLUMNA IZQUIERDA: PROPUESTA DE VALOR & 3 ÚLTIMOS VIDEOS -->
+                    <div class="lg:col-span-7 flex flex-col justify-between space-y-4">
+                        <div class="space-y-2">
+                            <span class="inline-flex items-center gap-2 bg-[#E3D2EC] text-[#3D0E35] font-black text-xs px-3.5 py-1 rounded-full uppercase tracking-wider" data-es="Aplica Bien — Vida en Orden" data-en="Aplica Bien — Life in Order">
                                 <i class="fa-solid fa-compass text-xs text-[#3D0E35]"></i>
                                 <span data-es="Aplica Bien — Vida en Orden" data-en="Aplica Bien — Life in Order">Aplica Bien — Vida en Orden</span>
                             </span>
-                            <h2 class="text-3xl sm:text-4xl lg:text-5xl font-serif font-black text-[#3D0E35] leading-tight" data-es="Mentoría Estratégica" data-en="Strategic Mentoring">
+                            <h2 class="text-2xl sm:text-3xl lg:text-4xl font-serif font-black text-[#3D0E35] leading-tight" data-es="Mentoría Estratégica" data-en="Strategic Mentoring">
                                 Mentoría Estratégica
                             </h2>
                         </div>
                         
-                        <!-- ÚLTIMOS VIDEOS DE @APLICABIEN -->
+                        <!-- 3 ÚLTIMOS VIDEOS DE @APLICABIEN -->
                         <div class="space-y-2 py-1">
                             <div class="flex items-center justify-between">
-                                <span class="text-xs font-black text-[#D6248A] uppercase tracking-wider flex items-center gap-1.5 font-sans" data-es="🎬 Últimos Videos de @AplicaBien" data-en="🎬 Latest Videos from @AplicaBien">
-                                    <i class="fa-brands fa-youtube text-[#D6248A]"></i> Últimos Videos de @AplicaBien
+                                <span class="text-xs font-black text-[#FF7A00] uppercase tracking-wider flex items-center gap-1.5 font-sans" data-es="🎬 3 Últimos Videos de @AplicaBien" data-en="🎬 3 Latest Videos from @AplicaBien">
+                                    <i class="fa-brands fa-youtube text-[#FF7A00]"></i> 3 Últimos Videos de @AplicaBien
                                 </span>
-                                <a href="https://www.youtube.com/@AplicaBien" target="_blank" class="text-[11px] font-extrabold text-[#3D0E35] hover:text-[#D6248A] flex items-center gap-1 transition">
+                                <a href="https://www.youtube.com/@AplicaBien" target="_blank" class="text-[11px] font-extrabold text-[#3D0E35] hover:text-[#FF7A00] flex items-center gap-1 transition">
                                     <span data-es="Ver canal →" data-en="View channel →">Ver canal →</span>
                                 </a>
                             </div>
 
-                            <div class="flex items-center gap-3 overflow-x-auto no-scrollbar py-1.5 shrink-0">
-                                <div class="w-56 sm:w-64 shrink-0 bg-white border border-[#E3D2EC] hover:border-[#D6248A] rounded-2xl p-2 shadow-xs hover:shadow-md transition">
+                            <div class="flex items-center gap-3 overflow-x-auto no-scrollbar py-1 shrink-0">
+                                <!-- VIDEO 1 -->
+                                <div class="w-48 sm:w-56 shrink-0 bg-white border border-[#E3D2EC] hover:border-[#FF7A00] rounded-2xl p-2 shadow-xs hover:shadow-md transition group">
                                     <div class="relative pt-[56.25%] rounded-xl overflow-hidden bg-black shadow-inner">
-                                        <iframe class="absolute top-0 left-0 w-full h-full" src="https://www.youtube.com/embed/C457N_66WJk?rel=0" title="El RETO DE EVANGELIZAR HOY" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+                                        <iframe class="absolute top-0 left-0 w-full h-full" src="https://www.youtube.com/embed/RalWniLRYh8?rel=0" title="No Te Rindas Solo Cambia Esto y Serás Bendecido" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
                                     </div>
-                                    <h4 class="font-serif font-black text-[#3D0E35] text-[11px] sm:text-xs mt-1.5 truncate">El RETO DE EVANGELIZAR HOY</h4>
+                                    <h4 class="font-serif font-black text-[#3D0E35] text-[11px] mt-1.5 truncate group-hover:text-[#FF7A00] transition">No Te Rindas Solo Cambia Esto</h4>
                                 </div>
 
-                                <div class="w-56 sm:w-64 shrink-0 bg-white border border-[#E3D2EC] hover:border-[#D6248A] rounded-2xl p-2 shadow-xs hover:shadow-md transition">
+                                <!-- VIDEO 2 -->
+                                <div class="w-48 sm:w-56 shrink-0 bg-white border border-[#E3D2EC] hover:border-[#FF7A00] rounded-2xl p-2 shadow-xs hover:shadow-md transition group">
                                     <div class="relative pt-[56.25%] rounded-xl overflow-hidden bg-black shadow-inner">
-                                        <iframe class="absolute top-0 left-0 w-full h-full" src="https://www.youtube.com/embed/_ubLq0uU4VE?rel=0" title="Aplica Estos 3 Pasos para Organizar Tu Vida" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+                                        <iframe class="absolute top-0 left-0 w-full h-full" src="https://www.youtube.com/embed/C457N_66WJk?rel=0" title="El RETO DE EVANGELIZAR correctamente" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
                                     </div>
-                                    <h4 class="font-serif font-black text-[#3D0E35] text-[11px] sm:text-xs mt-1.5 truncate">3 Pasos para Organizar Tu Vida</h4>
+                                    <h4 class="font-serif font-black text-[#3D0E35] text-[11px] mt-1.5 truncate group-hover:text-[#FF7A00] transition">El RETO DE EVANGELIZAR</h4>
+                                </div>
+
+                                <!-- VIDEO 3 -->
+                                <div class="w-48 sm:w-56 shrink-0 bg-white border border-[#E3D2EC] hover:border-[#FF7A00] rounded-2xl p-2 shadow-xs hover:shadow-md transition group">
+                                    <div class="relative pt-[56.25%] rounded-xl overflow-hidden bg-black shadow-inner">
+                                        <iframe class="absolute top-0 left-0 w-full h-full" src="https://www.youtube.com/embed/_ubLq0uU4VE?rel=0" title="Aplica Estos 3 Pasos y tus Hábitos Cambiarán" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+                                    </div>
+                                    <h4 class="font-serif font-black text-[#3D0E35] text-[11px] mt-1.5 truncate group-hover:text-[#FF7A00] transition">3 Pasos y tus Hábitos Cambiarán</h4>
                                 </div>
                             </div>
                         </div>
 
-                        <blockquote class="text-xs sm:text-sm italic font-semibold text-[#3D0E35]/90 bg-[#F6F2F9] p-4 rounded-2xl border border-[#E3D2EC] flex items-start gap-2.5 max-w-2xl shadow-xs">
-                            <span class="text-base leading-none">📌</span>
+                        <!-- CITA BÍBLICA -->
+                        <blockquote class="text-xs italic font-semibold text-[#3D0E35]/90 bg-[#F6F2F9] p-3 rounded-2xl border border-[#E3D2EC] flex items-start gap-2 max-w-2xl shadow-xs">
+                            <span class="text-sm leading-none">📌</span>
                             <span>"Pon en manos del Señor tus obras, y tus proyectos se cumplirán." — <strong class="not-italic font-bold">Proverbios 16:3</strong></span>
                         </blockquote>
                     </div>
 
-                    <!-- COLUMNA DERECHA: TARJETA DE DIAGNÓSTICO 1 A 1 -->
-                    <div class="lg:col-span-5 bg-[#3D0E35] text-white border-2 border-[#D6248A]/40 rounded-3xl p-6 sm:p-7 shadow-lg hover:shadow-2xl transition-all flex flex-col justify-between space-y-5">
-                        <div class="space-y-3">
-                            <span class="inline-block text-[10px] font-black uppercase tracking-widest text-[#D6248A] bg-white/10 px-3 py-1 rounded-full" data-es="Primer Paso" data-en="First Step">
-                                Primer Paso
-                            </span>
-                            <h3 class="text-xl sm:text-2xl font-serif font-black text-white" data-es="Sesión Inicial de Diagnóstico" data-en="Initial Diagnostic Session">
+                    <!-- COLUMNA DERECHA: TARJETA MÁS PEQUEÑA CON DETALLES EN COLOR NARANJA -->
+                    <div class="lg:col-span-5 bg-[#3D0E35] text-white border-2 border-[#FF7A00]/60 hover:border-[#FF7A00] rounded-3xl p-5 sm:p-6 shadow-md hover:shadow-xl transition-all flex flex-col justify-between space-y-4">
+                        <div class="space-y-2.5">
+                            <div class="flex items-center justify-between">
+                                <span class="inline-block text-[10px] font-black uppercase tracking-widest text-white bg-[#FF7A00] px-3 py-1 rounded-full shadow-xs" data-es="Primer Paso" data-en="First Step">
+                                    Primer Paso
+                                </span>
+                                <span class="text-[10px] font-extrabold text-[#FF7A00] bg-white/10 px-2.5 py-0.5 rounded-md uppercase tracking-wider">
+                                    1 a 1 Evaluar
+                                </span>
+                            </div>
+                            <h3 class="text-lg sm:text-xl font-serif font-black text-white" data-es="Sesión Inicial de Diagnóstico" data-en="Initial Diagnostic Session">
                                 Sesión Inicial de Diagnóstico
                             </h3>
-                            <p class="text-xs sm:text-sm text-white/90 font-medium leading-relaxed" data-es="Una sesión 1 a 1 para evaluar tu situación actual y definir tu plan de acción." data-en="A 1-on-1 session to evaluate your current situation and define your action plan.">
-                                Una sesión 1 a 1 para evaluar tu situación actual y definir tu plan de acción.
+                            <p class="text-xs text-white/90 font-medium leading-relaxed" data-es="Una sesión personalizada 1 a 1 para evaluar tu situación actual y definir tu plan estratégico." data-en="A personalized 1-on-1 session to evaluate your current situation and define your strategic plan.">
+                                Una sesión personalizada 1 a 1 para evaluar tu situación actual y definir tu plan estratégico.
                             </p>
                             
-                            <ul class="space-y-2.5 pt-1 text-xs text-white/90 font-bold">
+                            <ul class="space-y-2 pt-1 text-xs text-white/95 font-bold">
                                 <li class="flex items-start gap-2">
-                                    <i class="fa-solid fa-check text-[#25D366] text-sm mt-0.5 shrink-0"></i>
+                                    <i class="fa-solid fa-circle-check text-[#FF7A00] text-sm mt-0.5 shrink-0"></i>
                                     <span data-es="Claridad en metas personales y de emprendimiento." data-en="Clarity on personal and business goals.">Claridad en metas personales y de emprendimiento.</span>
                                 </li>
                                 <li class="flex items-start gap-2">
-                                    <i class="fa-solid fa-check text-[#25D366] text-sm mt-0.5 shrink-0"></i>
+                                    <i class="fa-solid fa-circle-check text-[#FF7A00] text-sm mt-0.5 shrink-0"></i>
                                     <span data-es="Revisión de hábitos de administración y finanzas." data-en="Review of management and finance habits.">Revisión de hábitos de administración y finanzas.</span>
                                 </li>
                                 <li class="flex items-start gap-2">
-                                    <i class="fa-solid fa-check text-[#25D366] text-sm mt-0.5 shrink-0"></i>
+                                    <i class="fa-solid fa-circle-check text-[#FF7A00] text-sm mt-0.5 shrink-0"></i>
                                     <span data-es="Estrategia personalizada basada en principios bíblicos." data-en="Personalized strategy based on biblical principles.">Estrategia personalizada basada en principios bíblicos.</span>
                                 </li>
                             </ul>
                         </div>
 
-                        <div class="pt-2">
-                            <a href="https://wa.me/31684179466?text=Hola%20Fari,%20deseo%20agendar%20mi%20Sesi%C3%B3n%20Inicial%20de%20Diagn%C3%B3stico%201%20a%201." target="_blank" class="w-full bg-[#25D366] hover:bg-[#20ba5a] text-black font-extrabold px-5 py-3.5 rounded-2xl transition flex items-center justify-center gap-2 shadow-md text-sm text-center">
-                                <i class="fa-brands fa-whatsapp text-lg"></i> <span data-es="Agendar Sesión Inicial por WhatsApp" data-en="Book Initial Session via WhatsApp">Agendar Sesión Inicial por WhatsApp</span>
+                        <div class="pt-1">
+                            <a href="https://wa.me/31684179466?text=Hola%20Fari,%20deseo%20agendar%20mi%20Sesi%C3%B3n%20Inicial%20de%20Diagn%C3%B3stico%201%20a%201." target="_blank" class="w-full bg-[#25D366] hover:bg-[#20ba5a] text-black font-black px-4 py-3 rounded-2xl transition flex items-center justify-center gap-2 shadow-md text-xs text-center">
+                                <i class="fa-brands fa-whatsapp text-base"></i> <span data-es="Agendar Sesión Inicial por WhatsApp" data-en="Book Initial Session via WhatsApp">Agendar Sesión Inicial por WhatsApp</span>
                             </a>
                         </div>
                     </div>
@@ -1633,44 +1649,7 @@
 
             <div class="py-6 md:py-10 px-4 max-w-7xl mx-auto space-y-12"> <!-- Reabre el container max-w-7xl -->
 
-                <!-- 3. SECCIÓN DE VIDEOS EXISTENTES (CANAL @AplicaBien) -->
-                <div class="space-y-6 pt-4 border-t border-[#E3D2EC]">
-                    <div class="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3">
-                        <div>
-                            <span class="inline-flex items-center gap-2 bg-[#D6248A]/10 text-[#D6248A] border border-[#D6248A]/30 font-black text-xs px-4 py-1.5 rounded-full uppercase tracking-wider">
-                                <i class="fa-brands fa-youtube"></i> Contenido Audiovisual
-                            </span>
-                            <h3 class="text-xl font-serif font-black text-[#3D0E35] mt-1">Videos Recientes de @AplicaBien</h3>
-                        </div>
-                        <a href="https://www.youtube.com/@AplicaBien" target="_blank" class="text-xs text-[#D6248A] font-extrabold hover:underline flex items-center gap-1 bg-[#D6248A]/10 px-4 py-2 rounded-2xl">
-                            Ver todos los episodios en YouTube <i class="fa-solid fa-external-link text-[10px]"></i>
-                        </a>
-                    </div>
-
-                    <!-- CAROUSEL / GRID RESPONSIVE DE VIDEOS -->
-                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-                        <!-- VIDEO 1 -->
-                        <div class="bg-white border-2 border-[#E3D2EC] hover:border-[#3D0E35] rounded-3xl overflow-hidden shadow-sm hover:shadow-xl transition-all space-y-3 p-5">
-                            <div class="relative pt-[56.25%] rounded-2xl overflow-hidden bg-black shadow-inner">
-                                <iframe class="absolute top-0 left-0 w-full h-full" src="https://www.youtube.com/embed/C457N_66WJk?rel=0" title="El RETO DE EVANGELIZAR HOY" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
-                            </div>
-                            <div>
-                                <h4 class="font-serif font-black text-[#3D0E35] text-base">El RETO DE EVANGELIZAR HOY</h4>
-                                <p class="text-xs text-[#3D0E35]/85 font-medium mt-1">Reflexiones y herramientas prácticas para transmitir fe y propósito en el siglo XXI.</p>
-                            </div>
-                        </div>
-
-                        <!-- VIDEO 2 -->
-                        <div class="bg-white border-2 border-[#E3D2EC] hover:border-[#3D0E35] rounded-3xl overflow-hidden shadow-sm hover:shadow-xl transition-all space-y-3 p-5">
-                            <div class="relative pt-[56.25%] rounded-2xl overflow-hidden bg-black shadow-inner">
-                                <iframe class="absolute top-0 left-0 w-full h-full" src="https://www.youtube.com/embed/_ubLq0uU4VE?rel=0" title="Aplica Estos 3 Pasos para Organizar Tu Vida" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
-                            </div>
-                            <div>
-                                <h4 class="font-serif font-black text-[#3D0E35] text-base">Aplica Estos 3 Pasos para Organizar Tu Vida</h4>
-                                <p class="text-xs text-[#3D0E35]/85 font-medium mt-1">Estrategia de planificación semanal alineada a principios bíblicos y productividad consciente.</p>
-                            </div>
-                        </div>
-                    </div>
+                
                 </div>
 
                 <!-- 4. COMUNIDAD Y ASESORÍAS (PLANES + COMUNIDAD WHATSAPP) -->
@@ -2598,6 +2577,28 @@
 
         <!-- ================= SECCIÓN DE INSTAGRAM & TIKTOK (ESTILO CECE) ================= -->
         
+
+            <!-- ================= SECCIÓN FINAL DE DONACIÓN PAYPAL ================= -->
+        <section id="sec-donacion" class="py-12 px-4 border-t border-[#E3D2EC]" style="background: linear-gradient(135deg, #F6F2F9 0%, rgba(227, 210, 236, 0.4) 50%, #F6F2F9 100%);">
+            <div class="max-w-3xl mx-auto text-center space-y-4">
+                <div class="inline-flex items-center gap-2 bg-[#FF7A00]/15 text-[#FF7A00] font-black text-xs px-4 py-1.5 rounded-full uppercase tracking-wider">
+                    <i class="fa-solid fa-heart text-[#FF7A00]"></i>
+                    <span data-es="Apoya Nuestro Ministerio" data-en="Support Our Ministry" data-nl="Steun Onze Bediening">Apoya Nuestro Ministerio</span>
+                </div>
+                <h3 class="text-2xl sm:text-3xl font-serif font-black text-[#3D0E35]" data-es="¿Deseas Sembrar en Este Proyecto?" data-en="Would You Like to Support This Project?" data-nl="Wilt u zaaien in dit project?">
+                    ¿Deseas Sembrar en Este Proyecto?
+                </h3>
+                <p class="text-xs sm:text-sm text-[#3D0E35]/80 font-medium max-w-xl mx-auto" data-es="Tu generosidad permite continuar creando recursos, enseñanzas y mentorías para transformar vidas de la mano de Dios." data-en="Your generosity enables us to continue creating resources, teachings, and mentoring to transform lives with God." data-nl="Uw gulheid stelt ons in staat te blijven bouwen aan bronnen en mentorschap om levens te transformeren.">
+                    Tu generosidad permite continuar creando recursos, enseñanzas y mentorías para transformar vidas de la mano de Dios.
+                </p>
+                <div class="pt-2 flex justify-center">
+                    <a href="https://www.paypal.biz/FarideAlomia" target="_blank" rel="noopener" class="inline-flex items-center justify-center gap-2.5 bg-[#FFC439] hover:bg-[#ffb700] text-[#003087] font-black text-sm sm:text-base px-8 py-3.5 rounded-full shadow-md hover:shadow-lg transition transform hover:-translate-y-0.5">
+                        <i class="fa-brands fa-paypal text-xl text-[#003087]"></i>
+                        <span data-es="Donar con PayPal" data-en="Donate with PayPal" data-nl="Doneren via PayPal">Donar con PayPal</span>
+                    </a>
+                </div>
+            </div>
+        </section>
 
     </main>
 
