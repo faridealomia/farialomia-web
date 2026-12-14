@@ -193,7 +193,7 @@
                 </div>
 
                 <!-- GRID DE VERSÍCULOS -->
-                <div id="verses-grid" class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                <div id="verses-grid" class="flex flex-col space-y-4 max-w-3xl mx-auto w-full">
                     <!-- Inyectado dinámicamente -->
                 </div>
             </div>
@@ -1378,6 +1378,114 @@
                 container.classList.add('hidden');
                 btn.innerHTML = '<span>Leer reflexión completa ↓</span>';
             }
+        }
+
+        function openVerseImageModal(texto, cita) {
+            document.getElementById('modal-verse-text').innerText = `"${texto}"`;
+            document.getElementById('modal-verse-cite').innerText = `— ${cita}`;
+            
+            const dlBtn = document.getElementById('modal-download-btn');
+            dlBtn.onclick = () => downloadCustomVerseCard(texto, cita);
+
+            const copyBtn = document.getElementById('modal-copy-btn');
+            copyBtn.onclick = () => copyVerseToClipboard(texto, cita);
+
+            const modal = document.getElementById('verse-image-modal');
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+        }
+
+        function closeVerseModal() {
+            const modal = document.getElementById('verse-image-modal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+        }
+
+        function copyVerseToClipboard(texto, cita) {
+            const fullText = `"${texto}" — ${cita} (vía farialomia.site)`;
+            navigator.clipboard.writeText(fullText).then(() => {
+                showToast('¡Versículo copiado al portapapeles!');
+            }).catch(() => {
+                showToast('Versículo copiado');
+            });
+        }
+
+        function showToast(msg) {
+            const toast = document.getElementById('toast-notification');
+            const msgEl = document.getElementById('toast-message');
+            if (!toast) return;
+            msgEl.innerText = msg;
+            toast.classList.remove('hidden');
+            setTimeout(() => {
+                toast.classList.add('hidden');
+            }, 2500);
+        }
+
+        
+        function switchTopicKey(key) {
+            if (!INLINE_DATA[key]) return;
+            currentTopicData = INLINE_DATA[key];
+            
+            // Update active topic navigation button
+            document.querySelectorAll('.topic-nav-btn').forEach(btn => {
+                btn.className = 'topic-nav-btn text-xs font-extrabold px-4 py-2 rounded-full transition bg-[#F6F2F9] text-[#3D0E35] hover:bg-[#E3D2EC] shrink-0';
+            });
+            const activeBtn = document.getElementById(`topic-nav-${key}`);
+            if (activeBtn) {
+                activeBtn.className = 'topic-nav-btn text-xs font-extrabold px-4 py-2 rounded-full transition bg-[#3D0E35] text-white shadow-xs shrink-0';
+            }
+
+            renderTopicData(currentTopicData);
+            
+            if (window.history && window.history.pushState) {
+                window.history.pushState(null, '', `?tema=${key}`);
+            }
+        }
+
+        function renderVersesList(verses) {
+            const container = document.getElementById('verses-grid');
+            if (!verses || verses.length === 0) {
+                container.innerHTML = `<p class="w-full text-xs text-center text-[#3D0E35]/60 py-6 font-bold bg-white rounded-2xl border border-[#E3D2EC]">No se encontraron versículos para esta categoría.</p>`;
+                return;
+            }
+
+            container.innerHTML = verses.map(v => {
+                const safeTexto = escapeHtml(v.texto).replace(/'/g, "\'");
+                const safeCita = escapeHtml(v.cita).replace(/'/g, "\'");
+                const waText = encodeURIComponent(`"${v.texto}" — ${v.cita} (vía farialomia.site)`);
+
+                // Formatear números de la cita en cursiva serif
+                const formattedCita = escapeHtml(v.cita).replace(/(\d+[:\d\-]*)/g, '<em class="italic font-serif">$1</em>');
+
+                return `
+                <div class="bg-white border-2 border-[#E3D2EC] hover:border-[#3D0E35] rounded-3xl p-5 sm:p-6 shadow-sm hover:shadow-md transition space-y-4 w-full">
+                    <div class="space-y-3">
+                        <!-- TEXTO DEL VERSÍCULO -->
+                        <p class="font-sans font-medium text-base sm:text-lg text-[#220722] leading-relaxed">
+                            "${escapeHtml(v.texto)}"
+                        </p>
+                        
+                        <!-- CITA Y CATEGORÍA -->
+                        <div class="flex items-center gap-2 flex-wrap pt-1">
+                            <span class="text-xs font-black text-[#D6248A] font-sans">${formattedCita}</span>
+                            <span class="text-[10px] font-bold uppercase tracking-wider bg-[#F3E8FF] text-[#3D0E35] px-2.5 py-0.5 rounded-full border border-[#E3D2EC]">${escapeHtml(v.categoria)}</span>
+                        </div>
+                    </div>
+
+                    <!-- BARRA DE ACCIONES -->
+                    <div class="pt-3 border-t border-[#E3D2EC]/60 flex items-center gap-3">
+                        <button type="button" onclick="openVerseImageModal('${safeTexto}', '${safeCita}')" title="Ver / Previsualizar Imagen" class="px-4 py-2 text-xs font-extrabold text-[#3D0E35] hover:text-[#D6248A] bg-[#F6F2F9] hover:bg-[#E3D2EC] rounded-xl border border-[#E3D2EC] transition flex items-center gap-2 shadow-xs cursor-pointer">
+                            <i class="fa-solid fa-camera text-[#D6248A]"></i>
+                            <span>Ver Imagen</span>
+                        </button>
+                        <a href="https://api.whatsapp.com/send?text=${waText}" target="_blank" rel="noopener noreferrer" title="Compartir en WhatsApp" class="px-4 py-2 text-xs font-extrabold text-[#25D366] hover:text-[#128C7E] bg-[#25D366]/10 hover:bg-[#25D366]/20 rounded-xl border border-[#25D366]/30 transition flex items-center gap-2 shadow-xs">
+                            <i class="fa-brands fa-whatsapp text-sm text-[#25D366]"></i>
+                            <span>WhatsApp</span>
+                        </a>
+                    </div>
+                </div>
+                `;
+            }).join('');
         }
 
         function openVerseImageModal(texto, cita) {
