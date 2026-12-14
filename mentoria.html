@@ -58,9 +58,9 @@
         <!-- NAVBAR LIMPIA -->
         <header class="sticky top-0 z-50 bg-[#F6F2F9]/90 backdrop-blur-md border-b border-[#E3D2EC]">
             <div class="max-w-5xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
-                <a href="./" class="inline-flex items-center gap-2 text-xs sm:text-sm font-extrabold text-[#3D0E35] hover:text-[#D6248A] transition bg-white/80 hover:bg-white px-3.5 py-1.5 rounded-full border border-[#E3D2EC] shadow-xs">
+                <a href="./#mentoring" class="inline-flex items-center gap-2 text-xs sm:text-sm font-extrabold text-[#3D0E35] hover:text-[#D6248A] transition bg-white/80 hover:bg-white px-3.5 py-1.5 rounded-full border border-[#E3D2EC] shadow-xs">
                     <i class="fa-solid fa-arrow-left text-xs"></i>
-                    <span>Volver a farialomia.site</span>
+                    <span>← Volver a Mentoría en farialomia.site</span>
                 </a>
                 <span class="text-xs font-black tracking-wider uppercase text-[#3D0E35]/60 hidden sm:inline">
                     FARI ALOMÍA • Mentoría & Fe
@@ -477,7 +477,7 @@
             
             const categoryPills = document.getElementById('category-pills');
             categoryPills.innerHTML = categories.map(cat => `
-                <button type="button" onclick="selectCategory('${escapeHtml(cat)}')" class="category-pill text-xs font-bold px-3 py-1.5 rounded-xl border transition ${cat === 'Todas' ? 'bg-[#3D0E35] text-white border-[#3D0E35]' : 'bg-[#F6F2F9] text-[#3D0E35] border-[#E3D2EC] hover:border-[#3D0E35]'}">
+                <button type="button" onclick="selectCategory('${escapeHtml(cat)}')" class="category-pill text-xs font-bold px-3.5 py-2 rounded-xl border transition ${cat === 'Todas' ? 'bg-[#3D0E35] text-white border-[#3D0E35] shadow-xs' : 'bg-white text-[#3D0E35] border-[#E3D2EC] hover:border-[#3D0E35]'}">
                     ${escapeHtml(cat)}
                 </button>
             `).join('');
@@ -564,23 +564,28 @@
         function renderVersesList(verses) {
             const container = document.getElementById('verses-grid');
             if (!verses || verses.length === 0) {
-                container.innerHTML = `<p class="col-span-2 text-xs text-center text-[#3D0E35]/60 py-4">No se encontraron versículos para esta búsqueda.</p>`;
+                container.innerHTML = `<p class="col-span-2 text-xs text-center text-[#3D0E35]/60 py-6 font-bold bg-white rounded-2xl border border-[#E3D2EC]">No se encontraron versículos para esta búsqueda.</p>`;
                 return;
             }
 
             container.innerHTML = verses.map(v => `
-                <div class="bg-white p-4.5 rounded-2xl border border-[#E3D2EC] flex flex-col justify-between space-y-3 shadow-xs">
-                    <div class="space-y-2">
-                        <div class="flex items-center justify-between">
-                            <span class="text-[10px] font-black uppercase tracking-wider bg-[#E3D2EC] text-[#3D0E35] px-2.5 py-0.5 rounded-md">${escapeHtml(v.categoria)}</span>
+                <div class="bg-white p-6 rounded-3xl border-2 border-[#E3D2EC] hover:border-[#3D0E35] flex flex-col justify-between space-y-4 shadow-sm hover:shadow-md transition-all duration-300">
+                    <div class="space-y-3">
+                        <div class="flex items-center justify-between gap-2 border-b border-[#E3D2EC]/60 pb-3">
+                            <span class="text-[11px] font-black uppercase tracking-wider bg-[#E3D2EC] text-[#3D0E35] px-3 py-1 rounded-lg">${escapeHtml(v.categoria)}</span>
                             <span class="text-xs font-black text-[#D6248A]">${escapeHtml(v.cita)}</span>
                         </div>
-                        <p class="font-serif italic text-xs sm:text-sm text-[#3D0E35] leading-relaxed">"${escapeHtml(v.texto)}"</p>
+                        <p class="font-serif italic font-bold text-sm sm:text-base text-[#3D0E35] leading-relaxed pt-1">
+                            "${escapeHtml(v.texto)}"
+                        </p>
                     </div>
-                    <button type="button" onclick="downloadCustomVerseCard('${escapeHtml(v.texto)}', '${escapeHtml(v.cita)}')" class="self-end inline-flex items-center gap-1.5 text-[11px] font-extrabold text-[#3D0E35] hover:text-[#D6248A] transition pt-1">
-                        <i class="fa-solid fa-download text-[10px]"></i>
-                        <span>Descargar 1x1</span>
-                    </button>
+                    <div class="pt-3 border-t border-[#E3D2EC]/60 flex items-center justify-between">
+                        <span class="text-[10px] font-bold text-[#3D0E35]/60 uppercase tracking-widest"><i class="fa-solid fa-bookmark text-[#D6248A] mr-1"></i> Sabiduría Bíblica</span>
+                        <button type="button" onclick="downloadCustomVerseCard('${escapeHtml(v.texto).replace(/'/g, "\\'")}', '${escapeHtml(v.cita).replace(/'/g, "\\'")}')" class="inline-flex items-center gap-1.5 text-xs font-extrabold text-[#3D0E35] hover:text-white bg-[#F6F2F9] hover:bg-[#3D0E35] px-3.5 py-1.5 rounded-xl border border-[#E3D2EC] transition shadow-xs">
+                            <i class="fa-solid fa-download text-[10px]"></i>
+                            <span>Descargar 1x1</span>
+                        </button>
+                    </div>
                 </div>
             `).join('');
         }
@@ -590,9 +595,9 @@
             const buttons = document.querySelectorAll('.category-pill');
             buttons.forEach(btn => {
                 if (btn.innerText.trim() === cat) {
-                    btn.className = 'category-pill text-xs font-bold px-3 py-1.5 rounded-xl border transition bg-[#3D0E35] text-white border-[#3D0E35]';
+                    btn.className = 'category-pill text-xs font-bold px-3.5 py-2 rounded-xl border transition bg-[#3D0E35] text-white border-[#3D0E35] shadow-xs';
                 } else {
-                    btn.className = 'category-pill text-xs font-bold px-3 py-1.5 rounded-xl border transition bg-[#F6F2F9] text-[#3D0E35] border-[#E3D2EC] hover:border-[#3D0E35]';
+                    btn.className = 'category-pill text-xs font-bold px-3.5 py-2 rounded-xl border transition bg-white text-[#3D0E35] border-[#E3D2EC] hover:border-[#3D0E35]';
                 }
             });
             filterVerses();
