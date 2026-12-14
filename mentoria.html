@@ -319,18 +319,14 @@
             </div>
 
             <!-- PREVISUALIZACIÓN TIPO TARJETA 1x1 -->
-            <div id="modal-verse-card-preview" class="text-white p-8 rounded-2xl border-4 border-[#c9a84c] shadow-2xl text-center space-y-4 relative overflow-hidden bg-cover bg-center" style="background-image: linear-gradient(rgba(37, 14, 53, 0.82), rgba(37, 14, 53, 0.82)), url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=1080&auto=format&fit=crop');">
-                <div class="text-[10px] font-black uppercase tracking-widest text-[#E3D2EC]">
-                    FARI ALOMÍA • SABIDURÍA & FE
-                </div>
-                <div class="w-16 h-0.5 bg-[#D6248A] mx-auto"></div>
-                <p id="modal-verse-text" class="font-sans italic font-bold text-base sm:text-lg text-white leading-relaxed">
+            <div id="modal-verse-card-preview" class="text-white p-8 sm:p-10 rounded-2xl border-4 border-[#c9a84c] shadow-2xl text-center space-y-5 relative overflow-hidden bg-cover bg-center" style="background-image: linear-gradient(rgba(37, 14, 53, 0.82), rgba(37, 14, 53, 0.82)), url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=1080&auto=format&fit=crop');">
+                <p id="modal-verse-text" class="font-sans italic font-bold text-base sm:text-xl text-white leading-relaxed">
                     "--"
                 </p>
-                <cite id="modal-verse-cite" class="block text-xs font-extrabold text-[#D6248A] not-italic">
+                <cite id="modal-verse-cite" class="block text-xs sm:text-sm font-extrabold text-[#D6248A] not-italic">
                     --
                 </cite>
-                <div class="text-[9px] text-[#E3D2EC]/80 font-bold uppercase tracking-wider pt-2">
+                <div class="text-[10px] text-[#E3D2EC]/80 font-bold uppercase tracking-wider pt-2">
                     farialomia.site
                 </div>
             </div>
@@ -2307,22 +2303,11 @@ Tema: ${topicTitle}`)}`;
             ctx.lineWidth = 10;
             ctx.strokeRect(50, 50, 980, 980);
 
-            ctx.fillStyle = '#E3D2EC';
-            ctx.font = '900 28px "Plus Jakarta Sans", sans-serif';
-            ctx.textAlign = 'center';
-            ctx.fillText('FARI ALOMÍA | SABIDURÍA • FE • NEGOCIOS', 540, 140);
-
-            ctx.strokeStyle = '#D6248A';
-            ctx.lineWidth = 3;
-            ctx.beginPath();
-            ctx.moveTo(340, 170);
-            ctx.lineTo(740, 170);
-            ctx.stroke();
-
             ctx.fillStyle = '#FFFFFF';
-            ctx.font = '700 36px "Plus Jakarta Sans", sans-serif';
+            ctx.font = '700 38px "Plus Jakarta Sans", sans-serif';
+            ctx.textAlign = 'center';
             
-            wrapText(ctx, `"${text}"`, 540, 420, 840, 56);
+            wrapText(ctx, `"${text}"`, 540, 380, 840, 58);
 
             ctx.fillStyle = '#D6248A';
             ctx.font = '800 36px "Plus Jakarta Sans", sans-serif';
@@ -2330,7 +2315,7 @@ Tema: ${topicTitle}`)}`;
 
             ctx.fillStyle = '#E3D2EC';
             ctx.font = '600 24px "Plus Jakarta Sans", sans-serif';
-            ctx.fillText('farialomia.site', 540, 960);
+            ctx.fillText('farialomia.site', 540, 940);
 
             const canvas = document.getElementById('quoteCanvas');
             const link = document.createElement('a');
