@@ -112,25 +112,27 @@
         </nav>
 
         <!-- BANNER SUPERIOR CON FOTO DE FONDO Y VERSÍCULO CLAVE DEL DÍA -->
-        <section id="hero-banner" class="relative bg-[#3D0E35] text-white py-12 px-4 sm:px-6 overflow-hidden">
-            <div id="hero-bg" class="absolute inset-0 bg-cover bg-center opacity-25 mix-blend-overlay"></div>
+        <section id="hero-banner" class="relative bg-[#3D0E35] text-white py-8 sm:py-12 px-4 sm:px-6 overflow-hidden shadow-lg">
+            <div id="hero-bg" class="absolute inset-0 bg-cover bg-center opacity-15 mix-blend-luminosity"></div>
+            <div class="absolute inset-0 bg-gradient-to-b from-[#3D0E35]/90 via-[#3D0E35]/85 to-[#3D0E35]/95"></div>
+
             <div class="relative max-w-4xl mx-auto text-center space-y-4">
-                <span id="topic-badge" class="inline-block bg-[#D6248A] text-white text-[11px] font-black uppercase tracking-widest px-3.5 py-1 rounded-full shadow-xs">
+                <span id="topic-badge" class="inline-block bg-[#D6248A] text-white text-[10px] sm:text-[11px] font-black uppercase tracking-widest px-3.5 py-1 rounded-full shadow-xs">
                     Mentoría
                 </span>
-                <h1 id="topic-title" class="font-sans font-black text-2xl sm:text-4xl leading-tight">
+                <h1 id="topic-title" class="font-sans font-black text-2xl sm:text-4xl leading-tight text-white drop-shadow-sm">
                     --
                 </h1>
                 
                 <!-- CARD VERSÍCULO CLAVE DEL DÍA -->
-                <div class="border-t border-b border-white/20 py-6 max-w-3xl mx-auto space-y-3">
-                    <span class="text-[10px] font-black uppercase tracking-widest text-[#E3D2EC]">
-                        Versículo Clave del Día
+                <div class="bg-[#250821]/70 backdrop-blur-md rounded-2xl p-5 sm:p-7 border border-white/15 max-w-3xl mx-auto space-y-3 shadow-xl">
+                    <span class="text-[10px] sm:text-[11px] font-black uppercase tracking-widest text-[#E3D2EC] block">
+                        ✨ Versículo Clave del Día
                     </span>
-                    <p id="key-verse-text" class="font-sans font-medium text-base sm:text-xl text-white leading-relaxed">
+                    <p id="key-verse-text" class="font-sans font-medium text-base sm:text-xl text-white leading-relaxed drop-shadow-xs">
                         "--"
                     </p>
-                    <cite id="key-verse-cite" class="block text-xs sm:text-sm font-black text-[#FF7A00] italic font-serif">
+                    <cite id="key-verse-cite" class="block text-xs sm:text-sm font-black text-[#FF9E2C] italic font-serif tracking-wide pt-1">
                         --
                     </cite>
                 </div>
@@ -138,26 +140,26 @@
         </section>
 
         <!-- NAVEGACIÓN POR SUB-PESTAÑAS INTERACTIVAS -->
-        <section class="max-w-5xl mx-auto px-4 sm:px-6 pt-6 pb-4">
-            <div class="grid grid-cols-2 sm:flex sm:justify-center gap-2.5 sm:gap-3 border-b border-[#E3D2EC] pb-4 w-full">
-                <button type="button" id="tab-btn-parabolas" onclick="switchSubTab('parabolas')" class="subtab-btn flex items-center justify-center gap-1.5 text-xs sm:text-sm font-black px-2.5 py-2.5 sm:px-5 sm:py-2.5 rounded-2xl sm:rounded-full border transition bg-[#3D0E35] text-white border-[#3D0E35] shadow-xs w-full sm:w-auto text-center">
+        <section class="max-w-5xl mx-auto px-4 sm:px-6 pt-5 pb-3">
+            <div class="grid grid-cols-2 sm:flex sm:justify-center gap-2 sm:gap-3 border-b border-[#E3D2EC] pb-4 w-full">
+                <button type="button" id="tab-btn-parabolas" onclick="switchSubTab('parabolas')" class="subtab-btn flex items-center justify-center gap-1.5 text-[11px] min-[380px]:text-xs sm:text-sm font-black px-2 py-2.5 sm:px-5 sm:py-2.5 rounded-full border transition bg-[#3D0E35] text-white border-[#3D0E35] shadow-xs w-full sm:w-auto text-center">
                     <i class="fa-solid fa-book-bible"></i>
                     <span>Parábolas</span>
                 </button>
 
-                <button type="button" id="tab-btn-versiculos" onclick="switchSubTab('versiculos')" class="subtab-btn flex items-center justify-center gap-1.5 text-xs sm:text-sm font-bold px-2.5 py-2.5 sm:px-5 sm:py-2.5 rounded-2xl sm:rounded-full border transition bg-white text-[#3D0E35] border-[#E3D2EC] hover:border-[#3D0E35] w-full sm:w-auto text-center">
+                <button type="button" id="tab-btn-versiculos" onclick="switchSubTab('versiculos')" class="subtab-btn flex items-center justify-center gap-1.5 text-[11px] min-[380px]:text-xs sm:text-sm font-bold px-2 py-2.5 sm:px-5 sm:py-2.5 rounded-full border transition bg-white text-[#3D0E35] border-[#E3D2EC] hover:border-[#3D0E35] w-full sm:w-auto text-center">
                     <i class="fa-solid fa-scroll"></i>
                     <span>Versículos</span>
                 </button>
 
-                <button type="button" id="tab-btn-pensamientos" onclick="switchSubTab('pensamientos')" class="subtab-btn flex items-center justify-center gap-1.5 text-xs sm:text-sm font-bold px-2.5 py-2.5 sm:px-5 sm:py-2.5 rounded-2xl sm:rounded-full border transition bg-white text-[#3D0E35] border-[#E3D2EC] hover:border-[#3D0E35] w-full sm:w-auto text-center">
+                <button type="button" id="tab-btn-pensamientos" onclick="switchSubTab('pensamientos')" class="subtab-btn flex items-center justify-center gap-1.5 text-[11px] min-[380px]:text-xs sm:text-sm font-bold px-2 py-2.5 sm:px-5 sm:py-2.5 rounded-full border transition bg-white text-[#3D0E35] border-[#E3D2EC] hover:border-[#3D0E35] w-full sm:w-auto text-center">
                     <i class="fa-solid fa-lightbulb"></i>
                     <span>Pensamientos</span>
                 </button>
 
-                <button type="button" id="tab-btn-libros" onclick="switchSubTab('libros')" class="subtab-btn flex items-center justify-center gap-1.5 text-xs sm:text-sm font-bold px-2.5 py-2.5 sm:px-5 sm:py-2.5 rounded-2xl sm:rounded-full border transition bg-white text-[#3D0E35] border-[#E3D2EC] hover:border-[#3D0E35] w-full sm:w-auto text-center">
+                <button type="button" id="tab-btn-libros" onclick="switchSubTab('libros')" class="subtab-btn flex items-center justify-center gap-1.5 text-[11px] min-[380px]:text-xs sm:text-sm font-bold px-2 py-2.5 sm:px-5 sm:py-2.5 rounded-full border transition bg-white text-[#3D0E35] border-[#E3D2EC] hover:border-[#3D0E35] w-full sm:w-auto text-center whitespace-nowrap">
                     <i class="fa-solid fa-book"></i>
-                    <span>Libros Recomendados</span>
+                    <span>Libros <span class="hidden min-[360px]:inline">Recomendados</span></span>
                 </button>
             </div>
         </section>
