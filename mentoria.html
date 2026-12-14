@@ -60,6 +60,40 @@
         .no-scrollbar::-webkit-scrollbar { display: none; }
         .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
     </style>
+
+    <!-- GOOGLE TRANSLATE CLEAN OVERRIDE STYLES -->
+    <style id="google-translate-clean-css">
+        body {
+            top: 0px !important;
+            position: static !important;
+        }
+        .goog-te-banner-frame,
+        .goog-te-banner-frame.skiptranslate,
+        iframe.goog-te-banner-frame,
+        #goog-gt-tt,
+        .goog-te-balloon-frame,
+        .goog-tooltip,
+        .goog-tooltip font,
+        .goog-text-highlight,
+        .goog-te-spinner-pos {
+            display: none !important;
+            visibility: hidden !important;
+            opacity: 0 !important;
+            height: 0 !important;
+            width: 0 !important;
+            pointer-events: none !important;
+        }
+        #google_translate_element {
+            display: none !important;
+            visibility: hidden !important;
+            position: absolute !important;
+            top: -9999px !important;
+            left: -9999px !important;
+            width: 0 !important;
+            height: 0 !important;
+        }
+    </style>
+
 </head>
 <body class="bg-[#F6F2F9] text-[#3D0E35] font-sans antialiased selection:bg-[#E3D2EC] selection:text-[#3D0E35] min-h-screen flex flex-col justify-between">
 
@@ -1152,11 +1186,11 @@
             const btnEn = document.getElementById('btn-en');
             if (btnEs && btnEn) {
                 if (lang === 'en') {
-                    btnEn.className = "px-2.5 py-0.5 rounded-none font-bold bg-[#D6248A] text-white flex items-center gap-1 transition shadow-xs";
-                    btnEs.className = "px-2.5 py-0.5 rounded-none font-bold text-[#3D0E35] hover:text-[#D6248A] flex items-center gap-1 transition";
+                    btnEn.className = "px-2.5 py-0.5 sm:py-1 rounded-full font-bold bg-[#3D0E35] text-white flex items-center gap-1 transition shadow-xs cursor-pointer";
+                    btnEs.className = "px-2.5 py-0.5 sm:py-1 rounded-full font-bold text-[#3D0E35] hover:text-[#D6248A] flex items-center gap-1 transition cursor-pointer";
                 } else {
-                    btnEs.className = "px-2.5 py-0.5 rounded-none font-bold bg-[#D6248A] text-white flex items-center gap-1 transition shadow-xs";
-                    btnEn.className = "px-2.5 py-0.5 rounded-none font-bold text-[#3D0E35] hover:text-[#D6248A] flex items-center gap-1 transition";
+                    btnEs.className = "px-2.5 py-0.5 sm:py-1 rounded-full font-bold bg-[#3D0E35] text-white flex items-center gap-1 transition shadow-xs cursor-pointer";
+                    btnEn.className = "px-2.5 py-0.5 sm:py-1 rounded-full font-bold text-[#3D0E35] hover:text-[#D6248A] flex items-center gap-1 transition cursor-pointer";
                 }
             }
 
@@ -1166,8 +1200,30 @@
                 if (txt) el.innerHTML = txt;
             });
 
+            // Trigger Google Translate engine for full page translation
+            const targetPair = (lang === 'en') ? '/es/en' : '/es/es';
+            const setCookie = (val) => {
+                document.cookie = "googtrans=" + val + "; path=/";
+                const host = window.location.hostname;
+                if (host) {
+                    document.cookie = "googtrans=" + val + "; path=/; domain=" + host;
+                    document.cookie = "googtrans=" + val + "; path=/; domain=." + host;
+                }
+            };
+
+            const select = document.querySelector('.goog-te-combo');
+            if (select) {
+                if (select.value !== lang) {
+                    select.value = lang;
+                    select.dispatchEvent(new Event('change'));
+                }
+                setCookie(targetPair);
+            } else {
+                setCookie(targetPair);
+            }
+
             // Re-render topic data with language preference
-            if (currentTopicData) {
+            if (typeof currentTopicData !== 'undefined' && currentTopicData && typeof renderTopicData === 'function') {
                 renderTopicData(currentTopicData);
             }
         }
@@ -1181,6 +1237,9 @@
             
             currentTopicData = INLINE_DATA[topicKey] || INLINE_DATA['finanzas'];
             renderTopicData(currentTopicData);
+
+            const savedLang = localStorage.getItem('preferredLang') || 'es';
+            switchLanguage(savedLang);
         });
 
         function renderTopicData(data) {
@@ -1621,6 +1680,20 @@ Tema: ${topicTitle}`)}`;
         }
     </script>
 
+
+
+    <!-- GOOGLE TRANSLATE ENGINE & AUTO-SWITCHER -->
+    <div id="google_translate_element" style="display:none !important;"></div>
+    <script type="text/javascript">
+        function googleTranslateElementInit() {
+            new google.translate.TranslateElement({
+                pageLanguage: 'es',
+                includedLanguages: 'en,es',
+                autoDisplay: false
+            }, 'google_translate_element');
+        }
+    </script>
+    <script type="text/javascript" src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
 
 </body>
 </html>
