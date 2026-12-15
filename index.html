@@ -2576,9 +2576,12 @@
                             <label class="block text-xs font-bold text-[#3D0E35] mb-1" data-es="Mensaje o Detalles del Evento" data-en="Message or Event Details" data-nl="Bericht of Event Details">Mensaje o Detalles del Evento</label>
                             <textarea id="foto-mensaje" name="mensaje" rows="4" required placeholder="Fecha aproximada, lugar, duración o preguntas que tengas..." class="w-full px-4 py-2.5 rounded-xl border border-[#E3D2EC] focus:border-[#0F172A] focus:outline-none text-xs"></textarea>
                         </div>
-                        <button type="submit" class="w-full bg-[#F1F5F9] hover:bg-[#D6248A]/10 font-extrabold py-3 rounded-xl transition text-xs shadow-md flex items-center justify-center gap-2">
-                            <i class="fa-solid fa-camera text-[#3D0E35]"></i> <span data-es="Enviar Consulta Fotográfica" data-en="Send Photography Inquiry" data-nl="Verstuur Fotografie Aanvraag">Enviar Consulta Fotográfica</span>
+                                                <button type="submit" class="w-full bg-[#25D366] hover:bg-[#128C7E] text-white font-extrabold py-3.5 rounded-xl transition text-xs shadow-md flex items-center justify-center gap-2 text-center">
+                            <i class="fa-brands fa-whatsapp text-lg"></i> <i class="fa-solid fa-envelope text-sm"></i> <span data-es="Enviar Consulta por Correo y WhatsApp" data-en="Send Inquiry via Email & WhatsApp" data-nl="Aanvraag via e-mail & WhatsApp">Enviar Consulta por Correo y WhatsApp</span>
                         </button>
+                        <p class="text-[11px] text-center text-[#3D0E35]/80 font-medium mt-2 flex items-center justify-center gap-1.5">
+                            <i class="fa-solid fa-shield-halved text-[#D6248A]"></i> <span data-es="Se enviará una copia a tu correo y se abrirá WhatsApp automáticamente." data-en="A copy will be sent to your email and WhatsApp will open automatically." data-nl="Er wordt una kopie naar je e-mail gestuurd en WhatsApp wordt automatisch geopend.">Se enviará una copia a tu correo y se abrirá WhatsApp automáticamente.</span>
+                        </p>
                     </form>
                 </div>
 
@@ -3312,10 +3315,24 @@
 
             if (btn) {
                 btn.disabled = true;
-                btn.innerHTML = '<i class="fa-solid fa-spinner fa-spin"></i> <span>Enviando por Correo y WhatsApp...</span>';
+                btn.innerHTML = '<i class="fa-solid fa-spinner fa-spin text-white"></i> <span>Enviando por Correo y abriendo WhatsApp...</span>';
             }
 
-            // 1. Envío automático por correo a través de Web3Forms
+            // Preparar mensaje de WhatsApp
+            const waPhone = '31684179466';
+            const waText = encodeURIComponent(
+                `Hola Fari, deseo consultar sobre un servicio de *${servicio}*:\n\n` +
+                `👤 *Nombre:* ${name}\n` +
+                `📧 *Correo:* ${email}\n` +
+                `📌 *Servicio:* ${servicio}\n` +
+                `💬 *Mensaje:* ${mensaje}`
+            );
+            const waUrl = `https://wa.me/${waPhone}?text=${waText}`;
+
+            // 1. Abrir WhatsApp inmediatamente en la interacción directa del usuario
+            const waWindow = window.open(waUrl, '_blank');
+
+            // 2. Envío automático por correo a través de Web3Forms
             const payload = {
                 access_key: '8b05baf2-a609-4de9-bbd3-46bd522174a8',
                 subject: `Nueva Consulta de ${servicio} de ${name} - Faride Alomía`,
@@ -3323,10 +3340,7 @@
                 email: email,
                 servicio: servicio,
                 mensaje: mensaje,
-                message: `Nombre: ${name}
-Correo: ${email}
-Servicio: ${servicio}
-Mensaje: ${mensaje}`
+                message: `Nombre: ${name}\nCorreo: ${email}\nServicio: ${servicio}\nMensaje: ${mensaje}`
             };
 
             try {
@@ -3342,37 +3356,19 @@ Mensaje: ${mensaje}`
                 console.error('Error enviando correo por Web3Forms:', err);
             }
 
-            // 2. Construcción y apertura de WhatsApp
-            const waPhone = '31684179466';
-            const waText = encodeURIComponent(
-                `Hola Fari, deseo consultar sobre un servicio de *${servicio}*:
-
-` +
-                `👤 *Nombre:* ${name}
-` +
-                `📧 *Correo:* ${email}
-` +
-                `📌 *Servicio:* ${servicio}
-` +
-                `💬 *Mensaje:* ${mensaje}`
-            );
-            const waUrl = `https://wa.me/${waPhone}?text=${waText}`;
-
-            if (btn) {
-                btn.innerHTML = '<i class="fa-solid fa-check"></i> <span>¡Enviado! Redirigiendo a WhatsApp...</span>';
+            if (!waWindow || waWindow.closed || typeof waWindow.closed === 'undefined') {
+                window.location.href = waUrl;
             }
 
-            setTimeout(() => {
-                window.open(waUrl, '_blank');
-                if (form && form.reset) form.reset();
-                if (btn) {
-                    btn.disabled = false;
-                    btn.innerHTML = originalText;
-                }
-            }, 800);
+            if (form && form.reset) form.reset();
+            if (btn) {
+                btn.disabled = false;
+                btn.innerHTML = originalText;
+            }
 
             return false;
         }
+    
     </script>
     <!-- MODAL DETALLES DE PROGRAMAS DE MENTORÍA -->
     <div id="mentoria-details-modal" class="fixed inset-0 z-50 bg-[#3D0E35]/85 hidden items-center justify-center p-4 backdrop-blur-sm" onclick="closeMentoriaDetailsModal()">
