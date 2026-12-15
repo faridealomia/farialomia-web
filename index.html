@@ -2835,6 +2835,7 @@
             } else {
                 const fallback = document.getElementById('sec-inicio');
                 if (fallback) fallback.classList.add('active');
+                sectionId = 'inicio';
             }
 
             const navLinks = document.querySelectorAll('.nav-link');
@@ -2845,13 +2846,36 @@
                 activeNav.classList.add('active');
             }
 
-            if (window.location.hash !== '#' + sectionId) {
-                try {
-                    history.pushState(null, null, '#' + sectionId);
-                } catch(e) {}
+            // Sync URL hash with current section
+            if (sectionId === 'inicio') {
+                if (window.location.hash) {
+                    try {
+                        history.pushState(null, null, window.location.pathname + window.location.search);
+                    } catch(e) {}
+                }
+            } else {
+                if (window.location.hash !== '#' + sectionId) {
+                    try {
+                        history.pushState(null, null, '#' + sectionId);
+                    } catch(e) {}
+                }
             }
             window.scrollTo({ top: 0, behavior: 'smooth' });
         }
+
+        function initHashRoute() {
+            let hash = window.location.hash.replace('#', '');
+            if (!hash || hash === 'inicio') {
+                showSection('inicio');
+            } else if (['acerca', 'musica', 'portafolio', 'mentoring', 'recursos', 'contacto'].includes(hash)) {
+                showSection(hash);
+            } else {
+                showSection('inicio');
+            }
+        }
+
+        document.addEventListener('DOMContentLoaded', initHashRoute);
+        window.addEventListener('hashchange', initHashRoute);
 
         function toggleMobileMenu() {
             const mobileMenu = document.getElementById('mobile-menu');
