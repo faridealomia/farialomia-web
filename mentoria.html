@@ -1724,6 +1724,7 @@
             const summary = (currentLang === 'en' && p.resumen_en) ? p.resumen_en : p.resumen;
             const app = (currentLang === 'en' && p.aplicacion_en) ? p.aplicacion_en : p.aplicacion;
             const points = (currentLang === 'en' && p.puntosClave_en) ? p.puntosClave_en : p.puntosClave;
+            const fullText = (currentLang === 'en' && p.pasajeTextoCompleto_en) ? p.pasajeTextoCompleto_en : (p.pasajeTextoCompleto || p.textoCompleto || p.resumen);
 
             const modal = document.getElementById('parable-modal');
             if (!modal) return;
@@ -1733,6 +1734,16 @@
 
             const pasajeEl = document.getElementById('pm-pasaje');
             if (pasajeEl) pasajeEl.innerText = p.pasaje || '';
+
+            const citaEl = document.getElementById('pm-texto-cita');
+            if (citaEl) citaEl.innerText = p.pasaje || '';
+
+            const fullTextEl = document.getElementById('pm-texto-completo');
+            const fullTextSec = document.getElementById('pm-texto-completo-sec');
+            if (fullTextEl) {
+                fullTextEl.innerText = `"${fullText}"`;
+                if (fullTextSec) fullTextSec.classList.remove('hidden');
+            }
 
             const resumenEl = document.getElementById('pm-resumen');
             if (resumenEl) resumenEl.innerText = summary || p.resumen || '';
@@ -1936,23 +1947,37 @@
     </script>
 
 
-    <!-- 1. MODAL DE PARÁBOLA / ENSEÑANZA COMPLETA -->
+        <!-- 1. MODAL DE PARÁBOLA / ENSEÑANZA COMPLETA -->
     <div id="parable-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 sm:p-6 bg-[#3D0E35]/80 backdrop-blur-md overflow-y-auto">
-        <div class="relative w-full max-w-3xl bg-white border-2 border-[#E3D2EC] rounded-3xl p-6 sm:p-8 shadow-2xl space-y-6 my-auto max-h-[90vh] overflow-y-auto">
+        <div class="relative w-full max-w-3xl bg-white border-2 border-[#E3D2EC] rounded-3xl p-6 sm:p-8 shadow-2xl space-y-6 my-auto max-h-[92vh] overflow-y-auto">
             <!-- Botón Cerrar -->
-            <button onclick="closeParableModal()" class="absolute top-4 right-4 sm:top-6 sm:right-6 w-10 h-10 rounded-full bg-[#F6F0F8] text-[#3D0E35] hover:bg-[#3D0E35] hover:text-white transition flex items-center justify-center font-bold text-lg cursor-pointer border border-[#E3D2EC] z-10">
+            <button onclick="closeParableModal()" class="absolute top-4 right-4 sm:top-6 sm:right-6 w-10 h-10 rounded-full bg-[#F6F0F8] text-[#3D0E35] hover:bg-[#3D0E35] hover:text-white transition flex items-center justify-center font-bold text-lg cursor-pointer border border-[#E3D2EC] z-10 shadow-xs">
                 ✕
             </button>
             
             <!-- Encabezado y Título -->
             <div class="space-y-2 pr-10">
                 <span id="pm-badge" class="inline-block text-[11px] uppercase font-black tracking-widest text-[#D6248A] bg-[#D6248A]/10 px-3.5 py-1 rounded-full">
-                    ENSEÑANZA COMPLETA
+                    ENSEÑANZA Y PASAJE BÍBLICO COMPLETO
                 </span>
                 <h3 id="pm-title" class="font-serif font-black text-2xl sm:text-3xl text-[#3D0E35] leading-tight"></h3>
                 <div class="inline-flex items-center gap-2 text-xs sm:text-sm font-bold text-[#3D0E35] bg-[#F6F0F8] px-4 py-1.5 rounded-full border border-[#E3D2EC]">
                     <i class="fa-solid fa-book-bible text-[#D6248A]"></i>
                     <span id="pm-pasaje"></span>
+                </div>
+            </div>
+
+            <!-- 📜 TEXTO BÍBLICO COMPLETO (VERSÍCULO / SCRIPTURE) -->
+            <div id="pm-texto-completo-sec" class="space-y-2">
+                <div class="flex items-center justify-between">
+                    <h4 class="text-xs font-black uppercase tracking-wider text-[#D6248A] flex items-center gap-1.5">
+                        <i class="fa-solid fa-scroll"></i>
+                        <span data-es="📜 PASAJE BÍBLICO COMPLETO" data-en="📜 FULL BIBLICAL PASSAGE">📜 PASAJE BÍBLICO COMPLETO</span>
+                    </h4>
+                    <span id="pm-texto-cita" class="text-[11px] font-black text-[#3D0E35]/70 bg-[#E3D2EC]/50 px-3 py-0.5 rounded-full"></span>
+                </div>
+                <div class="bg-gradient-to-r from-[#F6F0F8] via-[#FFF8F3] to-[#F6F0F8] p-5 sm:p-6 rounded-2xl border-2 border-[#E3D2EC] shadow-inner space-y-2">
+                    <blockquote id="pm-texto-completo" class="font-serif italic text-base sm:text-lg font-bold text-[#3D0E35] leading-relaxed"></blockquote>
                 </div>
             </div>
 
