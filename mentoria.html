@@ -2510,6 +2510,47 @@
           }
 };
 
+        function getDailyIndex(total) {
+            if (!total || total === 0) return 0;
+            const now = new Date();
+            const start = new Date(now.getFullYear(), 0, 0);
+            const diff = now - start;
+            const oneDay = 1000 * 60 * 60 * 24;
+            const dayOfYear = Math.floor(diff / oneDay);
+            return dayOfYear % total;
+        }
+
+        function switchTopicKey(topicKey) {
+            if (!INLINE_DATA[topicKey]) topicKey = 'finanzas';
+            currentTopicKey = topicKey;
+
+            // Highlight active category pill
+            document.querySelectorAll('.topic-nav-btn').forEach(btn => {
+                btn.className = 'topic-nav-btn text-xs font-extrabold px-3.5 py-1.5 rounded-full transition bg-[#F6F2F9] text-[#3D0E35] hover:bg-[#E3D2EC] shrink-0 cursor-pointer';
+            });
+            const activeBtn = document.getElementById('topic-nav-' + topicKey);
+            if (activeBtn) {
+                activeBtn.className = 'topic-nav-btn text-xs font-extrabold px-3.5 py-1.5 rounded-full transition bg-[#3D0E35] text-white shadow-xs shrink-0 cursor-pointer';
+            }
+
+            currentTopicData = INLINE_DATA[topicKey];
+            renderTopicData(currentTopicData);
+        }
+
+        function switchSubTab(subtabKey) {
+            document.querySelectorAll('.subtab-btn').forEach(btn => {
+                btn.className = 'subtab-btn flex items-center justify-center gap-1.5 text-[11px] min-[380px]:text-xs sm:text-sm font-extrabold px-2 py-2.5 sm:px-5 sm:py-2.5 rounded-full border transition bg-white text-[#3D0E35] border-[#E3D2EC] hover:border-[#3D0E35] w-full sm:w-auto text-center cursor-pointer';
+            });
+            const activeSubBtn = document.getElementById('tab-btn-' + subtabKey);
+            if (activeSubBtn) {
+                activeSubBtn.className = 'subtab-btn flex items-center justify-center gap-1.5 text-[11px] min-[380px]:text-xs sm:text-sm font-black px-2 py-2.5 sm:px-5 sm:py-2.5 rounded-full border transition bg-[#3D0E35] text-white border-[#3D0E35] shadow-xs w-full sm:w-auto text-center cursor-pointer';
+            }
+
+            document.querySelectorAll('.tab-pane').forEach(pane => pane.classList.add('hidden'));
+            const activePane = document.getElementById('subtab-content-' + subtabKey);
+            if (activePane) activePane.classList.remove('hidden');
+        }
+
         function renderTopicData(data) {
             if (!data) return;
 
@@ -2866,14 +2907,13 @@
             const topicKey = urlParams.get('tema') || 'finanzas';
             switchTopicKey(topicKey);
             switchLanguage(currentLang);
+        });
 
         document.addEventListener('keydown', (e) => {
             if (e.key === 'Escape') {
                 closeParableModal();
                 closeVerseImageModal();
             }
-        });
-    
         });
     </script>
 
