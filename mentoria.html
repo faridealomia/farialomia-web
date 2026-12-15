@@ -1976,7 +1976,7 @@
         function shareVerseWhatsApp() {
             const txt = document.getElementById('modal-verse-text').innerText;
             const cite = document.getElementById('modal-verse-cite').innerText;
-            const msg = encodeURIComponent(`${txt} ${cite}\n\nDescubierto en Aplica Bien Mentoría: https://aplicabien.com`);
+            const msg = encodeURIComponent(`${txt} ${cite}\n\nDescubierto en Aplica Bien Mentoría: https://farialomia.site`);
             window.open(`https://wa.me/?text=${msg}`, '_blank');
         }
 
@@ -2004,7 +2004,7 @@
 
             // Header text
             ctx.fillStyle = '#FFB0DC';
-            ctx.font = '900 30px sans-serif';
+            ctx.font = '900 20px sans-serif';
             ctx.textAlign = 'center';
             ctx.fillText('APLICA BIEN • MENTORÍA Y FE', 540, 180);
 
@@ -2043,11 +2043,11 @@
             // Footer
             ctx.fillStyle = 'rgba(255, 255, 255, 0.6)';
             ctx.font = '600 24px sans-serif';
-            ctx.fillText('www.aplicabien.com', 540, 960);
+            ctx.fillText('www.farialomia.site', 540, 960);
 
             // Download
             const link = document.createElement('a');
-            link.download = `Versiculo_AplicaBien_${Date.now()}.png`;
+            link.download = `Versiculo_FariAlomia_${Date.now()}.png`;
             link.href = canvas.toDataURL('image/png');
             link.click();
         }
@@ -2198,13 +2198,13 @@
 
             <!-- Tarjeta Previsualización -->
             <div id="verse-card-preview" class="bg-gradient-to-br from-[#3D0E35] via-[#5C1853] to-[#28092B] text-white p-7 sm:p-8 rounded-3xl shadow-xl space-y-4 border-2 border-[#E3D2EC]/30 relative overflow-hidden text-center">
-                <div class="text-[10px] uppercase font-black tracking-widest text-[#FFB0DC] opacity-80">
+                <div class="text-[8px] sm:text-[9px] uppercase font-black tracking-widest text-[#FFB0DC] opacity-75">
                     APLICA BIEN • MENTORÍA Y FE
                 </div>
                 <p id="modal-verse-text" class="font-serif font-bold text-lg sm:text-xl leading-relaxed text-white drop-shadow-xs"></p>
                 <cite id="modal-verse-cite" class="block font-sans font-bold text-xs sm:text-sm text-[#FFB0DC] not-italic"></cite>
                 <div class="pt-2 text-[9px] font-semibold text-white/50 tracking-wider">
-                    www.aplicabien.com
+                    www.farialomia.site
                 </div>
             </div>
 
