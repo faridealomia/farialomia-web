@@ -3124,9 +3124,10 @@
         }
 
         const CURATED_APLICA_BIEN_VIDEOS = [
-            { id: 'C457N_66WJk', title: 'Identidad y Propósito: Por qué necesitas a Dios para avanzar' },
-            { id: '_ubLq0uU4VE', title: 'No Te Rindas Solo Cambia Esto y Serás Bendecido' },
-            { id: 'C457N_66WJk', title: 'El RETO DE EVANGELIZAR correctamente | DEN HAAG | evangelismo 001' }
+            { id: 'C457N_66WJk', title: 'EL RETO DE EVANGELIZAR CORRECTAMENTE | DEN HAAG' },
+            { id: 'RalWniLRYh8', title: 'LA INCREÍBLE HISTORIA DE NICKY CRUZ' },
+            { id: '_ubLq0uU4VE', title: 'NO TE RINDAS SOLO CAMBIA ESTO Y SERÁS BENDECIDO' },
+            { id: 'h9eDBf7z2so', title: 'IDENTIDAD Y PROPÓSITO: POR QUÉ NECESITAS A DIOS PARA AVANZAR' }
         ];
 
         async function loadAplicaBienVideos(channelId) {
@@ -3779,55 +3780,170 @@ Enviado desde farialomia.site`);
 
 
 <script>
-async function loadLatestAplicaBienVideos() {
-  try {
-    const res = await fetch('https://api.rss2json.com/v1/api.json?rss_url=https://www.youtube.com/feeds/videos.xml?channel_id=UCCohSQDvrctyKhkzFdT6Jwg');
-    if (!res.ok) return;
-    const data = await res.json();
-    if (!data || !data.items || !data.items.length) return;
-    
-    // Filtrar shorts
-    const longVideos = data.items.filter(item => {
-      const isShort = item.link.includes('/shorts/') || item.title.includes('#shorts') || item.title.includes('#motivation');
-      return !isShort;
-    });
-    
-    if (longVideos.length > 0) {
-      const container = document.getElementById('aplicabien-video-carousel');
-      if (!container) return;
-      
-      let html = '';
-      longVideos.slice(0, 6).forEach(v => {
-        const vidId = v.guid.replace('yt:video:', '');
-        const cleanTitle = v.title.split('|')[0].replace(/#.*/g, '').trim();
-        const thumb = v.thumbnail || `https://img.youtube.com/vi/${vidId}/hqdefault.jpg`;
-        
-        html += `
-          <div class="group cursor-pointer flex flex-col space-y-2.5 flex-shrink-0 w-[250px] sm:w-[300px] snap-start transition-all duration-300" onclick="playInlineVideo(this.querySelector('.aspect-video'), '${vidId}', event)">
-              <div class="aspect-video w-full bg-black/40 rounded-2xl overflow-hidden relative shadow-lg group-hover:shadow-2xl group-hover:scale-[1.02] transition duration-300">
-                  <img src="${thumb}" onerror="this.onerror=null;this.src='https://img.youtube.com/vi/${vidId}/mqdefault.jpg'" alt="${cleanTitle}" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" loading="lazy">
-                  <div class="absolute inset-0 bg-black/30 group-hover:bg-black/20 transition flex items-center justify-center">
-                      <div class="w-12 h-12 bg-white text-[#FF7A00] group-hover:bg-[#3D0E35] group-hover:text-white rounded-full flex items-center justify-center shadow-2xl group-hover:scale-110 transition duration-300">
-                          <i class="fa-solid fa-play ml-0.5 text-sm"></i>
-                      </div>
-                  </div>
-              </div>
-              <div class="space-y-1">
-                  <h4 class="text-xs sm:text-sm font-extrabold text-white line-clamp-1 leading-snug group-hover:text-yellow-300 transition">${cleanTitle}</h4>
-                  <p class="text-[10px] font-extrabold uppercase tracking-wider text-white/80 flex items-center gap-1 font-sans">
-                      <i class="fa-brands fa-youtube text-xs text-white"></i> <span>Aplica Bien • Reproducir ▶</span>
-                  </p>
-              </div>
-          </div>
-        `;
-      });
-      container.innerHTML = html;
+function renderInicioABCard(v) {
+  const thumb = v.thumb || `https://img.youtube.com/vi/${v.id}/hqdefault.jpg`;
+  return `
+    <div class="group cursor-pointer flex flex-col space-y-2 flex-shrink-0 w-[280px] sm:w-[320px] snap-start" onclick="playInlineVideo(this.querySelector('.aspect-video'), '${v.id}', event)">
+        <div class="aspect-video w-full bg-black/30 rounded-2xl sm:rounded-3xl overflow-hidden relative shadow-md group-hover:shadow-2xl transition-all duration-300 border border-white/20">
+            <img src="${thumb}" onerror="this.onerror=null;this.src='https://img.youtube.com/vi/${v.id}/mqdefault.jpg'" alt="${v.title}" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" loading="lazy">
+            <div class="absolute inset-0 bg-black/30 group-hover:bg-black/50 transition flex items-center justify-center">
+                <div class="w-10 h-10 sm:w-12 sm:h-12 bg-white text-[#3D0E35] group-hover:bg-[#F38333] group-hover:text-[#3D0E35] rounded-full flex items-center justify-center shadow-xl group-hover:scale-110 transition">
+                    <i class="fa-solid fa-play ml-0.5 text-xs sm:text-base"></i>
+                </div>
+            </div>
+        </div>
+        <div class="px-0.5">
+            <h4 class="text-xs sm:text-sm font-black uppercase tracking-tight text-white line-clamp-1 group-hover:text-[#F38333] transition-colors">${v.title}</h4>
+            <p class="text-[10px] sm:text-xs font-bold uppercase tracking-wider text-[#F38333]">Reproducir directamente aquí ▶</p>
+        </div>
+    </div>
+  `;
+}
+
+function renderMentoringABCard(v) {
+  const thumb = v.thumb || `https://img.youtube.com/vi/${v.id}/hqdefault.jpg`;
+  return `
+    <div class="group cursor-pointer flex flex-col space-y-2.5 flex-shrink-0 w-[250px] sm:w-[300px] snap-start transition-all duration-300" onclick="playInlineVideo(this.querySelector('.aspect-video'), '${v.id}', event)">
+        <div class="aspect-video w-full bg-black/40 rounded-2xl overflow-hidden relative shadow-lg group-hover:shadow-2xl group-hover:scale-[1.02] transition duration-300">
+            <img src="${thumb}" onerror="this.onerror=null;this.src='https://img.youtube.com/vi/${v.id}/mqdefault.jpg'" alt="${v.title}" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" loading="lazy">
+            <div class="absolute inset-0 bg-black/30 group-hover:bg-black/20 transition flex items-center justify-center">
+                <div class="w-12 h-12 bg-white text-[#FF7A00] group-hover:bg-[#3D0E35] group-hover:text-white rounded-full flex items-center justify-center shadow-2xl group-hover:scale-110 transition duration-300">
+                    <i class="fa-solid fa-play ml-0.5 text-sm"></i>
+                </div>
+            </div>
+        </div>
+        <div class="space-y-1">
+            <h4 class="text-xs sm:text-sm font-extrabold text-white line-clamp-1 leading-snug group-hover:text-yellow-300 transition">${v.title}</h4>
+            <p class="text-[10px] font-extrabold uppercase tracking-wider text-white/80 flex items-center gap-1 font-sans">
+                <i class="fa-brands fa-youtube text-xs text-white"></i> <span>Aplica Bien • Reproducir ▶</span>
+            </p>
+        </div>
+    </div>
+  `;
+}
+
+function updateAllAplicaBienCarousels(videos) {
+  const fallback = [
+    { id: 'C457N_66WJk', title: 'EL RETO DE EVANGELIZAR CORRECTAMENTE | DEN HAAG' },
+    { id: 'RalWniLRYh8', title: 'LA INCREÍBLE HISTORIA DE NICKY CRUZ' },
+    { id: '_ubLq0uU4VE', title: 'NO TE RINDAS SOLO CAMBIA ESTO Y SERÁS BENDECIDO' },
+    { id: 'h9eDBf7z2so', title: 'IDENTIDAD Y PROPÓSITO: POR QUÉ NECESITAS A DIOS PARA AVANZAR' }
+  ];
+
+  if (!videos || !videos.length) videos = fallback;
+
+  // Deduplicate by ID
+  const seen = new Set();
+  const uniqueList = [];
+  for (const v of videos) {
+    if (v.id && !seen.has(v.id)) {
+      seen.add(v.id);
+      uniqueList.push(v);
     }
-  } catch (err) {
-    console.log('Error fetching Aplica Bien RSS feed:', err);
+  }
+
+  const list = uniqueList.length ? uniqueList.slice(0, 6) : fallback;
+
+  const inicioContainer = document.getElementById('inicio-aplicabien-carousel');
+  if (inicioContainer) {
+    inicioContainer.innerHTML = list.map(v => renderInicioABCard(v)).join('');
+  }
+
+  const mentoringContainer = document.getElementById('aplicabien-video-carousel') || document.getElementById('mentoring-ab-carousel');
+  if (mentoringContainer) {
+    mentoringContainer.innerHTML = list.map(v => renderMentoringABCard(v)).join('');
   }
 }
+
+async function loadLatestAplicaBienVideos() {
+  const channelId = 'UCCohSQDvrctyKhkzFdT6Jwg';
+  const rssFeedUrl = `https://www.youtube.com/feeds/videos.xml?channel_id=${channelId}`;
+  let videos = null;
+
+  // Strategy 1: rss2json
+  try {
+    const res = await fetch(`https://api.rss2json.com/v1/api.json?rss_url=${encodeURIComponent(rssFeedUrl)}&_t=${Date.now()}`);
+    if (res.ok) {
+      const data = await res.json();
+      if (data && data.status === 'ok' && Array.isArray(data.items) && data.items.length > 0) {
+        videos = data.items.map(item => {
+          const link = item.link || '';
+          const guid = item.guid || '';
+          let id = '';
+          if (link.includes('v=')) id = link.split('v=')[1].split('&')[0];
+          else if (guid.includes('yt:video:')) id = guid.replace('yt:video:', '');
+          return {
+            id: id,
+            title: (item.title || '').split('|')[0].replace(/#.*/g, '').trim(),
+            link: link,
+            thumb: item.thumbnail || (id ? `https://img.youtube.com/vi/${id}/hqdefault.jpg` : '')
+          };
+        }).filter(v => v.id && !v.link.includes('/shorts/') && !v.title.toLowerCase().includes('#shorts'));
+      }
+    }
+  } catch (e) {}
+
+  // Strategy 2: AllOrigins proxy
+  if (!videos || !videos.length) {
+    try {
+      const res = await fetch(`https://api.allorigins.win/get?url=${encodeURIComponent(rssFeedUrl + '&_t=' + Date.now())}`);
+      if (res.ok) {
+        const data = await res.json();
+        if (data && data.contents) {
+          const parser = new DOMParser();
+          const xml = parser.parseFromString(data.contents, 'text/xml');
+          const entries = Array.from(xml.querySelectorAll('entry'));
+          if (entries.length > 0) {
+            videos = entries.map(entry => {
+              const videoId = entry.querySelector('videoId')?.textContent || entry.querySelector('id')?.textContent?.replace('yt:video:', '') || '';
+              const title = entry.querySelector('title')?.textContent || '';
+              const link = entry.querySelector('link')?.getAttribute('href') || '';
+              return {
+                id: videoId,
+                title: title.split('|')[0].replace(/#.*/g, '').trim(),
+                link: link,
+                thumb: videoId ? `https://img.youtube.com/vi/${videoId}/hqdefault.jpg` : ''
+              };
+            }).filter(v => v.id && !v.link.includes('/shorts/') && !v.title.toLowerCase().includes('#shorts'));
+          }
+        }
+      }
+    } catch (e) {}
+  }
+
+  // Strategy 3: CorsProxy
+  if (!videos || !videos.length) {
+    try {
+      const res = await fetch(`https://corsproxy.io/?${encodeURIComponent(rssFeedUrl)}`);
+      if (res.ok) {
+        const xmlText = await res.text();
+        const parser = new DOMParser();
+        const xml = parser.parseFromString(xmlText, 'text/xml');
+        const entries = Array.from(xml.querySelectorAll('entry'));
+        if (entries.length > 0) {
+          videos = entries.map(entry => {
+            const videoId = entry.querySelector('videoId')?.textContent || entry.querySelector('id')?.textContent?.replace('yt:video:', '') || '';
+            const title = entry.querySelector('title')?.textContent || '';
+            const link = entry.querySelector('link')?.getAttribute('href') || '';
+            return {
+              id: videoId,
+              title: title.split('|')[0].replace(/#.*/g, '').trim(),
+              link: link,
+              thumb: videoId ? `https://img.youtube.com/vi/${videoId}/hqdefault.jpg` : ''
+            };
+          }).filter(v => v.id && !v.link.includes('/shorts/') && !v.title.toLowerCase().includes('#shorts'));
+        }
+      }
+    } catch (e) {}
+  }
+
+  updateAllAplicaBienCarousels(videos);
+}
+
 document.addEventListener('DOMContentLoaded', loadLatestAplicaBienVideos);
+document.addEventListener('visibilitychange', () => {
+  if (document.visibilityState === 'visible') loadLatestAplicaBienVideos();
+});
 </script>
 
 </body>
