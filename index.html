@@ -370,7 +370,7 @@
                 </button>
 
                 <!-- BOTÓN MENÚ MÓVIL -->
-                <button id="menu-btn" class="lg:hidden text-white text-2xl focus:outline-none ml-2">
+                <button id="menu-btn" onclick="toggleMobileMenu()" aria-label="Abrir menú" class="lg:hidden text-white text-2xl focus:outline-none ml-2 p-1.5 cursor-pointer hover:text-[#F38333] transition">
                     <i class="fa-solid fa-bars"></i>
                 </button>
             </div>
@@ -1688,7 +1688,7 @@
                                 </p>
                             </div>
                             
-                            <form onsubmit="handleSendReflection(event)" class="space-y-3">
+                            <form id="form-mentoria" onsubmit="handleSendReflection(event)" class="space-y-3">
                                 <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
                                     <input type="text" id="reflection-name" placeholder="Tu Nombre (Opcional)" class="w-full bg-white border border-[#E3D2EC] rounded-xl px-4 py-2.5 text-xs text-[#3D0E35] font-medium focus:outline-none focus:border-[#3D0E35]">
                                     <input type="email" id="reflection-email" placeholder="Tu Correo Electrónico" required class="w-full bg-white border border-[#E3D2EC] rounded-xl px-4 py-2.5 text-xs text-[#3D0E35] font-medium focus:outline-none focus:border-[#3D0E35]">
@@ -2896,6 +2896,16 @@
         function toggleMobileMenu() {
             const mobileMenu = document.getElementById('mobile-menu');
             if (mobileMenu) mobileMenu.classList.toggle('hidden');
+        }
+
+        function showPortfolioSubView(viewKey) {
+            const allSubviews = document.querySelectorAll('.portfolio-subview');
+            allSubviews.forEach(el => el.classList.add('hidden'));
+            const target = document.getElementById('subsec-portfolio-' + viewKey);
+            if (target) {
+                target.classList.remove('hidden');
+                target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            }
         }
 
         // DESPLAZAMIENTO SUAVE DE CAROUSEL
