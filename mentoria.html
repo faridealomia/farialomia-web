@@ -1825,48 +1825,50 @@ const INLINE_DATA = {
                 document.getElementById('key-verse-cite').innerText = `— ${data.versiculoDestacado.cita}`;
             }
 
-            // 1. RENDER PARÁBOLAS Y ENSEÑANZAS
+            // 1. RENDER PARÁBOLAS Y ENSEÑANZAS (CON DESPLIEGUE EN PANTALLA COMPLETA)
             const parabolasContainer = document.getElementById('parabolas-container');
             const parabolas = data.parabolas || [];
             if (parabolas.length > 0) {
                 parabolasContainer.innerHTML = parabolas.map((p, idx) => `
-                    <div class="bg-white border-2 border-[#E3D2EC] hover:border-[#3D0E35] rounded-3xl p-5 sm:p-6 shadow-sm hover:shadow-md transition space-y-4 my-4">
+                    <div onclick="openParableModal(${idx})" class="bg-white border-2 border-[#E3D2EC] hover:border-[#3D0E35] rounded-3xl p-5 sm:p-6 shadow-xs hover:shadow-lg transition space-y-4 my-4 cursor-pointer group">
                         <div class="flex flex-col md:flex-row items-stretch gap-6">
                             <!-- LEFT SIDE: IMAGE -->
                             ${p.imagen ? `
                                 <div class="relative w-full md:w-64 h-48 sm:h-56 shrink-0 rounded-2xl overflow-hidden bg-[#3D0E35]/5 border border-[#E3D2EC] shadow-inner">
-                                    <img src="${p.imagen}" alt="${escapeHtml(p.titulo)}" class="w-full h-full object-cover">
+                                    <img src="${p.imagen}" alt="${escapeHtml(p.titulo)}" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
                                 </div>
                             ` : ''}
 
                             <!-- RIGHT SIDE: DETAILS -->
                             <div class="flex-1 flex flex-col justify-between space-y-4">
                                 <div class="space-y-3">
-                                    <div class="flex items-center gap-2">
-                                        <span class="text-[10px] font-black text-[#D6248A] bg-[#E3D2EC]/60 px-2.5 py-0.5 rounded-md uppercase font-sans italic font-serif">Enseñanza #${idx + 1}</span>
+                                    <div class="flex items-center justify-between gap-2">
+                                        <span class="text-[10px] font-black text-[#D6248A] bg-[#E3D2EC]/60 px-2.5 py-0.5 rounded-md uppercase font-sans">Enseñanza #${idx + 1}</span>
+                                        <span class="text-xs font-black text-[#3D0E35] group-hover:text-[#D6248A] transition flex items-center gap-1.5">
+                                            <span>Ver Pantalla Completa</span>
+                                            <i class="fa-solid fa-expand text-[10px]"></i>
+                                        </span>
                                     </div>
 
-                                    <h4 class="font-sans font-black text-[#3D0E35] text-lg sm:text-xl leading-snug">${escapeHtml(p.titulo)}</h4>
+                                    <h4 class="font-sans font-black text-[#3D0E35] text-lg sm:text-xl leading-snug group-hover:text-[#D6248A] transition">${escapeHtml(p.titulo)}</h4>
                                     
-                                    <!-- BOTÓN DESPLEGABLE LEER PASAJE (CON CITA PERSISTENTE Y UN SOLO ÍCONO DE LIBRO) -->
-                                    ${p.pasajeTextoCompleto ? `
-                                        <div>
-                                            <button type="button" onclick="toggleParableFullText(${idx})" id="parable-btn-${idx}" data-pasaje="${escapeHtml(p.pasaje || '')}" class="inline-flex items-center gap-2 text-xs font-extrabold text-[#3D0E35] hover:text-[#D6248A] transition bg-[#F6F2F9] hover:bg-[#E3D2EC] px-4 py-2 rounded-xl border border-[#E3D2EC] shadow-xs cursor-pointer font-sans">
-                                                <span class="font-sans">📖 Leer pasaje bíblico <em class="italic font-serif">(${escapeHtml(p.pasaje)})</em> ↓</span>
-                                            </button>
-                                            <div id="parable-full-${idx}" class="hidden mt-3 border-l-4 border-[#3D0E35] p-3.5 rounded-r-2xl bg-[#F6F2F9] text-xs sm:text-sm text-[#220722] font-sans font-medium leading-relaxed shadow-inner">
-                                                "${escapeHtml(p.pasajeTextoCompleto)}"
-                                            </div>
-                                        </div>
+                                    ${p.pasaje ? `
+                                        <p class="text-xs font-extrabold text-[#3D0E35]/80 flex items-center gap-1.5 pt-0.5">
+                                            <i class="fa-solid fa-book-open text-[#D6248A]"></i>
+                                            <span>Pasaje: ${escapeHtml(p.pasaje)}</span>
+                                        </p>
                                     ` : ''}
                                 </div>
 
-                                <!-- APLICACIÓN PRÁCTICA PILL & TEXT -->
-                                <div class="pt-3 border-t border-[#E3D2EC]/80 space-y-2">
-                                    <span class="inline-flex items-center gap-1.5 bg-[#FF7A00]/15 text-[#FF7A00] border border-[#FF7A00]/30 px-3.5 py-1 rounded-full text-xs font-black uppercase tracking-wider font-sans">
-                                        💡 Aplicación Práctica
-                                    </span>
-                                    <p class="font-sans font-medium text-xs sm:text-sm text-[#3D0E35] leading-relaxed">${escapeHtml(p.aplicacion)}</p>
+                                <!-- APLICACIÓN PRÁCTICA PILL & BOTÓN ABRIR MODAL -->
+                                <div class="pt-3 border-t border-[#E3D2EC]/80 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3">
+                                    <p class="font-sans font-medium text-xs sm:text-sm text-[#3D0E35]/90 line-clamp-2 leading-relaxed flex-1">
+                                        💡 ${escapeHtml(p.aplicacion)}
+                                    </p>
+                                    <button type="button" onclick="event.stopPropagation(); openParableModal(${idx})" class="w-full sm:w-auto shrink-0 px-4 py-2 text-xs font-extrabold text-white bg-[#3D0E35] hover:bg-[#D6248A] rounded-xl transition shadow-xs flex items-center justify-center gap-2 cursor-pointer">
+                                        <i class="fa-solid fa-book-open-reader"></i>
+                                        <span>Leer Enseñanza Completa ➔</span>
+                                    </button>
                                 </div>
                             </div>
                         </div>
@@ -1952,6 +1954,48 @@ const INLINE_DATA = {
                     pane.classList.add('hidden');
                 }
             });
+        }
+
+                function openParableModal(idx) {
+            if (!currentTopicData || !currentTopicData.parabolas || !currentTopicData.parabolas[idx]) return;
+            const p = currentTopicData.parabolas[idx];
+
+            document.getElementById('parable-modal-badge').innerText = `Enseñanza #${idx + 1}`;
+            document.getElementById('parable-modal-title').innerText = p.titulo || '';
+
+            const imgContainer = document.getElementById('parable-modal-img-container');
+            const imgEl = document.getElementById('parable-modal-img');
+            if (p.imagen) {
+                imgEl.src = p.imagen;
+                imgContainer.classList.remove('hidden');
+            } else {
+                imgContainer.classList.add('hidden');
+            }
+
+            document.getElementById('parable-modal-pasaje-cite').innerText = p.pasaje ? `Pasaje Bíblico (${p.pasaje})` : 'Pasaje Bíblico';
+            document.getElementById('parable-modal-pasaje-text').innerText = p.pasajeTextoCompleto ? `"${p.pasajeTextoCompleto}"` : '';
+            document.getElementById('parable-modal-aplicacion').innerText = p.aplicacion || '';
+
+            const waText = encodeURIComponent(`*${p.titulo}*
+
+📖 _${p.pasaje}_: "${p.pasajeTextoCompleto}"
+
+💡 *Aplicación Práctica:* ${p.aplicacion}
+
+(Vía farialomia.site)`);
+            document.getElementById('parable-modal-wa-btn').href = `https://api.whatsapp.com/send?text=${waText}`;
+
+            const modal = document.getElementById('parable-modal');
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeParableModal() {
+            const modal = document.getElementById('parable-modal');
+            modal.classList.remove('flex');
+            modal.classList.add('hidden');
+            document.body.style.overflow = '';
         }
 
         function toggleParableFullText(idx) {
@@ -2291,5 +2335,64 @@ Tema: ${topicTitle}`)}`;
     </script>
 
 
+    <!-- MODAL LECTOR DE ENSEÑANZA / PARÁBOLA EN PANTALLA COMPLETA -->
+    <div id="parable-modal" class="fixed inset-0 z-50 bg-[#250821]/95 backdrop-blur-xl overflow-y-auto hidden flex-col items-center justify-start p-3 sm:p-6 transition-all duration-300">
+        <div class="max-w-3xl w-full bg-white rounded-3xl p-5 sm:p-8 shadow-2xl space-y-6 text-[#220722] relative my-auto border border-[#E3D2EC]">
+            <!-- BARRA SUPERIOR DE CIERRE -->
+            <div class="flex items-center justify-between border-b border-[#E3D2EC] pb-4">
+                <span id="parable-modal-badge" class="text-xs font-black text-[#D6248A] bg-[#E3D2EC]/60 px-3.5 py-1 rounded-full uppercase tracking-wider font-sans">
+                    Enseñanza
+                </span>
+                <button type="button" onclick="closeParableModal()" title="Cerrar lectura" class="w-10 h-10 rounded-full bg-[#F6F2F9] hover:bg-[#E3D2EC] text-[#3D0E35] font-black text-lg transition flex items-center justify-center border border-[#E3D2EC] cursor-pointer shadow-xs">
+                    ✕
+                </button>
+            </div>
+
+            <!-- IMAGEN CABECERA (OPCIONAL) -->
+            <div id="parable-modal-img-container" class="relative w-full h-56 sm:h-72 rounded-2xl overflow-hidden bg-[#3D0E35]/5 border border-[#E3D2EC] shadow-md hidden">
+                <img id="parable-modal-img" src="" alt="Enseñanza" class="w-full h-full object-cover">
+            </div>
+
+            <!-- TÍTULO PRINCIPAL -->
+            <h2 id="parable-modal-title" class="font-sans font-black text-xl sm:text-3xl text-[#3D0E35] leading-tight">
+                --
+            </h2>
+
+            <!-- PASAJE BÍBLICO COMPLETO -->
+            <div id="parable-modal-pasaje-box" class="space-y-3 bg-[#F6F0F8] p-5 sm:p-7 rounded-2xl border-l-4 border-[#3D0E35] border-y border-r border-[#E5D7EE] shadow-inner">
+                <div class="flex items-center gap-2">
+                    <i class="fa-solid fa-book-bible text-[#3D0E35] text-lg"></i>
+                    <span id="parable-modal-pasaje-cite" class="font-sans font-extrabold text-sm sm:text-base text-[#3D0E35]">
+                        --
+                    </span>
+                </div>
+                <p id="parable-modal-pasaje-text" class="font-sans font-medium text-sm sm:text-base text-[#220722] leading-relaxed italic">
+                    --
+                </p>
+            </div>
+
+            <!-- APLICACIÓN PRÁCTICA -->
+            <div class="space-y-2 bg-[#FAF4EE] p-5 sm:p-6 rounded-2xl border-l-4 border-[#C98A2C] border-y border-r border-[#F3E3D3]">
+                <span class="inline-flex items-center gap-1.5 text-xs font-black uppercase tracking-wider text-[#C98A2C] font-sans">
+                    💡 Aplicación Práctica
+                </span>
+                <p id="parable-modal-aplicacion" class="font-sans font-medium text-sm sm:text-base text-[#3D0E35] leading-relaxed">
+                    --
+                </p>
+            </div>
+
+            <!-- PIE DE ACCIONES -->
+            <div class="pt-4 border-t border-[#E3D2EC] flex flex-col sm:flex-row items-center justify-between gap-3">
+                <a id="parable-modal-wa-btn" href="#" target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto px-5 py-2.5 text-xs font-extrabold text-[#25D366] hover:text-white bg-[#E8F8EE] hover:bg-[#25D366] rounded-full border border-[#25D366]/30 transition flex items-center justify-center gap-2 shadow-xs">
+                    <i class="fa-brands fa-whatsapp text-sm"></i>
+                    <span>Compartir por WhatsApp</span>
+                </a>
+                <button type="button" onclick="closeParableModal()" class="w-full sm:w-auto px-6 py-2.5 text-xs font-extrabold text-white bg-[#3D0E35] hover:bg-[#D6248A] rounded-full transition shadow-md flex items-center justify-center gap-2 cursor-pointer">
+                    <span>Cerrar Lectura</span>
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+            </div>
+        </div>
+    </div>
 </body>
 </html>
