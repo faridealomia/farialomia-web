@@ -61,7 +61,7 @@
         .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
     </style>
 </head>
-<body class="bg-[#F6F2F9] text-[#3D0E35] font-sans antialiased selection:bg-[#E3D2EC] selection:text-[#3D0E35] min-h-screen flex flex-col justify-between">
+<body class="bg-[#F6F2F9] text-[#3D0E35] font-sans antialiased selection:bg-[#E3D2EC] selection:text-[#3D0E35] min-h-screen flex flex-col justify-between overflow-x-hidden">
 
     <div>
         <!-- NAVBAR LIMPIA -->
@@ -190,8 +190,8 @@
                     <!-- Inyectado dinámicamente -->
                 </div>
 
-                <!-- GRID DE VERSÍCULOS -->
-                <div id="verses-grid" class="flex flex-col space-y-4 max-w-3xl mx-auto w-full">
+                <!-- GRID DE VERSÍCULOS EN BANDAS SECCIONALES A PANTALLA COMPLETA -->
+                <div id="verses-grid" class="flex flex-col w-full">
                     <!-- Inyectado dinámicamente -->
                 </div>
             </div>
@@ -1819,15 +1819,17 @@
                     const cardBtn = currentLang === 'en' ? '📷 Create Card' : '📷 Crear Tarjeta';
                     
                     return `
-                    <div class="${c.bg} border-2 ${c.border} rounded-3xl p-5 sm:p-6 shadow-xs hover:shadow-md transition space-y-3.5 relative">
-                        <div class="flex items-center justify-between">
-                            <span class="text-[10px] font-black uppercase tracking-widest ${c.badgeBg} ${c.badgeText} px-3 py-1 rounded-full">${v.categoria}</span>
-                            <button onclick="openVerseImageModal('${escapeJs(vText)}', '${escapeJs(v.cita)}')" class="text-xs font-bold text-[#3D0E35] bg-white hover:bg-[#3D0E35] hover:text-white px-3 py-1.5 rounded-full border border-[#E3D2EC] transition shadow-2xs flex items-center gap-1.5 cursor-pointer">
-                                <span>${cardBtn}</span>
-                            </button>
+                    <div class="w-screen relative left-1/2 right-1/2 -ml-[50vw] -mr-[50vw] ${c.bg} border-t border-b ${c.border} transition py-7 sm:py-9 my-0">
+                        <div class="max-w-4xl mx-auto px-4 sm:px-8 space-y-3.5">
+                            <div class="flex items-center justify-between gap-3">
+                                <span class="text-[10px] sm:text-xs font-black uppercase tracking-widest ${c.badgeBg} ${c.badgeText} px-3.5 py-1 rounded-full">${v.categoria}</span>
+                                <button onclick="openVerseImageModal('${escapeJs(vText)}', '${escapeJs(v.cita)}')" class="text-xs font-bold text-[#3D0E35] bg-white hover:bg-[#3D0E35] hover:text-white px-3.5 py-1.5 rounded-full border border-[#E3D2EC] transition shadow-xs flex items-center gap-1.5 cursor-pointer">
+                                    <span>${cardBtn}</span>
+                                </button>
+                            </div>
+                            <p class="font-sans font-medium text-base sm:text-lg text-[#3D0E35] leading-relaxed">"${vText}"</p>
+                            <cite class="block text-xs sm:text-sm font-black font-serif italic ${c.citeText} text-right">— ${v.cita}</cite>
                         </div>
-                        <p class="font-sans font-medium text-sm sm:text-base text-[#3D0E35] leading-relaxed">"${vText}"</p>
-                        <cite class="block text-xs font-black font-serif italic ${c.citeText} text-right">— ${v.cita}</cite>
                     </div>
                 `}).join('');
             }
