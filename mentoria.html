@@ -64,30 +64,30 @@
 <body class="bg-[#F6F2F9] text-[#3D0E35] font-sans antialiased selection:bg-[#E3D2EC] selection:text-[#3D0E35] min-h-screen flex flex-col justify-between overflow-x-hidden">
 
     <div>
-        <!-- NAVBAR LIMPIA -->
-        <header class="sticky top-0 z-50 bg-[#F6F2F9]/95 backdrop-blur-md border-b border-[#E3D2EC]">
+        <!-- NAVBAR LIMPIA - MORADO OSCURO -->
+        <header class="sticky top-0 z-50 bg-[#3D0E35] border-b border-white/10 shadow-md text-white">
             <div class="max-w-5xl mx-auto px-3 sm:px-6 h-14 sm:h-16 flex items-center justify-between gap-2">
                 <div class="flex items-center gap-2">
-                    <a href="./" class="inline-flex items-center gap-1.5 text-xs font-extrabold text-[#3D0E35] hover:text-[#D6248A] transition bg-white/90 hover:bg-white px-3 py-1.5 rounded-full border border-[#E3D2EC] shadow-xs">
-                        <i class="fa-solid fa-house text-[11px]"></i>
+                    <a href="./" class="inline-flex items-center gap-1.5 text-xs font-extrabold text-white hover:text-[#E3D2EC] transition bg-white/10 hover:bg-white/20 px-3 py-1.5 rounded-full border border-white/20 shadow-xs">
+                        <i class="fa-solid fa-house text-[11px] text-[#E3D2EC]"></i>
                         <span data-es="Inicio" data-en="Home">Inicio</span>
                     </a>
-                    <a href="./#mentoring" class="inline-flex items-center gap-1.5 text-xs font-extrabold text-[#3D0E35] hover:text-[#D6248A] transition bg-white/90 hover:bg-white px-3 py-1.5 rounded-full border border-[#E3D2EC] shadow-xs">
-                        <i class="fa-solid fa-arrow-left text-[11px]"></i>
+                    <a href="./#mentoring" class="inline-flex items-center gap-1.5 text-xs font-extrabold text-white hover:text-[#E3D2EC] transition bg-white/10 hover:bg-white/20 px-3 py-1.5 rounded-full border border-white/20 shadow-xs">
+                        <i class="fa-solid fa-arrow-left text-[11px] text-[#E3D2EC]"></i>
                         <span class="hidden sm:inline" data-es="Sección Mentoría" data-en="Mentoring Section">Sección Mentoría</span>
                         <span class="sm:hidden" data-es="Mentoría" data-en="Mentoring">Mentoría</span>
                     </a>
                 </div>
                 <div class="flex items-center gap-2 sm:gap-3">
-                    <span class="text-xs font-black tracking-wider uppercase text-[#3D0E35]/60 hidden md:inline">
+                    <span class="text-xs font-black tracking-wider uppercase text-[#E3D2EC] hidden md:inline">
                         <span data-es="FARI ALOMÍA • Mentoría & Fe" data-en="FARI ALOMÍA • Mentoring & Faith">FARI ALOMÍA • Mentoría & Fe</span>
                     </span>
                     <!-- TRADUCCIÓN EN EL MENÚ (ES / EN) -->
-                    <div class="flex items-center bg-[#E3D2EC]/60 p-0.5 sm:p-1 rounded-full text-xs font-black border border-[#E3D2EC]">
-                        <button id="btn-es" type="button" onclick="switchLanguage('es')" class="px-2.5 py-0.5 sm:py-1 rounded-full font-bold bg-[#3D0E35] text-white transition shadow-xs flex items-center gap-1">
+                    <div class="flex items-center bg-white/10 p-0.5 sm:p-1 rounded-full text-xs font-black border border-white/20">
+                        <button id="btn-es" type="button" onclick="switchLanguage('es')" class="px-2.5 py-0.5 sm:py-1 rounded-full font-bold bg-[#D6248A] text-white transition shadow-xs flex items-center gap-1">
                             <span>🇪🇸</span> <span class="text-[11px]">ES</span>
                         </button>
-                        <button id="btn-en" type="button" onclick="switchLanguage('en')" class="px-2.5 py-0.5 sm:py-1 rounded-full font-bold text-[#3D0E35] hover:text-[#D6248A] transition flex items-center gap-1">
+                        <button id="btn-en" type="button" onclick="switchLanguage('en')" class="px-2.5 py-0.5 sm:py-1 rounded-full font-bold text-white/80 hover:text-white transition flex items-center gap-1">
                             <span>🇬🇧</span> <span class="text-[11px]">EN</span>
                         </button>
                     </div>
@@ -3523,11 +3523,11 @@
             const btnEn = document.getElementById('btn-en');
             if (btnEs && btnEn) {
                 if (lang === 'en') {
-                    btnEn.className = "px-2.5 py-0.5 sm:py-1 rounded-full font-bold bg-[#3D0E35] text-white flex items-center gap-1 transition shadow-xs cursor-pointer";
-                    btnEs.className = "px-2.5 py-0.5 sm:py-1 rounded-full font-bold text-[#3D0E35] hover:text-[#D6248A] flex items-center gap-1 transition cursor-pointer";
+                    btnEn.className = "px-2.5 py-0.5 sm:py-1 rounded-full font-bold bg-[#D6248A] text-white flex items-center gap-1 transition shadow-xs cursor-pointer";
+                    btnEs.className = "px-2.5 py-0.5 sm:py-1 rounded-full font-bold text-white/80 hover:text-white flex items-center gap-1 transition cursor-pointer";
                 } else {
-                    btnEs.className = "px-2.5 py-0.5 sm:py-1 rounded-full font-bold bg-[#3D0E35] text-white flex items-center gap-1 transition shadow-xs cursor-pointer";
-                    btnEn.className = "px-2.5 py-0.5 sm:py-1 rounded-full font-bold text-[#3D0E35] hover:text-[#D6248A] flex items-center gap-1 transition cursor-pointer";
+                    btnEs.className = "px-2.5 py-0.5 sm:py-1 rounded-full font-bold bg-[#D6248A] text-white flex items-center gap-1 transition shadow-xs cursor-pointer";
+                    btnEn.className = "px-2.5 py-0.5 sm:py-1 rounded-full font-bold text-white/80 hover:text-white flex items-center gap-1 transition cursor-pointer";
                 }
             }
 
