@@ -1529,9 +1529,12 @@
                     </div>
 
                     <!-- CITA BÍBLICA DENTRO DEL CONTENEDOR NARANJA -->
-                    <blockquote class="text-xs sm:text-sm italic font-medium text-white bg-white/15 backdrop-blur-md p-4 sm:p-5 rounded-2xl border border-white/30 flex items-start gap-3 max-w-full shadow-xl">
-                        <span class="text-base shrink-0">📌</span>
-                        <span><strong class="font-black font-sans not-italic text-white">"Pon en manos del Señor tus obras, y tus proyectos se cumplirán."</strong> — Proverbios 16:3</span>
+                    <blockquote class="text-xs sm:text-sm font-medium text-white bg-[#3D0E35] p-4 sm:p-5 rounded-2xl border-2 border-[#FF9E2C] flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3.5 max-w-full shadow-2xl transition-transform hover:scale-[1.01]">
+                        <div class="flex items-center gap-3">
+                            <span class="text-lg shrink-0 p-2 bg-[#FF9E2C]/20 rounded-xl border border-[#FF9E2C]/40">📌</span>
+                            <span class="leading-relaxed"><strong class="font-black font-sans not-italic text-white text-sm sm:text-base">"Pon en manos del Señor tus obras, y tus proyectos se cumplirán."</strong></span>
+                        </div>
+                        <span class="shrink-0 font-black not-italic text-[#FF9E2C] text-xs sm:text-sm bg-[#FF9E2C]/15 px-3.5 py-1 rounded-full border border-[#FF9E2C]/40 shadow-xs self-end sm:self-auto">— Proverbios 16:3</span>
                     </blockquote>
                 </div>
 
@@ -1729,214 +1732,97 @@
 
                                         </div>
 
-                    <!-- LOS 5 PROGRAMAS DETALLADOS DE MENTORÍA -->
-                    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-                        <!-- PROGRAMA 1 -->
-                        <div class="bg-white border-2 border-[#E3D2EC] hover:border-[#3D0E35] rounded-3xl p-6 flex flex-col justify-between space-y-4 shadow-xs hover:shadow-xl transition-all">
-                            <div class="space-y-3">
-                                <div class="flex items-center justify-between">
-                                    <span class="text-[10px] uppercase font-black tracking-widest text-[#D6248A] bg-[#D6248A]/10 px-3 py-1 rounded-full">Programa 1</span>
-                                    <i class="fa-solid fa-list-check text-[#3D0E35] text-base"></i>
-                                </div>
-                                <h4 class="font-serif font-black text-[#3D0E35] text-base sm:text-lg">1. De la Intención a la Acción</h4>
-                                <p class="text-xs text-[#3D0E35]/85 font-medium leading-relaxed">Administración de Hábitos & Vida. Desarrolla sistemas de disciplina, organización semanal y hábitos con valores éticos.</p>
-                                
-                                <div class="bg-[#F6F0F8] p-3.5 rounded-2xl border border-[#E3D2EC] space-y-1.5 text-[11px] font-bold text-[#3D0E35]">
-                                    <p class="text-[10px] font-black uppercase text-[#D6248A] tracking-wider">Lo que lograrás:</p>
-                                    <p>✓ Diagnóstico de tiempo y hábitos.</p>
-                                    <p>✓ Sistema de organización semanal.</p>
-                                    <p>✓ Vencer procrastinación constante.</p>
-                                </div>
+                                    <!-- LOS 3 PROGRAMAS PRINCIPALES DE MENTORÍA -->
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6 sm:gap-8">
+                    <!-- PROGRAMA 1: DE LA INTENCIÓN A LA ACCIÓN (UNIFICADO) -->
+                    <div class="bg-white border-2 border-[#E3D2EC] hover:border-[#3D0E35] rounded-3xl p-6 flex flex-col justify-between space-y-5 shadow-xs hover:shadow-xl transition-all">
+                        <div class="space-y-3.5">
+                            <div class="flex items-center justify-between">
+                                <span class="text-[10px] uppercase font-black tracking-widest text-[#D6248A] bg-[#D6248A]/10 px-3 py-1 rounded-full">Programa 1</span>
+                                <i class="fa-solid fa-list-check text-[#3D0E35] text-lg"></i>
                             </div>
-                            <div class="space-y-2 pt-2">
-                                <a href="https://wa.me/31684179466?text=Hola%20Fari,%20deseo%20solicitar%20informaci%C3%B3n%20sobre%20el%20Programa%201:%20De%20la%20Intenci%C3%B3n%20a%20la%20Acci%C3%B3n" target="_blank" class="w-full bg-[#25D366] hover:bg-[#128C7E] text-white font-black text-xs py-3 rounded-2xl transition text-center flex items-center justify-center gap-2 shadow-sm">
-                                    <i class="fa-brands fa-whatsapp text-sm"></i>
-                                    <span>Solicitar Info por WhatsApp</span>
-                                </a>
-                                <button type="button" onclick="openMentoriaDetailsModal(1)" class="w-full bg-[#F6F2F9] hover:bg-[#E3D2EC] text-[#3D0E35] font-black text-xs py-2 rounded-xl transition text-center block shadow-2xs">
-                                    🔍 Ver Qué Incluye
-                                </button>
+                            <h4 class="font-serif font-black text-[#3D0E35] text-lg sm:text-xl leading-snug">1. De la Intención a la Acción</h4>
+                            <p class="text-xs text-[#3D0E35]/85 font-medium leading-relaxed">(Hábitos, Gestión del Tiempo & Finanzas). Desarrolla sistemas de disciplina, organización semanal, gestión del tiempo y orden financiero con valores éticos.</p>
+                            
+                            <div class="bg-[#F6F0F8] p-4 rounded-2xl border border-[#E3D2EC] space-y-2 text-[11px] font-bold text-[#3D0E35]">
+                                <p class="text-[10px] font-black uppercase text-[#D6248A] tracking-wider">Lo que lograrás:</p>
+                                <p>✓ Diagnóstico de tiempo, hábitos y finanzas.</p>
+                                <p>✓ Sistema de organización semanal y priorización.</p>
+                                <p>✓ Plan de orden financiero y hábitos sostenibles.</p>
                             </div>
                         </div>
-
-                        <!-- PROGRAMA 2: GESTIÓN DEL TIEMPO -->
-                        <div class="bg-white border-2 border-[#E3D2EC] hover:border-[#3D0E35] rounded-3xl p-6 flex flex-col justify-between space-y-4 shadow-xs hover:shadow-xl transition-all">
-                            <div class="space-y-3">
-                                <div class="flex items-center justify-between">
-                                    <span class="text-[10px] uppercase font-black tracking-widest text-[#D6248A] bg-[#D6248A]/10 px-3 py-1 rounded-full">Programa 2</span>
-                                    <i class="fa-solid fa-clock text-[#3D0E35] text-base"></i>
-                                </div>
-                                <h4 class="font-serif font-black text-[#3D0E35] text-base sm:text-lg">2. Gestión del Tiempo</h4>
-                                <p class="text-xs text-[#3D0E35]/85 font-medium leading-relaxed">Estrategia & Productividad Consciente. Planifica tu semana, establece prioridades frente a la prisa y organiza tu agenda.</p>
-                                
-                                <div class="bg-[#F6F0F8] p-3.5 rounded-2xl border border-[#E3D2EC] space-y-1.5 text-[11px] font-bold text-[#3D0E35]">
-                                    <p class="text-[10px] font-black uppercase text-[#D6248A] tracking-wider">Lo que lograrás:</p>
-                                    <p>✓ Matriz de prioridades y enfoque.</p>
-                                    <p>✓ Planificación semanal efectiva.</p>
-                                    <p>✓ Eliminación de ladrones de tiempo.</p>
-                                </div>
-                            </div>
-                            <div class="space-y-2 pt-2">
-                                <a href="https://wa.me/31684179466?text=Hola%20Fari,%20deseo%20solicitar%20informaci%C3%B3n%20sobre%20el%20Programa%202:%20Gesti%C3%B3n%20del%20Tiempo" target="_blank" class="w-full bg-[#25D366] hover:bg-[#128C7E] text-white font-black text-xs py-3 rounded-2xl transition text-center flex items-center justify-center gap-2 shadow-sm">
-                                    <i class="fa-brands fa-whatsapp text-sm"></i>
-                                    <span>Solicitar Info por WhatsApp</span>
-                                </a>
-                                <button type="button" onclick="openMentoriaDetailsModal(2)" class="w-full bg-[#F6F2F9] hover:bg-[#E3D2EC] text-[#3D0E35] font-black text-xs py-2 rounded-xl transition text-center block shadow-2xs">
-                                    🔍 Ver Qué Incluye
-                                </button>
-                            </div>
-                        </div>
-
-                        <!-- PROGRAMA 3: FINANZAS -->
-                        <div class="bg-white border-2 border-[#E3D2EC] hover:border-[#3D0E35] rounded-3xl p-6 flex flex-col justify-between space-y-4 shadow-xs hover:shadow-xl transition-all">
-                            <div class="space-y-3">
-                                <div class="flex items-center justify-between">
-                                    <span class="text-[10px] uppercase font-black tracking-widest text-[#D6248A] bg-[#D6248A]/10 px-3 py-1 rounded-full">Programa 3</span>
-                                    <i class="fa-solid fa-coins text-[#3D0E35] text-base"></i>
-                                </div>
-                                <h4 class="font-serif font-black text-[#3D0E35] text-base sm:text-lg">3. Finanzas</h4>
-                                <p class="text-xs text-[#3D0E35]/85 font-medium leading-relaxed">Mayordomía & Economía Bíblica. Principios de administración financiera, presupuesto consciente, ahorro y deudas.</p>
-                                
-                                <div class="bg-[#F6F0F8] p-3.5 rounded-2xl border border-[#E3D2EC] space-y-1.5 text-[11px] font-bold text-[#3D0E35]">
-                                    <p class="text-[10px] font-black uppercase text-[#D6248A] tracking-wider">Lo que lograrás:</p>
-                                    <p>✓ Presupuesto y control de gastos.</p>
-                                    <p>✓ Estrategia de salida de deudas.</p>
-                                    <p>✓ Principios bíblicos de mayordomía.</p>
-                                </div>
-                            </div>
-                            <div class="space-y-2 pt-2">
-                                <a href="https://wa.me/31684179466?text=Hola%20Fari,%20deseo%20solicitar%20informaci%C3%B3n%20sobre%20el%20Programa%203:%20Finanzas" target="_blank" class="w-full bg-[#25D366] hover:bg-[#128C7E] text-white font-black text-xs py-3 rounded-2xl transition text-center flex items-center justify-center gap-2 shadow-sm">
-                                    <i class="fa-brands fa-whatsapp text-sm"></i>
-                                    <span>Solicitar Info por WhatsApp</span>
-                                </a>
-                                <button type="button" onclick="openMentoriaDetailsModal(3)" class="w-full bg-[#F6F2F9] hover:bg-[#E3D2EC] text-[#3D0E35] font-black text-xs py-2 rounded-xl transition text-center block shadow-2xs">
-                                    🔍 Ver Qué Incluye
-                                </button>
-                            </div>
-                        </div>
-
-                        <!-- PROGRAMA 4: APLÍCALO EN TU SUEÑO -->
-                        <div class="bg-white border-2 border-[#FF7A00] rounded-3xl p-6 flex flex-col justify-between space-y-4 shadow-md hover:shadow-xl transition-all relative overflow-hidden">
-                            <div class="absolute top-0 right-0 bg-[#FF7A00] text-white text-[9px] font-black px-3 py-1 rounded-bl-xl uppercase tracking-wider">
-                                ★ Recomendado
-                            </div>
-                            <div class="space-y-3">
-                                <div class="flex items-center justify-between">
-                                    <span class="text-[10px] uppercase font-black tracking-widest text-[#FF7A00] bg-[#FF7A00]/10 px-3 py-1 rounded-full">Programa 4</span>
-                                    <i class="fa-solid fa-rocket text-[#FF7A00] text-base"></i>
-                                </div>
-                                <h4 class="font-serif font-black text-[#3D0E35] text-base sm:text-lg">4. Aplícalo en tu Sueño</h4>
-                                <p class="text-xs text-[#3D0E35]/85 font-medium leading-relaxed">Entrenamiento Intensivo de 7 Días. Sprint para estructurar tu negocio, proyecto o canal con ética y visión bíblica.</p>
-                                
-                                <div class="bg-[#FAF4EE] p-3.5 rounded-2xl border border-[#FF7A00]/30 space-y-1.5 text-[11px] font-bold text-[#3D0E35]">
-                                    <p class="text-[10px] font-black uppercase text-[#FF7A00] tracking-wider">Lo que lograrás:</p>
-                                    <p>✓ Estructuración de modelo de negocio.</p>
-                                    <p>✓ Plan de acción de 7 días paso a paso.</p>
-                                    <p>✓ Propuesta de valor e identidad.</p>
-                                </div>
-                            </div>
-                            <div class="space-y-2 pt-2">
-                                <a href="https://wa.me/31684179466?text=Hola%20Fari,%20deseo%20solicitar%20informaci%C3%B3n%20sobre%20el%20Programa%204:%20Apl%C3%ADcalo%20en%20tu%20Sue%C3%B1o" target="_blank" class="w-full bg-[#25D366] hover:bg-[#128C7E] text-white font-black text-xs py-3 rounded-2xl transition text-center flex items-center justify-center gap-2 shadow-sm">
-                                    <i class="fa-brands fa-whatsapp text-sm"></i>
-                                    <span>Solicitar Info por WhatsApp</span>
-                                </a>
-                                <button type="button" onclick="openMentoriaDetailsModal(4)" class="w-full bg-[#FF7A00] hover:bg-[#3D0E35] text-white font-black text-xs py-2 rounded-xl transition text-center block shadow-2xs">
-                                    🔍 Ver Qué Incluye
-                                </button>
-                            </div>
-                        </div>
-
-                        <!-- PROGRAMA 5: PLAN PERSONALIZADO -->
-                        <div class="bg-white border-2 border-[#D6248A] rounded-3xl p-6 flex flex-col justify-between space-y-4 shadow-md hover:shadow-xl transition-all relative overflow-hidden">
-                            <div class="absolute top-0 right-0 bg-[#D6248A] text-white text-[9px] font-black px-3 py-1 rounded-bl-xl uppercase tracking-wider">
-                                ✨ A Medida
-                            </div>
-                            <div class="space-y-3">
-                                <div class="flex items-center justify-between">
-                                    <span class="text-[10px] uppercase font-black tracking-widest text-[#D6248A] bg-[#D6248A]/10 px-3 py-1 rounded-full">Programa 5</span>
-                                    <i class="fa-solid fa-user-gear text-[#D6248A] text-base"></i>
-                                </div>
-                                <h4 class="font-serif font-black text-[#3D0E35] text-base sm:text-lg">5. Plan Personalizado</h4>
-                                <p class="text-xs text-[#3D0E35]/85 font-medium leading-relaxed">Acompañamiento 1 a 1 A Medida. Diagnóstico a medida y hoja de ruta exclusiva adaptada a tus metas personales o profesionales.</p>
-                                
-                                <div class="bg-[#FAF0F5] p-3.5 rounded-2xl border border-[#D6248A]/30 space-y-1.5 text-[11px] font-bold text-[#3D0E35]">
-                                    <p class="text-[10px] font-black uppercase text-[#D6248A] tracking-wider">Lo que lograrás:</p>
-                                    <p>✓ Sesión 1 a 1 de diagnóstico profundo.</p>
-                                    <p>✓ Hoja de ruta exclusiva personalizada.</p>
-                                    <p>✓ Seguimiento directo y mentoría adaptada.</p>
-                                </div>
-                            </div>
-                            <div class="space-y-2 pt-2">
-                                <a href="https://wa.me/31684179466?text=Hola%20Fari,%20deseo%20solicitar%20informaci%C3%B3n%20sobre%20el%20Programa%205:%20Plan%20Personalizado" target="_blank" class="w-full bg-[#25D366] hover:bg-[#128C7E] text-white font-black text-xs py-3 rounded-2xl transition text-center flex items-center justify-center gap-2 shadow-sm">
-                                    <i class="fa-brands fa-whatsapp text-sm"></i>
-                                    <span>Solicitar Info por WhatsApp</span>
-                                </a>
-                                <button type="button" onclick="openMentoriaDetailsModal(5)" class="w-full bg-[#D6248A] hover:bg-[#3D0E35] text-white font-black text-xs py-2 rounded-xl transition text-center block shadow-2xs">
-                                    🔍 Ver Qué Incluye
-                                </button>
-                            </div>
+                        <div class="space-y-2 pt-2">
+                            <a href="https://wa.me/31684179466?text=Hola%20Fari,%20deseo%20solicitar%20informaci%C3%B3n%20sobre%20el%20Programa%201:%20De%20la%20Intenci%C3%B3n%20a%20la%20Acci%C3%B3n" target="_blank" class="w-full bg-[#25D366] hover:bg-[#128C7E] text-white font-black text-xs py-3 rounded-2xl transition text-center flex items-center justify-center gap-2 shadow-sm">
+                                <i class="fa-brands fa-whatsapp text-base"></i>
+                                <span>Solicitar Info por WhatsApp</span>
+                            </a>
+                            <button type="button" onclick="openMentoriaDetailsModal(1)" class="w-full bg-[#F6F2F9] hover:bg-[#E3D2EC] text-[#3D0E35] font-black text-xs py-2.5 rounded-xl transition text-center block shadow-2xs cursor-pointer">
+                                🔍 Ver Qué Incluye
+                            </button>
                         </div>
                     </div>
 
-                <!-- 5. RESTO DE RECURSOS Y CONTACTO -->
-                <div id="form-mentoria" class="bg-white border-2 border-[#E3D2EC] rounded-3xl p-6 sm:p-8 space-y-6 pt-6 border-t border-[#E3D2EC] shadow-sm">
-                    <div>
-                        <h3 class="text-xl font-serif font-black text-[#3D0E35]">Contacto General de Mentoría</h3>
-                        <p class="text-xs text-[#3D0E35]/80 font-bold mt-1">¿Tienes preguntas sobre los programas o agendas? Envíanos un mensaje directo.</p>
+                    <!-- PROGRAMA 2: APLÍCALO EN TU SUEÑO (RECOMENDADO) -->
+                    <div class="bg-white border-2 border-[#FF7A00] rounded-3xl p-6 flex flex-col justify-between space-y-5 shadow-md hover:shadow-2xl transition-all relative overflow-hidden">
+                        <div class="absolute -top-3 right-6 bg-gradient-to-r from-[#FF7A00] to-[#FF9E2C] text-white text-[10px] uppercase font-black px-3.5 py-1 rounded-full shadow-md tracking-wider">
+                            ★ Recomendado
+                        </div>
+                        <div class="space-y-3.5 pt-1">
+                            <div class="flex items-center justify-between">
+                                <span class="text-[10px] uppercase font-black tracking-widest text-[#FF7A00] bg-[#FF7A00]/10 px-3 py-1 rounded-full">Programa 2</span>
+                                <i class="fa-solid fa-rocket text-[#FF7A00] text-lg"></i>
+                            </div>
+                            <h4 class="font-serif font-black text-[#3D0E35] text-lg sm:text-xl leading-snug">2. Aplícalo en tu Sueño</h4>
+                            <p class="text-xs text-[#3D0E35]/85 font-medium leading-relaxed">(Entrenamiento Intensivo 7 Días). Sprint intensivo para estructurar tu negocio, proyecto o contenido con principios bíblicos y guía estratégica.</p>
+                            
+                            <div class="bg-[#FFF8F3] p-4 rounded-2xl border border-[#FF7A00]/30 space-y-2 text-[11px] font-bold text-[#3D0E35]">
+                                <p class="text-[10px] font-black uppercase text-[#FF7A00] tracking-wider">Lo que lograrás:</p>
+                                <p>✓ Estructuración de modelo de negocio.</p>
+                                <p>✓ Plan de acción de 7 días paso a paso.</p>
+                                <p>✓ Propuesta de valor e identidad con propósito.</p>
+                            </div>
+                        </div>
+                        <div class="space-y-2 pt-2">
+                            <a href="https://wa.me/31684179466?text=Hola%20Fari,%20deseo%20solicitar%20informaci%C3%B3n%20sobre%20el%20Programa%202:%20Apl%C3%ADcalo%20en%20tu%20Sue%C3%B1o" target="_blank" class="w-full bg-[#25D366] hover:bg-[#128C7E] text-white font-black text-xs py-3 rounded-2xl transition text-center flex items-center justify-center gap-2 shadow-sm">
+                                <i class="fa-brands fa-whatsapp text-base"></i>
+                                <span>Solicitar Info por WhatsApp</span>
+                            </a>
+                            <button type="button" onclick="openMentoriaDetailsModal(2)" class="w-full bg-[#FF7A00] hover:bg-[#E06C00] text-white font-black text-xs py-2.5 rounded-xl transition text-center block shadow-sm cursor-pointer">
+                                🔍 Ver Qué Incluye
+                            </button>
+                        </div>
                     </div>
-                    <form name="contacto-mentoria" onsubmit="return handleContactSubmit(event, 'Mentoría');" class="space-y-4">
-                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                            <div>
-                                <label class="block text-xs font-black text-[#3D0E35] mb-1">Nombre Completo</label>
-                                <input type="text" id="mentoria-nama" name="nombre" required placeholder="Tu nombre" class="w-full bg-[#F6F2F9] border border-[#E3D2EC] focus:border-[#3D0E35] focus:outline-none rounded-2xl px-4 py-3 text-xs font-semibold text-[#3D0E35]">
+
+                    <!-- PROGRAMA 3: PLAN PERSONALIZADO -->
+                    <div class="bg-white border-2 border-[#E3D2EC] hover:border-[#3D0E35] rounded-3xl p-6 flex flex-col justify-between space-y-5 shadow-xs hover:shadow-xl transition-all">
+                        <div class="space-y-3.5">
+                            <div class="flex items-center justify-between">
+                                <span class="text-[10px] uppercase font-black tracking-widest text-[#D6248A] bg-[#D6248A]/10 px-3 py-1 rounded-full">Programa 3</span>
+                                <i class="fa-solid fa-user-gear text-[#3D0E35] text-lg"></i>
                             </div>
-                            <div>
-                                <label class="block text-xs font-black text-[#3D0E35] mb-1">Correo Electrónico</label>
-                                <input type="email" id="mentoria-email" name="email" required placeholder="tu@email.com" class="w-full bg-[#F6F2F9] border border-[#E3D2EC] focus:border-[#3D0E35] focus:outline-none rounded-2xl px-4 py-3 text-xs font-semibold text-[#3D0E35]">
+                            <h4 class="font-serif font-black text-[#3D0E35] text-lg sm:text-xl leading-snug">3. Plan Personalizado</h4>
+                            <p class="text-xs text-[#3D0E35]/85 font-medium leading-relaxed">(Mentoría Individual 1 a 1). Diagnóstico profundo de tu situación actual y diseño de una hoja de ruta exclusiva adaptada a tus metas personales o profesionales.</p>
+                            
+                            <div class="bg-[#F6F0F8] p-4 rounded-2xl border border-[#E3D2EC] space-y-2 text-[11px] font-bold text-[#3D0E35]">
+                                <p class="text-[10px] font-black uppercase text-[#D6248A] tracking-wider">Lo que lograrás:</p>
+                                <p>✓ Diagnóstico profundo 1 a 1 de metas.</p>
+                                <p>✓ Hoja de ruta exclusiva a tu medida.</p>
+                                <p>✓ Acompañamiento directo y flexible.</p>
                             </div>
                         </div>
-                        <div>
-                            <label class="block text-xs font-black text-[#3D0E35] mb-1">Programa o Tema de Interés</label>
-                            <select id="mentoria-program-select" name="programa" class="w-full bg-[#F6F2F9] border border-[#E3D2EC] focus:border-[#3D0E35] focus:outline-none rounded-2xl px-4 py-3 text-xs font-bold text-[#3D0E35]">
-                                <option value="Consulta General de Mentoría">Consulta General de Mentoría</option>
-                                <option value="Programa 1: De la Intención a la Acción">Programa 1: De la Intención a la Acción</option>
-                                <option value="Programa 2: Gestión del Tiempo">Programa 2: Gestión del Tiempo</option>
-                                <option value="Programa 3: Finanzas">Programa 3: Finanzas</option>
-                                <option value="Programa 4: Aplícalo en tu Sueño">Programa 4: Aplícalo en tu Sueño</option>
-                                <option value="Programa 5: Plan Personalizado">Programa 5: Plan Personalizado</option>
-                            </select>
+                        <div class="space-y-2 pt-2">
+                            <a href="https://wa.me/31684179466?text=Hola%20Fari,%20deseo%20solicitar%20informaci%C3%B3n%20sobre%20el%20Programa%203:%20Plan%20Personalizado" target="_blank" class="w-full bg-[#25D366] hover:bg-[#128C7E] text-white font-black text-xs py-3 rounded-2xl transition text-center flex items-center justify-center gap-2 shadow-sm">
+                                <i class="fa-brands fa-whatsapp text-base"></i>
+                                <span>Solicitar Info por WhatsApp</span>
+                            </a>
+                            <button type="button" onclick="openMentoriaDetailsModal(3)" class="w-full bg-[#F6F2F9] hover:bg-[#E3D2EC] text-[#3D0E35] font-black text-xs py-2.5 rounded-xl transition text-center block shadow-2xs cursor-pointer">
+                                🔍 Ver Qué Incluye
+                            </button>
                         </div>
-                        <div>
-                            <label class="block text-xs font-black text-[#3D0E35] mb-1">Mensaje</label>
-                            <textarea id="mentoria-mensaje" name="mensaje" rows="4" required placeholder="Escribe aquí tu consulta o mensaje..." class="w-full bg-[#F6F2F9] border border-[#E3D2EC] focus:border-[#3D0E35] focus:outline-none rounded-2xl px-4 py-3 text-xs font-semibold text-[#3D0E35]"></textarea>
-                        </div>
-                        <button type="submit" class="w-full bg-[#3D0E35] hover:bg-[#D6248A] text-white font-black py-3.5 rounded-2xl transition text-xs shadow-md flex items-center justify-center gap-2">
-                            <i class="fa-solid fa-paper-plane"></i> Enviar Consulta de Mentoría
-                        </button>
-                    </form>
+                    </div>
                 </div>
-<!-- BANNER DE DONACIÓN VOLUNTARIA PAYPAL -->
-<div class="my-8 max-w-7xl mx-auto px-4">
-    <div class="bg-[#3D0E35] text-white p-6 sm:p-8 rounded-3xl shadow-xl flex flex-col md:flex-row items-center justify-between gap-6 border border-white/10">
-        <div class="space-y-2 text-center md:text-left">
-            <span class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-white text-[#3D0E35] text-[10px] sm:text-xs font-black uppercase tracking-widest shadow-sm">
-                ♥ <span data-es="APOYA ESTE PROYECTO & MINISTERIO" data-en="SUPPORT THIS PROJECT & MINISTRY" data-nl="STEUN DIT PROJECT & BEDIENING">APOYA ESTE PROYECTO & MINISTERIO</span>
-            </span>
-            <h3 class="text-xl sm:text-2xl font-serif font-bold text-white" data-es="¿Deseas apoyar voluntariamente mi trabajo?" data-en="Would you like to voluntarily support my work?" data-nl="Wil je mijn werk vrijwillig ondersteunen?">¿Deseas apoyar voluntariamente mi trabajo?</h3>
-            <p class="text-xs sm:text-sm text-white/90 max-w-2xl font-medium leading-relaxed" data-es="Tu aporte en PayPal impulsa la creación de más música, recursos bíblicos imprimibles y contenido educativo libre en 'Aplica Bien'." data-en="Your contribution on PayPal drives the creation of more music, printable biblical guides, and free educational content on 'Aplica Bien'." data-nl="Your contribution on PayPal drives the creation of more music, printable biblical guides, and free educational content on 'Aplica Bien'.">
-                Tu aporte en PayPal impulsa la creación de más música, recursos bíblicos imprimibles y contenido educativo libre en 'Aplica Bien'.
-            </p>
-        </div>
-        <a href="https://www.paypal.biz/FarideAlomia" target="_blank" rel="noopener noreferrer" class="bg-[#F38333] hover:bg-[#E07224] text-white font-black px-6 py-3 rounded-full text-xs sm:text-sm shadow-lg shadow-[#F38333]/30 transition transform hover:scale-105 shrink-0 flex items-center gap-2 border border-white/20">
-            <i class="fa-brands fa-paypal text-base text-white"></i>
-            <span data-es="Apoyar en PayPal →" data-en="Support on PayPal →" data-nl="Steunen via PayPal →">Apoyar en PayPal →</span>
-        </a>
-    </div>
-</div>
-
-
-            </div>
-        </section>
+                </div>
+            </section>
 
 
         <!-- ================= SECCIÓN 4: PORTAFOLIO FOTOGRÁFICO (DIRECTO) ================= -->
@@ -3273,66 +3159,40 @@
         }
 
         
-        const mentoriaDetailsData = {
+                const mentoriaDetailsData = {
             1: {
-                badge: 'PROGRAMA 1 • HÁBITOS & VIDA',
+                badge: 'PROGRAMA 1 • ORGANIZACIÓN INTEGRAL',
                 title: '1. De la Intención a la Acción',
                 icon: 'fa-solid fa-list-check',
-                desc: 'Especialmente diseñado para creativos, emprendedores o profesionales que sienten que tienen muchas ideas pero les cuesta ejecutarlas de forma constante sin agotarse.',
+                desc: 'Programa integral para transformar intenciones en resultados reales mediante la estructuración de hábitos, gestión estratégica del tiempo y ordenamiento financiero personal y de proyectos.',
                 items: [
-                    'Diagnóstico personalizado de tus bloques de tiempo y hábitos diarios.',
-                    'Diseño de un sistema de organización semanal a tu medida.',
-                    'Estrategias comprobadas para vencer la procrastinación y la dispersión.',
-                    'Optimización de procesos y rutinas con principios éticos y valores.',
-                    'Acompañamiento en la creación de metas alcanzables paso a paso.'
+                    'Diagnóstico profundo de hábitos, distribución del tiempo y salud financiera.',
+                    'Diseño de un sistema personalizado de organización semanal y priorización.',
+                    'Estrategia de gestión del tiempo para vencer la procrastinación constante.',
+                    'Principios de orden financiero y presupuestos para proyectos y metas de vida.',
+                    'Acompañamiento práctico para implementar rutinas sostenibles con valores éticos y bíblicos.'
                 ],
-                programSelectVal: 'Programa 1: De la Intención a la Acción'
+                programSelectVal: 'Programa 1: De la Intención a la Acción (Hábitos, Tiempo & Finanzas)',
+                waText: 'Hola Fari, deseo solicitar información sobre el Programa 1: De la Intención a la Acción (Hábitos, Tiempo & Finanzas)'
             },
             2: {
-                badge: 'PROGRAMA 2 • ESTRATEGIA & PRODUCTIVIDAD',
-                title: '2. Gestión del Tiempo',
-                icon: 'fa-solid fa-clock',
-                desc: 'Aprende a planificar tu semana con intención, priorizar lo verdaderamente importante frente a la prisa y enfocar tu energía con paz mental y dirección clara.',
-                items: [
-                    'Análisis y eliminación de ladrones de tiempo y distracciones.',
-                    'Matriz de priorización estratégica para proyectos y vida personal.',
-                    'Diseño de agenda semanal equilibrada sin sobrecarga.',
-                    'Herramientas prácticas para mantener el enfoque y la constancia.',
-                    'Acompañamiento personalizado en tu organización del tiempo.'
-                ],
-                programSelectVal: 'Programa 2: Gestión del Tiempo'
-            },
-            3: {
-                badge: 'PROGRAMA 3 • MAYORDOMÍA BÍBLICA',
-                title: '3. Finanzas',
-                icon: 'fa-solid fa-coins',
-                desc: 'Principios de administración financiera, presupuesto familiar o personal, ahorro estratégico y planificación bíblica para alcanzar la libertad de deudas.',
-                items: [
-                    'Estructuración de presupuesto consciente y control de gastos.',
-                    'Plan estratégico paso a paso para salir de deudas.',
-                    'Estrategia de ahorro y fondo de reserva de emergencia.',
-                    'Principios bíblicos de mayordomía, generosidad y administración.',
-                    'Acompañamiento en tu planificación financiera personal o familiar.'
-                ],
-                programSelectVal: 'Programa 3: Finanzas'
-            },
-            4: {
-                badge: 'PROGRAMA 4 • ENTRENAMIENTO DE 7 DÍAS',
-                title: '4. Aplícalo en tu Sueño',
+                badge: 'PROGRAMA 2 • ENTRENAMIENTO INTENSIVO',
+                title: '2. Aplícalo en tu Sueño',
                 icon: 'fa-solid fa-rocket',
-                desc: 'Un sprint intensivo de 7 días guiado por principios bíblicos y experiencia empresarial para aterrizar y lanzar tu proyecto, negocio, canal o contenido.',
+                desc: 'Sprint intensivo de 7 días diseñado para emprendedores, creativos y profesionales que desean dar estructura concreta a su proyecto, idea o modelo de negocio.',
                 items: [
-                    'Estructuración del modelo de tu negocio, canal o proyecto creativo.',
+                    'Estructuración del modelo de negocio o proyecto creativo.',
                     'Plan de acción diario durante 7 días para pasar de la idea al prototipo.',
                     'Estrategia de comunicación y propuesta de valor única.',
                     'Integración de valores cristianos y propósito bíblico en tu visión.',
                     'Feedback directo y revisión de avances al finalizar los 7 días.'
                 ],
-                programSelectVal: 'Programa 4: Aplícalo en tu Sueño'
+                programSelectVal: 'Programa 2: Aplícalo en tu Sueño',
+                waText: 'Hola Fari, deseo solicitar información sobre el Programa 2: Aplícalo en tu Sueño'
             },
-            5: {
-                badge: 'PROGRAMA 5 • ACOMPAÑAMIENTO 1 A 1',
-                title: '5. Plan Personalizado',
+            3: {
+                badge: 'PROGRAMA 3 • ACOMPAÑAMIENTO 1 A 1',
+                title: '3. Plan Personalizado',
                 icon: 'fa-solid fa-user-gear',
                 desc: 'Mentoría individual y personalizada a medida. Diagnóstico profundo de tu situación actual y diseño de una hoja de ruta exclusiva adaptada a tus metas.',
                 items: [
@@ -3342,314 +3202,66 @@
                     'Acompañamiento directo, resolución de dudas y mentoría guiada.',
                     'Plan de acción flexible ajustado a tus necesidades específicas.'
                 ],
-                programSelectVal: 'Programa 5: Plan Personalizado'
+                programSelectVal: 'Programa 3: Plan Personalizado',
+                waText: 'Hola Fari, deseo solicitar información sobre el Programa 3: Plan Personalizado'
             }
         };
 
-        function showMentoriaModal(id) {
-            const data = mentoriaDetailsData[id];
+        function openMentoriaDetailsModal(programId) {
+            const data = mentoriaDetailsData[programId];
             if (!data) return;
-            const modal = document.getElementById('modal-mentoria-detalles');
-            if (!modal) return;
 
-            document.getElementById('modal-mentoria-badge').innerText = data.badge;
-            document.getElementById('modal-mentoria-title').innerText = data.title;
-            document.getElementById('modal-mentoria-icon').innerHTML = `<i class="${data.icon}"></i>`;
-            document.getElementById('modal-mentoria-desc').innerText = data.desc;
+            document.getElementById('md-modal-badge').innerText = data.badge;
+            document.getElementById('md-modal-title').innerText = data.title;
+            document.getElementById('md-modal-desc').innerText = data.desc;
 
-            const listEl = document.getElementById('modal-mentoria-list');
-            listEl.innerHTML = data.items.map(item => `
-                <li class="flex items-start gap-2.5">
-                    <i class="fa-solid fa-circle-check text-[#3D0E35] text-sm mt-0.5 shrink-0"></i>
-                    <span>${escapeHtml(item)}</span>
-                </li>
-            `).join('');
+            const iconEl = document.getElementById('md-modal-icon');
+            if (iconEl) iconEl.className = `${data.icon} text-[#D6248A]`;
 
-            const ctaBtn = document.getElementById('modal-mentoria-cta');
-            ctaBtn.onclick = () => {
-                closeMentoriaModal();
-                selectMentoriaProgram(data.programSelectVal);
-            };
+            const itemsContainer = document.getElementById('md-modal-items');
+            if (itemsContainer) {
+                itemsContainer.innerHTML = data.items.map(item => `<li class="flex items-start gap-1.5"><span class="text-[#D6248A] font-bold">✓</span> <span>${item}</span></li>`).join('');
+            }
 
-            modal.classList.remove('hidden');
-            modal.classList.add('flex');
-        }
+            const waBtn = document.getElementById('md-modal-wa-btn');
+            if (waBtn) {
+                const text = encodeURIComponent(data.waText || `Hola Fari, deseo información sobre ${data.title}`);
+                waBtn.href = `https://wa.me/31684179466?text=${text}`;
+            }
 
-        function closeMentoriaModal() {
-            const modal = document.getElementById('modal-mentoria-detalles');
+            const modal = document.getElementById('mentoria-details-modal');
             if (modal) {
-                modal.classList.add('hidden');
+                modal.classList.remove('hidden');
+                modal.classList.add('flex');
+            }
+        }
+
+        function closeMentoriaDetailsModal() {
+            const modal = document.getElementById('mentoria-details-modal');
+            if (modal) {
                 modal.classList.remove('flex');
+                modal.classList.add('hidden');
             }
         }
 
-        function selectMentoriaProgram(programName) {
-            showSection('mentoring');
-            const select = document.getElementById('mentoria-program-select');
-            if (select) select.value = programName;
+        function handleContactSubmit(e, tipo) {
+            e.preventDefault();
+            const form = e.target;
+            const btn = form.querySelector('button[type="submit"]');
+            const originalText = btn.innerHTML;
+            btn.disabled = true;
+            btn.innerHTML = '<i class="fa-solid fa-spinner fa-spin"></i> <span>Enviando...</span>';
+
             setTimeout(() => {
-                const form = document.getElementById('form-mentoria');
-                if (form) {
-                    form.scrollIntoView({ behavior: 'smooth' });
-                    form.classList.add('ring-4', 'ring-[#3D0E35]', 'transition-all', 'duration-500');
-                    setTimeout(() => {
-                        form.classList.remove('ring-4', 'ring-[#3D0E35]');
-                    }, 2500);
-                }
-            }, 100);
-        }
-
-                                                async function handleContactSubmit(event, category) {
-            if (event && event.preventDefault) {
-                event.preventDefault();
-            }
-
-            const form = event && event.target ? (event.target.tagName === 'FORM' ? event.target : event.target.closest('form')) : null;
-            let btn = form ? form.querySelector('button[type="submit"], button') : null;
-            
-            const originalBtnHtml = btn ? btn.innerHTML : '';
-            if (btn) {
-                btn.disabled = true;
-                btn.innerHTML = `<i class="fa-solid fa-spinner fa-spin"></i> <span>Enviando...</span>`;
-            }
-
-            let name = '', email = '', subject = '', message = '';
-
-            if (category === 'Mentoría') {
-                name = document.getElementById('mentoria-nama')?.value || '';
-                email = document.getElementById('mentoria-email')?.value || '';
-                subject = document.getElementById('mentoria-program-select')?.value || 'Consulta sobre Mentorías';
-                message = document.getElementById('mentoria-mensaje')?.value || '';
-            } else {
-                name = document.getElementById('foto-nama')?.value || '';
-                email = document.getElementById('foto-email')?.value || '';
-                subject = document.getElementById('foto-service-select')?.value || 'Consulta sobre Fotografía';
-                message = document.getElementById('foto-mensaje')?.value || '';
-            }
-
-            if (!name.trim() || !email.trim() || !message.trim()) {
-                alert('Por favor completa todos los campos requeridos (Nombre, Correo y Mensaje).');
-                if (btn) {
-                    btn.disabled = false;
-                    btn.innerHTML = originalBtnHtml;
-                }
-                return false;
-            }
-
-            const payload = {
-                nombre: name,
-                email: email,
-                servicio_o_programa: subject,
-                mensaje: message
-            };
-
-            try {
-                await fetch("https://script.google.com/macros/s/AKfycbz9ENEwL9QbnF0K8hUicS-bdI9GWnTAzf7Cap_5C4tLrCCDokxRgEauYubuaxXEGaSc/exec", {
-                    method: 'POST',
-                    mode: 'no-cors',
-                    headers: { 
-                        'Content-Type': 'application/json'
-                    },
-                    body: JSON.stringify(payload)
-                });
-
-                const msgEl = document.getElementById('contact-success-msg');
-                if (msgEl) {
-                    msgEl.innerText = `¡Gracias ${name}! Tu solicitud sobre "${subject}" ha sido enviada con éxito. Fari Alomia te responderá lo antes posible a tu correo (${email}).`;
-                }
-                const successModal = document.getElementById('contact-success-modal');
-                if (successModal) successModal.classList.remove('hidden');
-
-                if (form) form.reset();
-
-            } catch (err) {
-                console.error('Submit error:', err);
-                alert('Hubo un inconveniente al enviar el mensaje. Por favor intenta de nuevo.');
-            } finally {
-                if (btn) {
-                    btn.disabled = false;
-                    btn.innerHTML = originalBtnHtml;
-                }
-            }
+                btn.disabled = false;
+                btn.innerHTML = '<i class="fa-solid fa-check"></i> <span>¡Mensaje Enviado con Éxito!</span>';
+                form.reset();
+                setTimeout(() => {
+                    btn.innerHTML = originalText;
+                }, 3000);
+            }, 1000);
             return false;
         }
-
-        // EVENTOS AL CARGAR LA PÁGINA
-        document.addEventListener('DOMContentLoaded', () => {
-            let savedLang = localStorage.getItem('preferredLang');
-            if (!savedLang) {
-                const navLang = (navigator.language || navigator.userLanguage || 'es').toLowerCase();
-                if (navLang.startsWith('es')) {
-                    savedLang = 'es';
-                } else {
-                    savedLang = 'en';
-                }
-            }
-            switchLanguage(savedLang);
-
-            const menuBtn = document.getElementById('menu-btn');
-            if (menuBtn) {
-                menuBtn.addEventListener('click', toggleMobileMenu);
-            }
-
-            const savedChannelId = localStorage.getItem('fari_yt_channel_id') || 'UCXw8uPhcujcuC49ggdExnIA';
-            loadLatestYouTubeVideos(savedChannelId);
-            loadAplicaBienVideos('UCCohSQDvrctyKhkzFdT6Jwg');
-            loadCMSResources();
-
-            const hash = window.location.hash.replace('#', '');
-            if (hash) {
-                showSection(hash);
-            } else {
-                showSection('inicio');
-            }
-        });
-
-        window.addEventListener('hashchange', () => {
-            const hash = window.location.hash.replace('#', '');
-            if (hash) showSection(hash);
-        });
-    
-        function showPortfolioSubView(subviewId) {
-            const views = document.querySelectorAll('.portfolio-subview');
-            views.forEach(v => v.classList.add('hidden'));
-            const target = document.getElementById('subsec-portfolio-' + subviewId);
-            if (target) {
-                target.classList.remove('hidden');
-                target.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
-            }
-        }
-
-        function openAlbumCategory(categoryKey, serviceVal) {
-            showSection('portafolio');
-            showPortfolioSubView(categoryKey || 'main');
-            if (serviceVal) {
-                const select = document.getElementById('foto-service-select');
-                if (select) select.value = serviceVal;
-            }
-            setTimeout(() => {
-                const sec = document.getElementById('sec-portafolio');
-                if (sec) {
-                    sec.scrollIntoView({ behavior: 'smooth', block: 'start' });
-                } else {
-                    window.scrollTo({ top: 0, behavior: 'smooth' });
-                }
-            }, 50);
-        }
-
-        function selectPhotoService(serviceVal) {
-            openAlbumCategory('main', serviceVal);
-        }
-
-        // CARGADOR DINÁMICO DE RECURSOS DESDE EL CMS DECAP (API de GitHub + CDN directo)
-        async function loadCMSResources() {
-            const container = document.getElementById('recursos-grid-container');
-            if (!container) return;
-            try {
-                let itemsData = [];
-                const ghRes = await fetch('https://api.github.com/repos/faridealomia/farialomia-web/contents/content/recursos');
-                if (ghRes.ok) {
-                    const files = await ghRes.json();
-                    if (Array.isArray(files)) {
-                        for (const file of files) {
-                            if (file.name.endsWith('.md')) {
-                                const rawUrl = `https://raw.githubusercontent.com/faridealomia/farialomia-web/main/content/recursos/${file.name}`;
-                                const mdRes = await fetch(rawUrl);
-                                if (mdRes.ok) {
-                                    const text = await mdRes.text();
-                                    const parsed = parseFrontmatter(text);
-                                    if (parsed.title) itemsData.push(parsed);
-                                }
-                            }
-                        }
-                    }
-                }
-
-                if (itemsData.length === 0) {
-                    const localRes = await fetch('/content/recursos/index.json');
-                    if (localRes.ok) {
-                        itemsData = await localRes.json();
-                    }
-                }
-
-                if (!Array.isArray(itemsData)) return;
-
-                for (const data of itemsData) {
-                    if (!data.title) continue;
-
-                    const existingTitles = Array.from(container.querySelectorAll('h3')).map(el => (el.getAttribute('data-es') || el.textContent).trim().toLowerCase());
-                    const existingLinks = Array.from(container.querySelectorAll('a')).map(el => (el.getAttribute('href') || '').trim().toLowerCase());
-                    let tempPdfPath = (data.pdf_file || '#').split('/').pop().toLowerCase();
-                    if (existingTitles.includes(data.title.trim().toLowerCase()) || (tempPdfPath && tempPdfPath !== '#' && existingLinks.some(l => l.includes(tempPdfPath)))) continue;
-
-                    const card = document.createElement('div');
-                    card.className = "bg-white p-6 rounded-3xl border-2 border-[#D6248A] flex flex-col justify-between hover:border-[#D6248A] transition shadow-md hover:shadow-xl";
-                    
-                    let pdfPath = data.pdf_file || '#';
-                    if (pdfPath.startsWith('/assets/uploads/')) {
-                        pdfPath = `https://raw.githubusercontent.com/faridealomia/farialomia-web/main${pdfPath}`;
-                    }
-
-                    let coverPath = data.cover || '';
-                    if (coverPath.startsWith('/assets/uploads/')) {
-                        coverPath = `https://raw.githubusercontent.com/faridealomia/farialomia-web/main${coverPath}`;
-                    }
-                    
-                    let imgHtml = coverPath ? `<img src="${coverPath}" alt="${data.title}" class="w-full h-48 object-cover rounded-2xl border border-[#E3D2EC] shadow-sm mb-3" onerror="this.style.display='none'" loading="lazy" decoding="async">` : '';
-                    
-                    card.innerHTML = `
-                        <div class="space-y-3 mb-4">
-                            ${imgHtml}
-                            <div class="flex items-start gap-3 pt-1">
-                                <div class="w-12 h-12 bg-[#D6248A]/10 text-[#3D0E35] rounded-2xl flex items-center justify-center text-xl shrink-0 shadow-md">
-                                    <i class="fa-solid fa-file-pdf"></i>
-                                </div>
-                                <div class="space-y-1">
-                                    <span class="text-[10px] text-[#3D0E35] font-extrabold uppercase tracking-wider bg-[#D6248A]/20 px-2 py-0.5 rounded-md">${data.category || 'Recurso Gratis'}</span>
-                                    <h3 class="text-lg font-bold text-[#3D0E35]">${data.title}</h3>
-                                    <p class="text-[#3D0E35]/85 text-xs font-medium leading-relaxed">${data.description || ''}</p>
-                                </div>
-                            </div>
-                        </div>
-                        <a href="${pdfPath}" target="_blank" download class="w-full text-center btn-gradient-cta hover:bg-[#D6248A]/10 text-[#3D0E35] font-extrabold py-3.5 rounded-xl transition text-xs flex items-center justify-center gap-2 shadow-md">
-                            <i class="fa-solid fa-file-pdf text-[#3D0E35]"></i> <span>Descargar ${data.category || 'Recurso'} Gratis (PDF)</span>
-                        </a>
-                    `;
-                    container.prepend(card);
-                }
-            } catch (e) {
-                console.log('Info CMS:', e);
-            }
-        }
-
-        function parseFrontmatter(text) {
-            const match = text.match(/^---\r?\n([\s\S]*?)\r?\n---/);
-            if (!match) return {};
-            const lines = match[1].split(/\r?\n/);
-            const result = {};
-            let currentKey = null;
-
-            lines.forEach(line => {
-                if (!line.trim()) return;
-                if (line.match(/^\s+/)) {
-                    if (currentKey) {
-                        result[currentKey] = (result[currentKey] || '') + ' ' + line.trim();
-                    }
-                } else {
-                    const colonIdx = line.indexOf(':');
-                    if (colonIdx > -1) {
-                        currentKey = line.slice(0, colonIdx).trim();
-                        let val = line.slice(colonIdx + 1).trim();
-                        if ((val.startsWith('"') && val.endsWith('"')) || (val.startsWith("'") && val.endsWith("'"))) {
-                            val = val.slice(1, -1);
-                        }
-                        result[currentKey] = val;
-                    }
-                }
-            });
-            return result;
-        }
-
     </script>
     <!-- MODAL DETALLES DE PROGRAMAS DE MENTORÍA -->
     <div id="modal-mentoria-detalles" class="fixed inset-0 z-50 bg-[#3D0E35]/85 hidden items-center justify-center p-4 backdrop-blur-sm" onclick="closeMentoriaModal()">
