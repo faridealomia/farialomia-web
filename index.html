@@ -1429,8 +1429,8 @@
         <section id="sec-mentoring" class="page-section bg-[#FF7A00] text-white py-10 sm:py-14 shadow-inner">
             <div class="py-6 md:py-10 px-4 max-w-7xl mx-auto space-y-12">
                 
-                <!-- 1. ENCABEZADO & VIDEOS EN CARRUSEL HORIZONTAL DESLIZABLE (FONDO NARANJA) -->
-                <div class="bg-[#FF7A00] text-white p-6 sm:p-8 rounded-3xl shadow-xl space-y-6 overflow-hidden relative">
+                <!-- 1. ENCABEZADO & VIDEOS EN CARRUSEL HORIZONTAL DESLIZABLE (FONDO NARANJA PLANO) -->
+                <div class="text-white space-y-6 relative">
                     <div class="space-y-2">
                         <span class="inline-flex items-center gap-2 bg-[#F3E8FF] text-[#3D0E35] font-black text-xs px-3.5 py-1 rounded-full uppercase tracking-wider shadow-xs" data-es="Aplica Bien — Vida en Orden" data-en="Aplica Bien — Life in Order">
                             <i class="fa-solid fa-compass text-xs text-[#3D0E35]"></i>
@@ -1727,45 +1727,156 @@
                         </a>
                     </div>
 
-                    <!-- LOS 3 PROGRAMAS DETALLADOS DE MENTORÍA -->
-                    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                                        </div>
+
+                    <!-- LOS 5 PROGRAMAS DETALLADOS DE MENTORÍA -->
+                    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
                         <!-- PROGRAMA 1 -->
-                        <div class="bg-white border-2 border-[#E3D2EC] hover:border-[#3D0E35] rounded-3xl p-6 flex flex-col justify-between space-y-4 shadow-sm hover:shadow-xl transition-all">
+                        <div class="bg-white border-2 border-[#E3D2EC] hover:border-[#3D0E35] rounded-3xl p-6 flex flex-col justify-between space-y-4 shadow-xs hover:shadow-xl transition-all">
                             <div class="space-y-3">
-                                <span class="text-[10px] uppercase font-black tracking-widest text-[#D6248A] bg-[#D6248A]/10 px-3 py-1 rounded-full">Programa 1</span>
-                                <h4 class="font-serif font-black text-[#3D0E35] text-base sm:text-lg">De la Intención a la Acción</h4>
-                                <p class="text-xs text-[#3D0E35]/85 font-medium leading-relaxed">Administración de Hábitos & Vida. Desarrolla sistemas de disciplina, organización semanal y gestión del tiempo con valores éticos.</p>
+                                <div class="flex items-center justify-between">
+                                    <span class="text-[10px] uppercase font-black tracking-widest text-[#D6248A] bg-[#D6248A]/10 px-3 py-1 rounded-full">Programa 1</span>
+                                    <i class="fa-solid fa-list-check text-[#3D0E35] text-base"></i>
+                                </div>
+                                <h4 class="font-serif font-black text-[#3D0E35] text-base sm:text-lg">1. De la Intención a la Acción</h4>
+                                <p class="text-xs text-[#3D0E35]/85 font-medium leading-relaxed">Administración de Hábitos & Vida. Desarrolla sistemas de disciplina, organización semanal y hábitos con valores éticos.</p>
+                                
+                                <div class="bg-[#F6F0F8] p-3.5 rounded-2xl border border-[#E3D2EC] space-y-1.5 text-[11px] font-bold text-[#3D0E35]">
+                                    <p class="text-[10px] font-black uppercase text-[#D6248A] tracking-wider">Lo que lograrás:</p>
+                                    <p>✓ Diagnóstico de tiempo y hábitos.</p>
+                                    <p>✓ Sistema de organización semanal.</p>
+                                    <p>✓ Vencer procrastinación constante.</p>
+                                </div>
                             </div>
-                            <a href="https://wa.me/31684179466?text=Deseo%20m%C3%A1s%20informaci%C3%B3n%20sobre%20el%20Programa%201:%20De%20la%20Intenci%C3%B3n%20a%20la%20Acci%C3%B3n" target="_blank" class="w-full bg-[#E3D2EC] hover:bg-[#3D0E35] text-[#3D0E35] hover:text-white font-black text-xs py-3 rounded-2xl transition text-center block shadow-sm">
-                                Solicitar Info por WhatsApp
-                            </a>
+                            <div class="space-y-2 pt-2">
+                                <a href="https://wa.me/31684179466?text=Hola%20Fari,%20deseo%20solicitar%20informaci%C3%B3n%20sobre%20el%20Programa%201:%20De%20la%20Intenci%C3%B3n%20a%20la%20Acci%C3%B3n" target="_blank" class="w-full bg-[#25D366] hover:bg-[#128C7E] text-white font-black text-xs py-3 rounded-2xl transition text-center flex items-center justify-center gap-2 shadow-sm">
+                                    <i class="fa-brands fa-whatsapp text-sm"></i>
+                                    <span>Solicitar Info por WhatsApp</span>
+                                </a>
+                                <button type="button" onclick="openMentoriaDetailsModal(1)" class="w-full bg-[#F6F2F9] hover:bg-[#E3D2EC] text-[#3D0E35] font-black text-xs py-2 rounded-xl transition text-center block shadow-2xs">
+                                    🔍 Ver Qué Incluye
+                                </button>
+                            </div>
                         </div>
 
-                        <!-- PROGRAMA 2 -->
-                        <div class="bg-white border-2 border-[#E3D2EC] hover:border-[#3D0E35] rounded-3xl p-6 flex flex-col justify-between space-y-4 shadow-sm hover:shadow-xl transition-all">
+                        <!-- PROGRAMA 2: GESTIÓN DEL TIEMPO -->
+                        <div class="bg-white border-2 border-[#E3D2EC] hover:border-[#3D0E35] rounded-3xl p-6 flex flex-col justify-between space-y-4 shadow-xs hover:shadow-xl transition-all">
                             <div class="space-y-3">
-                                <span class="text-[10px] uppercase font-black tracking-widest text-[#D6248A] bg-[#D6248A]/10 px-3 py-1 rounded-full">Programa 2</span>
-                                <h4 class="font-serif font-black text-[#3D0E35] text-base sm:text-lg">Aplícalo en tu Sueño</h4>
-                                <p class="text-xs text-[#3D0E35]/85 font-medium leading-relaxed">Mentoría de Proyectos Creativos & Negocios. Estructuración estratégica, modelo de sostenibilidad y marca con identidad propia.</p>
+                                <div class="flex items-center justify-between">
+                                    <span class="text-[10px] uppercase font-black tracking-widest text-[#D6248A] bg-[#D6248A]/10 px-3 py-1 rounded-full">Programa 2</span>
+                                    <i class="fa-solid fa-clock text-[#3D0E35] text-base"></i>
+                                </div>
+                                <h4 class="font-serif font-black text-[#3D0E35] text-base sm:text-lg">2. Gestión del Tiempo</h4>
+                                <p class="text-xs text-[#3D0E35]/85 font-medium leading-relaxed">Estrategia & Productividad Consciente. Planifica tu semana, establece prioridades frente a la prisa y organiza tu agenda.</p>
+                                
+                                <div class="bg-[#F6F0F8] p-3.5 rounded-2xl border border-[#E3D2EC] space-y-1.5 text-[11px] font-bold text-[#3D0E35]">
+                                    <p class="text-[10px] font-black uppercase text-[#D6248A] tracking-wider">Lo que lograrás:</p>
+                                    <p>✓ Matriz de prioridades y enfoque.</p>
+                                    <p>✓ Planificación semanal efectiva.</p>
+                                    <p>✓ Eliminación de ladrones de tiempo.</p>
+                                </div>
                             </div>
-                            <a href="https://wa.me/31684179466?text=Deseo%20m%C3%A1s%20informaci%C3%B3n%20sobre%20el%20Programa%202:%20Apl%C3%ADcalo%20en%20tu%20Sue%C3%B1o" target="_blank" class="w-full bg-[#E3D2EC] hover:bg-[#3D0E35] text-[#3D0E35] hover:text-white font-black text-xs py-3 rounded-2xl transition text-center block shadow-sm">
-                                Solicitar Info por WhatsApp
-                            </a>
+                            <div class="space-y-2 pt-2">
+                                <a href="https://wa.me/31684179466?text=Hola%20Fari,%20deseo%20solicitar%20informaci%C3%B3n%20sobre%20el%20Programa%202:%20Gesti%C3%B3n%20del%20Tiempo" target="_blank" class="w-full bg-[#25D366] hover:bg-[#128C7E] text-white font-black text-xs py-3 rounded-2xl transition text-center flex items-center justify-center gap-2 shadow-sm">
+                                    <i class="fa-brands fa-whatsapp text-sm"></i>
+                                    <span>Solicitar Info por WhatsApp</span>
+                                </a>
+                                <button type="button" onclick="openMentoriaDetailsModal(2)" class="w-full bg-[#F6F2F9] hover:bg-[#E3D2EC] text-[#3D0E35] font-black text-xs py-2 rounded-xl transition text-center block shadow-2xs">
+                                    🔍 Ver Qué Incluye
+                                </button>
+                            </div>
                         </div>
 
-                        <!-- PROGRAMA 3 -->
-                        <div class="bg-white border-2 border-[#E3D2EC] hover:border-[#3D0E35] rounded-3xl p-6 flex flex-col justify-between space-y-4 shadow-sm hover:shadow-xl transition-all">
+                        <!-- PROGRAMA 3: FINANZAS -->
+                        <div class="bg-white border-2 border-[#E3D2EC] hover:border-[#3D0E35] rounded-3xl p-6 flex flex-col justify-between space-y-4 shadow-xs hover:shadow-xl transition-all">
                             <div class="space-y-3">
-                                <span class="text-[10px] uppercase font-black tracking-widest text-[#D6248A] bg-[#D6248A]/10 px-3 py-1 rounded-full">Programa 3</span>
-                                <h4 class="font-serif font-black text-[#3D0E35] text-base sm:text-lg">Pierde el Miedo a Evangelizar</h4>
-                                <p class="text-xs text-[#3D0E35]/85 font-medium leading-relaxed">Formación Práctica de Comunicación & Fe. Comunicación clara, superación de timidez y transmisión efectiva del mensaje bíblico.</p>
+                                <div class="flex items-center justify-between">
+                                    <span class="text-[10px] uppercase font-black tracking-widest text-[#D6248A] bg-[#D6248A]/10 px-3 py-1 rounded-full">Programa 3</span>
+                                    <i class="fa-solid fa-coins text-[#3D0E35] text-base"></i>
+                                </div>
+                                <h4 class="font-serif font-black text-[#3D0E35] text-base sm:text-lg">3. Finanzas</h4>
+                                <p class="text-xs text-[#3D0E35]/85 font-medium leading-relaxed">Mayordomía & Economía Bíblica. Principios de administración financiera, presupuesto consciente, ahorro y deudas.</p>
+                                
+                                <div class="bg-[#F6F0F8] p-3.5 rounded-2xl border border-[#E3D2EC] space-y-1.5 text-[11px] font-bold text-[#3D0E35]">
+                                    <p class="text-[10px] font-black uppercase text-[#D6248A] tracking-wider">Lo que lograrás:</p>
+                                    <p>✓ Presupuesto y control de gastos.</p>
+                                    <p>✓ Estrategia de salida de deudas.</p>
+                                    <p>✓ Principios bíblicos de mayordomía.</p>
+                                </div>
                             </div>
-                            <a href="https://wa.me/31684179466?text=Deseo%20m%C3%A1s%20informaci%C3%B3n%20sobre%20el%20Programa%203:%20Pierde%20el%20Miedo%20a%20Evangelizar" target="_blank" class="w-full bg-[#E3D2EC] hover:bg-[#3D0E35] text-[#3D0E35] hover:text-white font-black text-xs py-3 rounded-2xl transition text-center block shadow-sm">
-                                Solicitar Info por WhatsApp
-                            </a>
+                            <div class="space-y-2 pt-2">
+                                <a href="https://wa.me/31684179466?text=Hola%20Fari,%20deseo%20solicitar%20informaci%C3%B3n%20sobre%20el%20Programa%203:%20Finanzas" target="_blank" class="w-full bg-[#25D366] hover:bg-[#128C7E] text-white font-black text-xs py-3 rounded-2xl transition text-center flex items-center justify-center gap-2 shadow-sm">
+                                    <i class="fa-brands fa-whatsapp text-sm"></i>
+                                    <span>Solicitar Info por WhatsApp</span>
+                                </a>
+                                <button type="button" onclick="openMentoriaDetailsModal(3)" class="w-full bg-[#F6F2F9] hover:bg-[#E3D2EC] text-[#3D0E35] font-black text-xs py-2 rounded-xl transition text-center block shadow-2xs">
+                                    🔍 Ver Qué Incluye
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- PROGRAMA 4: APLÍCALO EN TU SUEÑO -->
+                        <div class="bg-white border-2 border-[#FF7A00] rounded-3xl p-6 flex flex-col justify-between space-y-4 shadow-md hover:shadow-xl transition-all relative overflow-hidden">
+                            <div class="absolute top-0 right-0 bg-[#FF7A00] text-white text-[9px] font-black px-3 py-1 rounded-bl-xl uppercase tracking-wider">
+                                ★ Recomendado
+                            </div>
+                            <div class="space-y-3">
+                                <div class="flex items-center justify-between">
+                                    <span class="text-[10px] uppercase font-black tracking-widest text-[#FF7A00] bg-[#FF7A00]/10 px-3 py-1 rounded-full">Programa 4</span>
+                                    <i class="fa-solid fa-rocket text-[#FF7A00] text-base"></i>
+                                </div>
+                                <h4 class="font-serif font-black text-[#3D0E35] text-base sm:text-lg">4. Aplícalo en tu Sueño</h4>
+                                <p class="text-xs text-[#3D0E35]/85 font-medium leading-relaxed">Entrenamiento Intensivo de 7 Días. Sprint para estructurar tu negocio, proyecto o canal con ética y visión bíblica.</p>
+                                
+                                <div class="bg-[#FAF4EE] p-3.5 rounded-2xl border border-[#FF7A00]/30 space-y-1.5 text-[11px] font-bold text-[#3D0E35]">
+                                    <p class="text-[10px] font-black uppercase text-[#FF7A00] tracking-wider">Lo que lograrás:</p>
+                                    <p>✓ Estructuración de modelo de negocio.</p>
+                                    <p>✓ Plan de acción de 7 días paso a paso.</p>
+                                    <p>✓ Propuesta de valor e identidad.</p>
+                                </div>
+                            </div>
+                            <div class="space-y-2 pt-2">
+                                <a href="https://wa.me/31684179466?text=Hola%20Fari,%20deseo%20solicitar%20informaci%C3%B3n%20sobre%20el%20Programa%204:%20Apl%C3%ADcalo%20en%20tu%20Sue%C3%B1o" target="_blank" class="w-full bg-[#25D366] hover:bg-[#128C7E] text-white font-black text-xs py-3 rounded-2xl transition text-center flex items-center justify-center gap-2 shadow-sm">
+                                    <i class="fa-brands fa-whatsapp text-sm"></i>
+                                    <span>Solicitar Info por WhatsApp</span>
+                                </a>
+                                <button type="button" onclick="openMentoriaDetailsModal(4)" class="w-full bg-[#FF7A00] hover:bg-[#3D0E35] text-white font-black text-xs py-2 rounded-xl transition text-center block shadow-2xs">
+                                    🔍 Ver Qué Incluye
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- PROGRAMA 5: PLAN PERSONALIZADO -->
+                        <div class="bg-white border-2 border-[#D6248A] rounded-3xl p-6 flex flex-col justify-between space-y-4 shadow-md hover:shadow-xl transition-all relative overflow-hidden">
+                            <div class="absolute top-0 right-0 bg-[#D6248A] text-white text-[9px] font-black px-3 py-1 rounded-bl-xl uppercase tracking-wider">
+                                ✨ A Medida
+                            </div>
+                            <div class="space-y-3">
+                                <div class="flex items-center justify-between">
+                                    <span class="text-[10px] uppercase font-black tracking-widest text-[#D6248A] bg-[#D6248A]/10 px-3 py-1 rounded-full">Programa 5</span>
+                                    <i class="fa-solid fa-user-gear text-[#D6248A] text-base"></i>
+                                </div>
+                                <h4 class="font-serif font-black text-[#3D0E35] text-base sm:text-lg">5. Plan Personalizado</h4>
+                                <p class="text-xs text-[#3D0E35]/85 font-medium leading-relaxed">Acompañamiento 1 a 1 A Medida. Diagnóstico a medida y hoja de ruta exclusiva adaptada a tus metas personales o profesionales.</p>
+                                
+                                <div class="bg-[#FAF0F5] p-3.5 rounded-2xl border border-[#D6248A]/30 space-y-1.5 text-[11px] font-bold text-[#3D0E35]">
+                                    <p class="text-[10px] font-black uppercase text-[#D6248A] tracking-wider">Lo que lograrás:</p>
+                                    <p>✓ Sesión 1 a 1 de diagnóstico profundo.</p>
+                                    <p>✓ Hoja de ruta exclusiva personalizada.</p>
+                                    <p>✓ Seguimiento directo y mentoría adaptada.</p>
+                                </div>
+                            </div>
+                            <div class="space-y-2 pt-2">
+                                <a href="https://wa.me/31684179466?text=Hola%20Fari,%20deseo%20solicitar%20informaci%C3%B3n%20sobre%20el%20Programa%205:%20Plan%20Personalizado" target="_blank" class="w-full bg-[#25D366] hover:bg-[#128C7E] text-white font-black text-xs py-3 rounded-2xl transition text-center flex items-center justify-center gap-2 shadow-sm">
+                                    <i class="fa-brands fa-whatsapp text-sm"></i>
+                                    <span>Solicitar Info por WhatsApp</span>
+                                </a>
+                                <button type="button" onclick="openMentoriaDetailsModal(5)" class="w-full bg-[#D6248A] hover:bg-[#3D0E35] text-white font-black text-xs py-2 rounded-xl transition text-center block shadow-2xs">
+                                    🔍 Ver Qué Incluye
+                                </button>
+                            </div>
                         </div>
                     </div>
-                </div>
 
                 <!-- 5. RESTO DE RECURSOS Y CONTACTO -->
                 <div id="form-mentoria" class="bg-white border-2 border-[#E3D2EC] rounded-3xl p-6 sm:p-8 space-y-6 pt-6 border-t border-[#E3D2EC] shadow-sm">
@@ -1789,8 +1900,10 @@
                             <select id="mentoria-program-select" name="programa" class="w-full bg-[#F6F2F9] border border-[#E3D2EC] focus:border-[#3D0E35] focus:outline-none rounded-2xl px-4 py-3 text-xs font-bold text-[#3D0E35]">
                                 <option value="Consulta General de Mentoría">Consulta General de Mentoría</option>
                                 <option value="Programa 1: De la Intención a la Acción">Programa 1: De la Intención a la Acción</option>
-                                <option value="Programa 2: Aplica en tu Sueño">Programa 2: Aplica en tu Sueño</option>
-                                <option value="Programa 3: Pierde el Miedo a Evangelizar">Programa 3: Pierde el Miedo a Evangelizar</option>
+                                <option value="Programa 2: Gestión del Tiempo">Programa 2: Gestión del Tiempo</option>
+                                <option value="Programa 3: Finanzas">Programa 3: Finanzas</option>
+                                <option value="Programa 4: Aplícalo en tu Sueño">Programa 4: Aplícalo en tu Sueño</option>
+                                <option value="Programa 5: Plan Personalizado">Programa 5: Plan Personalizado</option>
                             </select>
                         </div>
                         <div>
@@ -3176,10 +3289,38 @@
                 programSelectVal: 'Programa 1: De la Intención a la Acción'
             },
             2: {
-                badge: 'PROGRAMA 2 • ENTRENAMIENTO DE 7 DÍAS',
-                title: '2. Aplícalo en tu Sueño',
+                badge: 'PROGRAMA 2 • ESTRATEGIA & PRODUCTIVIDAD',
+                title: '2. Gestión del Tiempo',
+                icon: 'fa-solid fa-clock',
+                desc: 'Aprende a planificar tu semana con intención, priorizar lo verdaderamente importante frente a la prisa y enfocar tu energía con paz mental y dirección clara.',
+                items: [
+                    'Análisis y eliminación de ladrones de tiempo y distracciones.',
+                    'Matriz de priorización estratégica para proyectos y vida personal.',
+                    'Diseño de agenda semanal equilibrada sin sobrecarga.',
+                    'Herramientas prácticas para mantener el enfoque y la constancia.',
+                    'Acompañamiento personalizado en tu organización del tiempo.'
+                ],
+                programSelectVal: 'Programa 2: Gestión del Tiempo'
+            },
+            3: {
+                badge: 'PROGRAMA 3 • MAYORDOMÍA BÍBLICA',
+                title: '3. Finanzas',
+                icon: 'fa-solid fa-coins',
+                desc: 'Principios de administración financiera, presupuesto familiar o personal, ahorro estratégico y planificación bíblica para alcanzar la libertad de deudas.',
+                items: [
+                    'Estructuración de presupuesto consciente y control de gastos.',
+                    'Plan estratégico paso a paso para salir de deudas.',
+                    'Estrategia de ahorro y fondo de reserva de emergencia.',
+                    'Principios bíblicos de mayordomía, generosidad y administración.',
+                    'Acompañamiento en tu planificación financiera personal o familiar.'
+                ],
+                programSelectVal: 'Programa 3: Finanzas'
+            },
+            4: {
+                badge: 'PROGRAMA 4 • ENTRENAMIENTO DE 7 DÍAS',
+                title: '4. Aplícalo en tu Sueño',
                 icon: 'fa-solid fa-rocket',
-                desc: 'Un sprint intensivo de 7 días guiado por principios bíblicos y mi experiencia como administradora de empresas para aterrizar y lanzar tu proyecto, negocio o canal.',
+                desc: 'Un sprint intensivo de 7 días guiado por principios bíblicos y experiencia empresarial para aterrizar y lanzar tu proyecto, negocio, canal o contenido.',
                 items: [
                     'Estructuración del modelo de tu negocio, canal o proyecto creativo.',
                     'Plan de acción diario durante 7 días para pasar de la idea al prototipo.',
@@ -3187,21 +3328,21 @@
                     'Integración de valores cristianos y propósito bíblico en tu visión.',
                     'Feedback directo y revisión de avances al finalizar los 7 días.'
                 ],
-                programSelectVal: 'Programa 2: Aplica en tu Sueño'
+                programSelectVal: 'Programa 4: Aplícalo en tu Sueño'
             },
-            3: {
-                badge: 'PROGRAMA 3 • CAPACITACIÓN & ACOMPAÑAMIENTO',
-                title: '3. Pierde el Miedo a Evangelizar',
-                icon: 'fa-solid fa-heart-circle-check',
-                desc: 'Programa teórico-práctico de capacitación y acompañamiento para aprender a transmitir tu fe de forma cercana, natural, con amor y sin temor en tu entorno cotidiano o digital.',
+            5: {
+                badge: 'PROGRAMA 5 • ACOMPAÑAMIENTO 1 A 1',
+                title: '5. Plan Personalizado',
+                icon: 'fa-solid fa-user-gear',
+                desc: 'Mentoría individual y personalizada a medida. Diagnóstico profundo de tu situación actual y diseño de una hoja de ruta exclusiva adaptada a tus metas.',
                 items: [
-                    'Fundamentos bíblicos y claridad conceptual para compartir el mensaje.',
-                    'Superación de temores comunes, timidez y bloqueos personales.',
-                    'Técnicas de comunicación empática y escucha activa.',
-                    'Prácticas guiadas y testimonios reales en campo o redes.',
-                    'Acompañamiento espiritual y orativo durante el proceso.'
+                    'Sesión 1 a 1 de diagnóstico profundo de tus metas e inquietudes.',
+                    'Diseño de hoja de ruta exclusiva a tu medida y ritmo.',
+                    'Estrategia personalizada adaptada a tu contexto profesional o personal.',
+                    'Acompañamiento directo, resolución de dudas y mentoría guiada.',
+                    'Plan de acción flexible ajustado a tus necesidades específicas.'
                 ],
-                programSelectVal: 'Programa 3: Pierde el Miedo a Evangelizar'
+                programSelectVal: 'Programa 5: Plan Personalizado'
             }
         };
 
