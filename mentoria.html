@@ -112,27 +112,24 @@
         </nav>
 
         <!-- BANNER SUPERIOR CON FOTO DE FONDO Y VERSÍCULO CLAVE DEL DÍA -->
-        <section id="hero-banner" class="relative bg-[#3D0E35] text-white py-8 sm:py-12 px-4 sm:px-6 overflow-hidden shadow-lg">
+        <section id="hero-banner" class="relative bg-[#3D0E35] text-white py-4 sm:py-6 px-4 overflow-hidden shadow-md">
             <div id="hero-bg" class="absolute inset-0 bg-cover bg-center opacity-15 mix-blend-luminosity"></div>
             <div class="absolute inset-0 bg-gradient-to-b from-[#3D0E35]/90 via-[#3D0E35]/85 to-[#3D0E35]/95"></div>
 
-            <div class="relative max-w-4xl mx-auto text-center space-y-4">
-                <span id="topic-badge" class="inline-block bg-[#D6248A] text-white text-[10px] sm:text-[11px] font-black uppercase tracking-widest px-3.5 py-1 rounded-full shadow-xs">
-                    Mentoría
-                </span>
-                <h1 id="topic-title" class="font-sans font-black text-2xl sm:text-4xl leading-tight text-white drop-shadow-sm">
+            <div class="relative max-w-2xl mx-auto text-center space-y-2.5">
+                <h1 id="topic-title" class="font-sans font-bold text-lg sm:text-2xl leading-tight text-white drop-shadow-xs">
                     --
                 </h1>
                 
                 <!-- CARD VERSÍCULO CLAVE DEL DÍA -->
-                <div class="bg-[#250821]/70 backdrop-blur-md rounded-2xl p-5 sm:p-7 border border-white/15 max-w-3xl mx-auto space-y-3 shadow-xl">
-                    <span class="text-[10px] sm:text-[11px] font-black uppercase tracking-widest text-[#E3D2EC] block">
+                <div class="bg-[#250821]/70 backdrop-blur-md rounded-xl p-3.5 sm:p-4 border border-white/15 max-w-xl mx-auto space-y-1.5 shadow-md">
+                    <span class="text-[10px] font-extrabold uppercase tracking-wider text-[#E3D2EC]/90 block">
                         ✨ Versículo Clave del Día
                     </span>
-                    <p id="key-verse-text" class="font-sans font-medium text-base sm:text-xl text-white leading-relaxed drop-shadow-xs">
+                    <p id="key-verse-text" class="font-sans font-normal text-xs sm:text-sm text-white/95 leading-snug">
                         "--"
                     </p>
-                    <cite id="key-verse-cite" class="block text-xs sm:text-sm font-black text-[#FF9E2C] italic font-serif tracking-wide pt-1">
+                    <cite id="key-verse-cite" class="block text-[11px] font-bold text-[#FF9E2C] italic font-serif tracking-wide pt-0.5">
                         --
                     </cite>
                 </div>
@@ -1796,7 +1793,7 @@ const INLINE_DATA = {
         });
 
         function renderTopicData(data) {
-            document.getElementById('topic-badge').innerText = data.badge || 'Mentoría';
+            // topic-badge removed per user request
             document.getElementById('topic-title').innerText = data.titulo || '';
 
             if (data.bgImage) {
