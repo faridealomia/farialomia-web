@@ -3294,22 +3294,83 @@
             }
         }
 
-        function handleContactSubmit(e, tipo) {
-            e.preventDefault();
+        async function handleContactSubmit(e, tipo) {
+            if (e && e.preventDefault) e.preventDefault();
             const form = e.target;
-            const btn = form.querySelector('button[type="submit"]');
-            const originalText = btn.innerHTML;
-            btn.disabled = true;
-            btn.innerHTML = '<i class="fa-solid fa-spinner fa-spin"></i> <span>Enviando...</span>';
+            const btn = form ? form.querySelector('button[type="submit"]') : null;
+            const originalText = btn ? btn.innerHTML : '';
+
+            const name = (form.querySelector('[name="nombre"]')?.value || document.getElementById('foto-nama')?.value || '').trim();
+            const email = (form.querySelector('[name="email"]')?.value || document.getElementById('foto-email')?.value || '').trim();
+            const servicio = (form.querySelector('[name="servicio"]')?.value || document.getElementById('foto-service-select')?.value || tipo || 'Fotografía').trim();
+            const mensaje = (form.querySelector('[name="mensaje"]')?.value || document.getElementById('foto-mensaje')?.value || '').trim();
+
+            if (!name || !email || !mensaje) {
+                alert(typeof currentLang !== 'undefined' && currentLang === 'en' ? 'Please fill in all required fields.' : 'Por favor completa todos los campos requeridos.');
+                return false;
+            }
+
+            if (btn) {
+                btn.disabled = true;
+                btn.innerHTML = '<i class="fa-solid fa-spinner fa-spin"></i> <span>Enviando por Correo y WhatsApp...</span>';
+            }
+
+            // 1. Envío automático por correo a través de Web3Forms
+            const payload = {
+                access_key: '8b05baf2-a609-4de9-bbd3-46bd522174a8',
+                subject: `Nueva Consulta de ${servicio} de ${name} - Faride Alomía`,
+                from_name: name,
+                email: email,
+                servicio: servicio,
+                mensaje: mensaje,
+                message: `Nombre: ${name}
+Correo: ${email}
+Servicio: ${servicio}
+Mensaje: ${mensaje}`
+            };
+
+            try {
+                await fetch('https://api.web3forms.com/submit', {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json',
+                        'Accept': 'application/json'
+                    },
+                    body: JSON.stringify(payload)
+                });
+            } catch (err) {
+                console.error('Error enviando correo por Web3Forms:', err);
+            }
+
+            // 2. Construcción y apertura de WhatsApp
+            const waPhone = '31684179466';
+            const waText = encodeURIComponent(
+                `Hola Fari, deseo consultar sobre un servicio de *${servicio}*:
+
+` +
+                `👤 *Nombre:* ${name}
+` +
+                `📧 *Correo:* ${email}
+` +
+                `📌 *Servicio:* ${servicio}
+` +
+                `💬 *Mensaje:* ${mensaje}`
+            );
+            const waUrl = `https://wa.me/${waPhone}?text=${waText}`;
+
+            if (btn) {
+                btn.innerHTML = '<i class="fa-solid fa-check"></i> <span>¡Enviado! Redirigiendo a WhatsApp...</span>';
+            }
 
             setTimeout(() => {
-                btn.disabled = false;
-                btn.innerHTML = '<i class="fa-solid fa-check"></i> <span>¡Mensaje Enviado con Éxito!</span>';
-                form.reset();
-                setTimeout(() => {
+                window.open(waUrl, '_blank');
+                if (form && form.reset) form.reset();
+                if (btn) {
+                    btn.disabled = false;
                     btn.innerHTML = originalText;
-                }, 3000);
-            }, 1000);
+                }
+            }, 800);
+
             return false;
         }
     </script>
@@ -3685,24 +3746,57 @@
       `).join('');
     }
 
-    function handleSendReflection(e) {
-      e.preventDefault();
-      const name = document.getElementById('reflection-name').value || 'Anónimo';
-      const text = document.getElementById('reflection-text').value;
-      const topicName = currentTopic ? database[currentTopic].title : 'Mentoría';
+    async function handleSendReflection(e) {
+      if (e && e.preventDefault) e.preventDefault();
+      const name = document.getElementById('reflection-name')?.value.trim() || 'Anónimo';
+      const text = document.getElementById('reflection-text')?.value.trim() || '';
+      const topicName = (typeof currentTopic !== 'undefined' && typeof database !== 'undefined' && database[currentTopic]) ? database[currentTopic].title : 'Mentoría';
 
-      const subject = encodeURIComponent(`Reflexión / Oración [${topicName}] - ${name}`);
-      const body = encodeURIComponent(`Hola Fari,
+      if (!text) {
+          alert(typeof currentLang !== 'undefined' && currentLang === 'en' ? 'Please enter your reflection or message.' : 'Por favor escribe tu mensaje o reflexión.');
+          return false;
+      }
 
-Mi nombre es: ${name}
+      // 1. Envío por correo vía Web3Forms
+      const payload = {
+          access_key: '8b05baf2-a609-4de9-bbd3-46bd522174a8',
+          subject: `Reflexión / Oración [${topicName}] - ${name}`,
+          from_name: name,
+          topic: topicName,
+          mensaje: text,
+          message: `Nombre: ${name}
 Tema: ${topicName}
+Mensaje: ${text}`
+      };
 
-Mensaje:
-${text}
+      try {
+          await fetch('https://api.web3forms.com/submit', {
+              method: 'POST',
+              headers: {
+                  'Content-Type': 'application/json',
+                  'Accept': 'application/json'
+              },
+              body: JSON.stringify(payload)
+          });
+      } catch (err) {
+          console.error('Error enviando reflexión:', err);
+      }
 
-Enviado desde farialomia.site`);
-      
-      window.location.href = `mailto:contacto@farialomia.site?subject=${subject}&body=${body}`;
+      // 2. Apertura en WhatsApp
+      const waPhone = '31684179466';
+      const waText = encodeURIComponent(
+          `Hola Fari, te comparto mi reflexión / oración sobre *${topicName}*:
+
+` +
+          `👤 *Nombre:* ${name}
+` +
+          `💬 *Reflexión:* ${text}`
+      );
+      window.open(`https://wa.me/${waPhone}?text=${waText}`, '_blank');
+
+      const textInput = document.getElementById('reflection-text');
+      if (textInput) textInput.value = '';
+      return false;
     }
 
     function downloadImageSquare(mainText, authorOrCite, bgImageUrl, categoryTitle) {

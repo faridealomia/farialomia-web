@@ -3594,6 +3594,17 @@
                             ? `Thank you ${name}! Your message has been sent successfully.` 
                             : `¡Gracias ${name}! Tu mensaje ha sido enviado exitosamente a Fari Alomía.`;
                     }
+                    const waPhone = '31684179466';
+                    const waText = encodeURIComponent(
+                        `Hola Fari, te envío un mensaje desde tu sitio web (*${msgType}*):\n\n` +
+                        `👤 *Nombre:* ${name}\n` +
+                        `📧 *Correo:* ${email}\n` +
+                        `📌 *Tipo:* ${msgType}\n` +
+                        `💬 *Mensaje:* ${message}`
+                    );
+                    setTimeout(() => {
+                        window.open(`https://wa.me/${waPhone}?text=${waText}`, '_blank');
+                    }, 800);
                     if (form) form.reset();
                 } else {
                     alert(currentLang === 'en' ? 'Error sending message. Please try again.' : 'Ocurrió un error al enviar el mensaje. Inténtalo nuevamente.');
