@@ -1792,6 +1792,13 @@ const INLINE_DATA = {
             renderTopicData(currentTopicData);
         });
 
+        function getDailyIndex(total) {
+            if (!total || total === 0) return 0;
+            const now = new Date();
+            const dayNumber = Math.floor(now.getTime() / (1000 * 60 * 60 * 24));
+            return dayNumber % total;
+        }
+
         function renderTopicData(data) {
             // topic-badge removed per user request
             document.getElementById('topic-title').innerText = data.titulo || '';
@@ -1800,7 +1807,20 @@ const INLINE_DATA = {
                 document.getElementById('hero-bg').style.backgroundImage = `url('${data.bgImage}')`;
             }
 
-            if (data.versiculoDestacado) {
+            // Rotar automáticamente los versículos cada día según la fecha actual
+            const rawVerses = data.versiculos || [];
+            let verses = rawVerses;
+            if (rawVerses.length > 0) {
+                const dailyIdx = getDailyIndex(rawVerses.length);
+                const dailyVerse = rawVerses[dailyIdx];
+                
+                document.getElementById('key-verse-text').innerText = `"${dailyVerse.texto}"`;
+                document.getElementById('key-verse-cite').innerText = `— ${dailyVerse.cita}`;
+
+                // Reordenar la lista para que el versículo del día encabece la lista
+                verses = [...rawVerses.slice(dailyIdx), ...rawVerses.slice(0, dailyIdx)];
+                data.versiculos = verses;
+            } else if (data.versiculoDestacado) {
                 document.getElementById('key-verse-text').innerText = `"${data.versiculoDestacado.texto}"`;
                 document.getElementById('key-verse-cite').innerText = `— ${data.versiculoDestacado.cita}`;
             }
